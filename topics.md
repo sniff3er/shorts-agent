@@ -22,3 +22,4 @@
 - 2026-11-27 | hunt_silver | They Tried to Corner Silver. It Cost Them Billions (Hunt brothers, Silver Thursday)
 - 2026-11-27 | thiel_facebook | He Turned $500,000 Into $1 Billion in 8 Years (Peter Thiel, Facebook)
 - 2026-11-28 | blockbuster | He Laughed at a $50 Million Offer. It Cost Billions (Blockbuster vs Netflix)
+- 2026-11-28 | broadcast_cuban | He Sold a Basketball Website for $5.7 Billion (Mark Cuban, Broadcast.com)

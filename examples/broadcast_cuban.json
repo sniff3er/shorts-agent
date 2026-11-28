@@ -1,0 +1,33 @@
+{
+ "slug": "broadcast_cuban",
+ "title": "He Sold a Basketball Website for $5.7 Billion #shorts",
+ "description": "In 1999, Mark Cuban sold Broadcast.com to Yahoo for $5.7 billion, then protected his shares right before the dot-com crash.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "markcuban", "dotcom", "business", "history"],
+ "hook_text": "HE SOLD A COMPANY\nFOR $5.7 BILLION",
+ "highlight_words": ["FIVE POINT SEVEN BILLION", "BILLION", "NINETEEN NINETY-FIVE", "NINETY PERCENT", "TWO HUNDRED EIGHTY-FIVE MILLION", "DOLLARS"],
+ "first_comment": "Genius or lucky: did Cuban beat the dot-com crash, or just get out at the perfect time? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic silhouette of a man in a dark home office in the 1990s, glowing CRT monitor and a small radio on the desk, dramatic backlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty college basketball arena at night, a single spotlight on the hardwood court, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic old beige computer with a dial-up modem and tangled cables in a cramped garage office, moody lighting, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic glass skyscraper in Silicon Valley at dusk, golden light, hands shaking in a handshake in the foreground silhouette, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stock market screens glowing green with soaring charts in a dark trading room, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic hands signing a thick contract under a desk lamp, tense noir mood, shadows, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic stock market screens glowing deep red with plunging charts, panicked silhouettes of traders, motion blur, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic basketball resting on the hardwood of an empty professional arena, spotlight from above, triumphant mood, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "In nineteen ninety-five, a man started a website because he missed a basketball game.", "img": 0, "sfx": "none"},
+  {"text": "Four years later, he sold it for five point seven billion dollars.", "img": 3, "sfx": "impact"},
+  {"text": "His name was Mark Cuban.", "img": 0, "sfx": "none"},
+  {"text": "He lived in Dallas, but wanted to hear his college team play back in Indiana.", "img": 1, "sfx": "none"},
+  {"text": "So he and a friend put the games on the internet, in a cramped office.", "img": 2, "sfx": "none"},
+  {"text": "The company became Broadcast dot com, and it exploded.", "img": 4, "sfx": "tick"},
+  {"text": "In nineteen ninety-nine, Yahoo bought it, all in Yahoo stock.", "img": 5, "sfx": "riser"},
+  {"text": "Cuban was suddenly a billionaire. But on paper only.", "img": 3, "sfx": "impact"},
+  {"text": "While everyone else celebrated, he protected his shares from a crash.", "img": 5, "sfx": "none"},
+  {"text": "Then the dot-com bubble burst. Yahoo stock lost more than ninety percent.", "img": 6, "sfx": "impact"},
+  {"text": "Cuban kept his fortune, and bought the Dallas Mavericks for two hundred eighty-five million dollars.", "img": 7, "sfx": "tick"},
+  {"text": "Follow for more true stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
