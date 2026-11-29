@@ -1,0 +1,34 @@
+{
+ "slug": "apple_microsoft",
+ "title": "Apple Was Months From Bankruptcy. Its Rival Saved It #shorts",
+ "description": "In 1997 Apple was close to running out of cash. Then Steve Jobs made a call to his biggest rival, Microsoft, and a $150 million bet changed history.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "apple", "stevejobs", "business", "history"],
+ "hook_text": "APPLE WAS MONTHS\nFROM BANKRUPTCY",
+ "highlight_words": ["NINETEEN NINETY-SEVEN", "BANKRUPTCY", "ONE HUNDRED AND FIFTY MILLION", "THREE TRILLION", "ENEMY", "BOOED"],
+ "first_comment": "Was Gates saving Apple, or protecting Microsoft from a monopoly lawsuit? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic dark empty tech office at night, a single computer glowing beige in the shadows, scattered papers, moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a man in a black turtleneck and jeans walking alone through a dim corridor, backlit, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic close-up of a calendar with days crossed out in red ink on a desk, dramatic lamp light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic hand picking up an old landline phone in a dark room, tense noir mood, shadows, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a huge crowd in a dark convention hall facing a giant glowing screen, dramatic backlight, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic two silhouetted men shaking hands across a boardroom table at dusk, cold city lights behind, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic glowing smartphone in a dark hand, reflections of golden light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic futuristic glass circular headquarters at golden hour towering over a city, dramatic sky, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "In nineteen ninety-seven, Apple was months away from bankruptcy.", "img": 0, "sfx": "impact"},
+  {"text": "Today it is worth more than three trillion dollars.", "img": 7, "sfx": "tick"},
+  {"text": "The company was bleeding cash and nobody wanted to buy it.", "img": 2, "sfx": "none"},
+  {"text": "So its founder, Steve Jobs, came back to save it.", "img": 1, "sfx": "none"},
+  {"text": "But he needed money, fast.", "img": 2, "sfx": "riser"},
+  {"text": "So he picked up the phone and called his biggest enemy.", "img": 3, "sfx": "impact"},
+  {"text": "Bill Gates, boss of Microsoft.", "img": 5, "sfx": "none"},
+  {"text": "Gates agreed to invest one hundred and fifty million dollars in Apple.", "img": 5, "sfx": "tick"},
+  {"text": "Jobs announced it live, and the crowd booed.", "img": 4, "sfx": "impact"},
+  {"text": "But the cash bought Apple the time it needed.", "img": 1, "sfx": "none"},
+  {"text": "Then came the iPod, then the iPhone.", "img": 6, "sfx": "none"},
+  {"text": "In twenty twenty-two, Apple became the first company ever worth three trillion dollars.", "img": 7, "sfx": "impact"},
+  {"text": "Follow for more true stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
