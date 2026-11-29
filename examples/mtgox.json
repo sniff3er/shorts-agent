@@ -1,0 +1,34 @@
+{
+ "slug": "mtgox",
+ "title": "850,000 Bitcoins Vanished From One Exchange #shorts",
+ "description": "In 2014, Mt. Gox, the biggest bitcoin exchange on Earth, announced that hundreds of thousands of coins were gone. Hackers, a card trading website, and a fortune that evaporated.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": ["bitcoin", "crypto", "money", "mtgox", "hack", "finance"],
+ "hook_text": "850,000 BITCOINS\nVANISHED OVERNIGHT",
+ "highlight_words": ["EIGHT HUNDRED AND FIFTY THOUSAND", "SEVENTY PERCENT", "BITCOIN", "BITCOINS", "TRADING CARDS", "TWO HUNDRED THOUSAND", "TEN YEARS"],
+ "first_comment": "If your coins were on Mt. Gox, would you have sold in 2014, or waited ten years for the payout? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic dark server room with rows of blinking servers and a glowing golden coin hovering in the air, moody blue lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic Tokyo skyline at night with neon lights reflected on wet streets, dramatic mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of colorful collectible trading cards on a dark desk next to a glowing laptop, shallow depth of field, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a hooded hacker in a dark room lit only by green code on multiple screens, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic glowing digital wallet vault door slowly opening to an empty dark void, cold light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic closed glass office door with a blank paper notice taped on it, empty dark lobby behind, somber mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowd of anxious people silhouettes staring at their phones in a dark street, red glow on their faces, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic old forgotten hard drive on a dusty shelf in a dim room, a single beam of light on it, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "In 2014, eight hundred and fifty thousand bitcoins disappeared from a single website.", "img": 0, "sfx": "impact"},
+  {"text": "At its peak, it handled over seventy percent of all bitcoin trades on Earth.", "img": 1, "sfx": "none"},
+  {"text": "Its name was Mt. Gox, and it started as a website for trading cards.", "img": 2, "sfx": "none"},
+  {"text": "Then it became the bank of bitcoin.", "img": 1, "sfx": "none"},
+  {"text": "But its security was a mess.", "img": 3, "sfx": "impact"},
+  {"text": "Hackers had been quietly draining the wallets for years.", "img": 3, "sfx": "none"},
+  {"text": "The company never noticed. Or never said a word.", "img": 4, "sfx": "riser"},
+  {"text": "Then, one February morning, withdrawals stopped.", "img": 5, "sfx": "none"},
+  {"text": "The website went dark. The company filed for bankruptcy.", "img": 5, "sfx": "impact"},
+  {"text": "Customers had lost hundreds of millions of dollars. Today, those coins would be worth tens of billions.", "img": 6, "sfx": "tick"},
+  {"text": "Months later, two hundred thousand bitcoins turned up in an old forgotten wallet.", "img": 7, "sfx": "none"},
+  {"text": "Victims waited about ten years to get paid back.", "img": 6, "sfx": "none"},
+  {"text": "Follow for more true stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
