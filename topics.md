@@ -26,3 +26,4 @@
 - 2026-11-29 | mtgox | 850,000 Bitcoins Vanished From One Exchange (Mt. Gox)
 - 2026-11-29 | apple_microsoft | Apple Was Months From Bankruptcy. Its Rival Saved It (Apple, Microsoft $150M, 1997)
 - 2026-11-30 | brex | The Gold Mine That Never Existed (Bre-X, Busang salted samples)
+- 2026-11-30 | dollar_shave | A $4,500 Video Became a $1 Billion Company (Dollar Shave Club, Unilever)

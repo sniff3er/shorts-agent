@@ -1,0 +1,34 @@
+{
+ "slug": "dollar_shave",
+ "title": "A $4,500 Video Became a $1 Billion Company #shorts",
+ "description": "In 2012 an unknown startup posted a cheap comedy video and crashed its own website. Four years later Unilever paid one billion dollars for it. The story of Dollar Shave Club.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "startup", "business", "dollarshaveclub", "history"],
+ "hook_text": "A $4,500 VIDEO\nBECAME A $1 BILLION DEAL",
+ "highlight_words": ["FOUR THOUSAND FIVE HUNDRED", "TWELVE THOUSAND", "FORTY-EIGHT HOURS", "ONE BILLION", "ONE DOLLAR", "BILLION"],
+ "first_comment": "Genius marketing or pure luck that the site crashed and made it go viral? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic close-up of a cheap razor blade on a dark bathroom counter, dramatic spotlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a man in a small warehouse office with cardboard boxes, a single laptop glowing, moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic cheap video camera on a tripod in an empty warehouse, one spotlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic laptop screen glowing in the dark showing a spinning loading wheel, error mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic stacks of small shipping boxes piling up on a warehouse floor, workers silhouettes, dramatic light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic glass skyscraper boardroom at dusk, long table, city lights, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic hands shaking over a contract on a dark table, cold light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of one-dollar bills turning into a huge pile of cash, dramatic golden light, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "In twenty twelve, a video that cost four thousand five hundred dollars started a billion dollar company.", "img": 0, "sfx": "impact"},
+  {"text": "Razors were expensive. The big brands owned the market.", "img": 0, "sfx": "none"},
+  {"text": "Then an unknown founder, Michael Dubin, had a crazy idea.", "img": 1, "sfx": "none"},
+  {"text": "Sell razors by mail for one dollar a month.", "img": 1, "sfx": "tick"},
+  {"text": "He had no money for ads, so he filmed a funny video himself, in his own warehouse.", "img": 2, "sfx": "none"},
+  {"text": "He posted it online and waited.", "img": 3, "sfx": "riser"},
+  {"text": "In forty-eight hours, twelve thousand people placed an order.", "img": 4, "sfx": "impact"},
+  {"text": "The website crashed.", "img": 3, "sfx": "impact"},
+  {"text": "The video exploded, and millions of men switched.", "img": 4, "sfx": "none"},
+  {"text": "Four years later, the giant Unilever came knocking.", "img": 5, "sfx": "none"},
+  {"text": "They paid one billion dollars in cash.", "img": 6, "sfx": "impact"},
+  {"text": "From a four thousand dollar video to a billion dollar exit.", "img": 7, "sfx": "tick"},
+  {"text": "Follow for more true stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
