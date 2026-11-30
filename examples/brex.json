@@ -1,0 +1,33 @@
+{
+ "slug": "brex",
+ "title": "The Gold Mine That Never Existed #shorts",
+ "description": "In 1997, a tiny Canadian company claimed the biggest gold discovery of the century in the Indonesian jungle. Billions poured in. Then the samples turned out to be fake.\nFollow for more stories of money that vanished overnight.",
+ "hashtags": ["finance", "money", "gold", "scam", "brex", "history"],
+ "hook_text": "THE GOLD MINE\nTHAT NEVER EXISTED",
+ "highlight_words": ["SIX BILLION", "DOLLARS", "ONE HUNDRED AND TWENTY-NINE", "MILLION OUNCES", "NOTHING", "SALTED"],
+ "first_comment": "Would you have bought the stock back then, or is this the kind of hype you'd run from? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic dense Indonesian jungle at dawn with mist, a lone drilling rig in a clearing, dark moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic gold nuggets glowing in a pile on dark rock, dramatic spotlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic 1990s stock exchange floor, screens glowing green with rising lines, excited crowd silhouettes, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic rows of rock core sample boxes in a jungle camp tent under a single lamp, tense mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic close-up of a hand sprinkling tiny gold flakes into a rock sample, noir shadows, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic helicopter flying low over dark rainforest canopy, stormy sky, silhouette, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stock screens flashing red with a crashing line, scattered papers, panicked silhouettes, dramatic red lighting, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty muddy excavation pit in the jungle, abandoned drilling rig, grey overcast light, somber mood, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "In 1997, a tiny Canadian company claimed the biggest gold discovery of the century.", "img": 0, "sfx": "none"},
+  {"text": "It was a lie.", "img": 1, "sfx": "impact"},
+  {"text": "Bre-X said its Indonesian jungle site held over one hundred million ounces of gold.", "img": 1, "sfx": "none"},
+  {"text": "Investors went wild. The stock exploded, and the company was worth about six billion dollars.", "img": 2, "sfx": "tick"},
+  {"text": "Pension funds bought in. Giant mining firms fought to get a piece.", "img": 2, "sfx": "none"},
+  {"text": "But the gold only showed up in samples, never in the rock.", "img": 3, "sfx": "riser"},
+  {"text": "When a bigger partner drilled its own holes, they found almost nothing.", "img": 3, "sfx": "impact"},
+  {"text": "Then the company's chief geologist fell from a helicopter over the jungle.", "img": 5, "sfx": "impact"},
+  {"text": "Independent testers delivered the verdict: the samples had been salted with gold.", "img": 4, "sfx": "none"},
+  {"text": "The stock collapsed to pennies in days.", "img": 6, "sfx": "none"},
+  {"text": "Billions vanished, and the mine held next to nothing.", "img": 7, "sfx": "tick"},
+  {"text": "Follow for more stories of money that vanished overnight.", "img": 0, "sfx": "none"}
+ ]
+}

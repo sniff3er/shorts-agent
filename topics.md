@@ -25,3 +25,4 @@
 - 2026-11-28 | broadcast_cuban | He Sold a Basketball Website for $5.7 Billion (Mark Cuban, Broadcast.com)
 - 2026-11-29 | mtgox | 850,000 Bitcoins Vanished From One Exchange (Mt. Gox)
 - 2026-11-29 | apple_microsoft | Apple Was Months From Bankruptcy. Its Rival Saved It (Apple, Microsoft $150M, 1997)
+- 2026-11-30 | brex | The Gold Mine That Never Existed (Bre-X, Busang salted samples)
