@@ -27,3 +27,4 @@
 - 2026-11-29 | apple_microsoft | Apple Was Months From Bankruptcy. Its Rival Saved It (Apple, Microsoft $150M, 1997)
 - 2026-11-30 | brex | The Gold Mine That Never Existed (Bre-X, Busang salted samples)
 - 2026-11-30 | dollar_shave | A $4,500 Video Became a $1 Billion Company (Dollar Shave Club, Unilever)
+- 2026-12-01 | wirecard | Nineteen Hundred Million Euros Never Existed (Wirecard, 1.9 billion euros missing)
