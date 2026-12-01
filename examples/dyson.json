@@ -1,0 +1,120 @@
+{
+ "slug": "dyson",
+ "title": "5,127 Failures Made Him a Billionaire #shorts",
+ "description": "A clogged vacuum bag in 1979 led James Dyson through thousands of prototypes, debt and rejection, to a billion-dollar company.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": [
+  "finance",
+  "money",
+  "startup",
+  "business",
+  "dyson",
+  "history"
+ ],
+ "hook_text": "5,127 FAILED PROTOTYPES\nTHEN BILLIONS",
+ "highlight_words": [
+  "FIVE THOUSAND ONE HUNDRED TWENTY-SEVEN",
+  "TWO THOUSAND",
+  "BILLIONS",
+  "FORTUNE",
+  "NINETEEN SEVENTY-NINE"
+ ],
+ "first_comment": "Would you have kept going after prototype number one thousand? 👇",
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic close-up of a vacuum cleaner dust bag clogged with dust, dramatic spotlight, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic silhouette of an inventor in a cluttered workshop at night, single lamp glowing, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic dozens of rough plastic and cardboard vacuum prototypes piled on a workshop floor, dramatic light, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty bank counter with a stack of unpaid bills and a closed door, cold light, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic closed doors of a corporate office corridor at dusk, a lone briefcase on the floor, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic sleek modern vacuum cleaner glowing in a dark showroom, rim light, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic crowded shop floor at night with rows of vacuum cleaners and shoppers silhouettes, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic glass skyscraper boardroom at dusk, long table, golden city lights, dark moody lighting, film grain, vertical composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "Thirty years of rejection ended with a fortune made of dust.",
+   "img": 5,
+   "sfx": "impact"
+  },
+  {
+   "text": "In nineteen seventy-nine, James Dyson was cleaning his house when his vacuum lost its suction.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "The bag was clogged. He was furious.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "So he built a vacuum with no bag.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "The first one failed. So did the second.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "Five thousand one hundred twenty-seven prototypes over five years.",
+   "img": 2,
+   "sfx": "tick"
+  },
+  {
+   "text": "He sank into debt, and his wife's salary kept the family afloat.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "Then the big manufacturers all said no. They made a fortune selling bags.",
+   "img": 4,
+   "sfx": "riser"
+  },
+  {
+   "text": "So he launched it himself, first in Japan, at about two thousand dollars.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "It sold out anyway.",
+   "img": 6,
+   "sfx": "impact"
+  },
+  {
+   "text": "In nineteen ninety-three, his own company went on sale in Britain.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "It became the best seller in the country.",
+   "img": 6,
+   "sfx": "impact"
+  },
+  {
+   "text": "Today Dyson is worth billions, built on one clogged bag.",
+   "img": 7,
+   "sfx": "tick"
+  },
+  {
+   "text": "Follow for more true stories of fortunes made and lost.",
+   "img": 5,
+   "sfx": "none"
+  }
+ ]
+}
