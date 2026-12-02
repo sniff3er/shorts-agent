@@ -29,3 +29,4 @@
 - 2026-11-30 | dollar_shave | A $4,500 Video Became a $1 Billion Company (Dollar Shave Club, Unilever)
 - 2026-12-01 | wirecard | Nineteen Hundred Million Euros Never Existed (Wirecard, 1.9 billion euros missing)
 - 2026-12-01 | dyson | 5,127 Failures Made Him a Billionaire (James Dyson, bagless vacuum)
+- 2026-12-02 | pets_com | A Sock Puppet Company Died in 268 Days (Pets.com, dot-com bubble)

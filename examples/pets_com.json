@@ -1,0 +1,34 @@
+{
+ "slug": "pets_com",
+ "title": "A Sock Puppet Company Died in 268 Days #shorts",
+ "description": "In 2000, Pets.com raised $82 million, bought a Super Bowl ad with a talking sock puppet, and was dead nine months later. The story of the dot-com bubble's most famous flop.\nFollow for more stories of money that vanished overnight.",
+ "hashtags": ["finance", "money", "dotcom", "petscom", "startup", "history"],
+ "hook_text": "FAMOUS SOCK PUPPET\nDEAD IN 268 DAYS",
+ "highlight_words": ["SOCK PUPPET", "EIGHTY-TWO MILLION", "SUPER BOWL", "TWO HUNDRED AND SIXTY-EIGHT", "ELEVEN DOLLARS", "NINETEEN CENTS", "MILLION"],
+ "first_comment": "Pets.com was a dot-com bubble casualty. Which hyped company today do you think is the next one? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic hand sock puppet with button eyes and a tiny microphone on a dark stage, dramatic spotlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic cluttered dot-com startup office in 1999, young people at beige computers, pizza boxes, bean bags, warm light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowded American football stadium at night during a championship game, huge cheering crowd, bright lights, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of heavy dog food bags on a warehouse pallet with a delivery truck in the background, moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stock market screen with a glowing green chart skyrocketing, dark trading room, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic stock market screen with a red chart crashing to the floor, dark trading room, dramatic red light, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty startup office with overturned chairs, unplugged computers and boxes on the floor, cold light through blinds, somber mood, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic lonely sock puppet lying on an empty office desk in the dark, single desk lamp, somber mood, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "In two thousand, a sock puppet became the most famous face in America.", "img": 0, "sfx": "none"},
+  {"text": "Nine months later, the company behind it was dead.", "img": 7, "sfx": "impact"},
+  {"text": "It was called Pets.com, and it sold pet supplies online.", "img": 1, "sfx": "none"},
+  {"text": "Investors loved it. It raised eighty-two million dollars when it went public.", "img": 4, "sfx": "riser"},
+  {"text": "Then it spent a fortune on ads, including the Super Bowl.", "img": 2, "sfx": "impact"},
+  {"text": "But there was a deadly flaw.", "img": 3, "sfx": "tick"},
+  {"text": "It sold dog food for less than it paid for it, and shipping heavy bags cost even more.", "img": 3, "sfx": "none"},
+  {"text": "Every order lost money. More orders meant faster death.", "img": 3, "sfx": "none"},
+  {"text": "The stock opened at eleven dollars.", "img": 4, "sfx": "none"},
+  {"text": "Then the dot-com bubble burst.", "img": 5, "sfx": "impact"},
+  {"text": "Nineteen cents a share.", "img": 5, "sfx": "tick"},
+  {"text": "Two hundred and sixty-eight days after its launch on the stock market, Pets.com shut down.", "img": 6, "sfx": "impact"},
+  {"text": "Follow for more stories of money that vanished overnight.", "img": 0, "sfx": "none"}
+ ]
+}
