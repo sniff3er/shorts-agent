@@ -31,3 +31,4 @@
 - 2026-12-01 | dyson | 5,127 Failures Made Him a Billionaire (James Dyson, bagless vacuum)
 - 2026-12-02 | pets_com | A Sock Puppet Company Died in 268 Days (Pets.com, dot-com bubble)
 - 2026-12-02 | spanx | She Turned $5,000 Into a $1 Billion Empire (Sara Blakely, Spanx)
+- 2026-12-03 | south_sea_newton | The Smartest Man Alive Lost a Fortune in a Bubble (Isaac Newton, South Sea Bubble)

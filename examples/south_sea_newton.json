@@ -1,0 +1,34 @@
+{
+ "slug": "south_sea_newton",
+ "title": "The Smartest Man Alive Lost a Fortune in a Bubble #shorts",
+ "description": "In 1720, Isaac Newton, the genius who explained gravity, got caught in the South Sea Bubble. He sold with a profit, then bought back at the top.\nFollow for more stories of money made and lost.",
+ "hashtags": ["finance", "money", "investing", "newton", "history", "bubble"],
+ "hook_text": "THE SMARTEST MAN ALIVE\nLOST A FORTUNE",
+ "highlight_words": ["TWENTY THOUSAND POUNDS", "DOUBLED", "ONE HUNDRED", "ONE THOUSAND", "ISAAC NEWTON", "SEVENTEEN TWENTY", "TENFOLD"],
+ "first_comment": "Would you have sold at the double, or bought back in like Newton? Be honest 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic 18th century London study at night, candlelight, scattered papers, a brass telescope and an old globe, dark moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of an elderly man in a long powdered wig and coat standing at a window of a candlelit room, backlit, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowded 1720 London coffee house, shadowy figures in tricorn hats whispering over papers, candlelight, smoke, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic hands counting gold coins on a wooden table beside a quill and an old ledger, warm candlelight, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic frenzied crowd of silhouettes in 18th century clothes pushing through a narrow London street toward a grand building, golden dusk light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic old paper certificates falling like leaves in an empty dark hall, cold blue light, somber mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty velvet purse and a few scattered coins on a dark wooden desk, single candle, somber mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic starry night sky over the rooftops of 18th century London, a lone lit window, quiet mood, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "Isaac Newton explained gravity, but he could not survive a stock bubble.", "img": 0, "sfx": "none"},
+  {"text": "It cost him about twenty thousand pounds.", "img": 6, "sfx": "impact"},
+  {"text": "In seventeen twenty, London went mad for the South Sea Company.", "img": 2, "sfx": "none"},
+  {"text": "Its shares promised riches from a monopoly on trade with South America.", "img": 3, "sfx": "none"},
+  {"text": "Newton bought early, and he was smart. When the price doubled, he sold and took his profit.", "img": 1, "sfx": "tick"},
+  {"text": "But the price kept climbing, and everyone around him kept getting richer.", "img": 4, "sfx": "riser"},
+  {"text": "So he jumped back in, near the very top.", "img": 4, "sfx": "impact"},
+  {"text": "The shares had gone from about one hundred pounds to nearly one thousand.", "img": 3, "sfx": "tick"},
+  {"text": "Then the bubble burst.", "img": 5, "sfx": "impact"},
+  {"text": "By the end of the year, the price had fallen back to around its starting point.", "img": 5, "sfx": "none"},
+  {"text": "Newton lost a fortune, and reportedly never wanted to hear the words South Sea again.", "img": 6, "sfx": "none"},
+  {"text": "Genius doesn't protect you from the crowd.", "img": 7, "sfx": "none"},
+  {"text": "Follow for more true stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
