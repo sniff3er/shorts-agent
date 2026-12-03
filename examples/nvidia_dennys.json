@@ -1,0 +1,34 @@
+{
+ "slug": "nvidia_dennys",
+ "title": "Thirty Days From Dead, Now Worth $5 Trillion #shorts",
+ "description": "In 1993, three engineers founded Nvidia at a Denny's booth. Three years later it had about thirty days of cash left. Today it is the most valuable company on Earth.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": ["money", "business", "nvidia", "startup", "success", "stocks"],
+ "hook_text": "30 DAYS FROM DEAD\nNOW $5 TRILLION",
+ "highlight_words": ["THIRTY DAYS", "FIVE MILLION", "FIVE TRILLION", "DENNY'S", "ZERO", "BANKRUPT"],
+ "first_comment": "Would you have bet your savings on Nvidia in 1999, or sold at the first double? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic empty diner booth at night, coffee cups and napkins covered in sketches, neon light through the window, dark moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouettes of three men talking in a diner booth at night, warm lamp glow, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic dim startup office with a single computer circuit board on a desk, calendar on the wall, dark moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic close-up of a nearly empty bank account ledger and a ticking clock, harsh shadows, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic handshake across a dark boardroom table in Tokyo, city lights behind glass, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic glowing graphics chip close-up with golden light reflections, macro, dark background, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stock market trading floor with rising green screens blurred, golden light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic futuristic data center aisle with endless glowing servers, blue and gold light, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "In 1993, three engineers sat in a Denny's booth and started a company.", "img": 0, "sfx": "impact"},
+  {"text": "Three years later, it was thirty days from bankruptcy.", "img": 3, "sfx": "tick"},
+  {"text": "The company was Nvidia.", "img": 1, "sfx": "none"},
+  {"text": "Its first chip flopped, and the money was almost gone.", "img": 2, "sfx": "none"},
+  {"text": "The founder, Jensen Huang, had to lay off most of his staff.", "img": 3, "sfx": "none"},
+  {"text": "Then a Japanese game maker, Sega, invested five million dollars.", "img": 4, "sfx": "tick"},
+  {"text": "That cash bought him just enough time to build one last chip.", "img": 2, "sfx": "riser"},
+  {"text": "It worked. The chip took over gaming.", "img": 5, "sfx": "impact"},
+  {"text": "In 1999, Nvidia went public.", "img": 6, "sfx": "none"},
+  {"text": "Then researchers found its chips could also train artificial intelligence.", "img": 7, "sfx": "whoosh"},
+  {"text": "In 2025, Nvidia became the first company ever worth five trillion dollars.", "img": 7, "sfx": "impact"},
+  {"text": "All of it started at a diner table.", "img": 0, "sfx": "none"},
+  {"text": "Follow for more true stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
