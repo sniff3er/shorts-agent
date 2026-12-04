@@ -33,3 +33,4 @@
 - 2026-12-02 | spanx | She Turned $5,000 Into a $1 Billion Empire (Sara Blakely, Spanx)
 - 2026-12-03 | south_sea_newton | The Smartest Man Alive Lost a Fortune in a Bubble (Isaac Newton, South Sea Bubble)
 - 2026-12-03 | nvidia_dennys | Thirty Days From Dead, Now Worth $5 Trillion (Nvidia, Jensen Huang, Sega $5M)
+- 2026-12-04 | quibi | Hollywood Burned $1.75 Billion in Six Months (Quibi, Katzenberg, Whitman)

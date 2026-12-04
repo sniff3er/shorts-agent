@@ -1,0 +1,116 @@
+{
+ "slug": "quibi",
+ "title": "Hollywood Burned $1.75 Billion in Six Months #shorts",
+ "description": "In 2020, Quibi raised $1.75 billion to put Hollywood on your phone. Six months after launch, it was dead.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": [
+  "finance",
+  "money",
+  "quibi",
+  "startup",
+  "business",
+  "history"
+ ],
+ "hook_text": "HOLLYWOOD BURNED\n$1.75 BILLION IN SIX MONTHS",
+ "highlight_words": [
+  "ONE POINT SEVEN FIVE BILLION",
+  "SIX MONTHS",
+  "EIGHT DOLLARS",
+  "TWENTY TWENTY",
+  "QUIBI",
+  "FREE"
+ ],
+ "first_comment": "Bad timing or a bad idea: what really killed Quibi? 👇",
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic hand holding a glowing smartphone in a dark empty room, screen lighting the face area only as shadow, dramatic dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Hollywood film studio backlot at dusk with a giant empty stage door and spotlights, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stacks of cash piled on a polished boardroom table, silhouettes of investors in suits behind, dramatic dark lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty city street at night during lockdown, a lone person walking with a phone, deserted subway station, cold blue lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of a smartphone held sideways and then upright showing blurry colorful video, dark room, moody, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic crowd of silhouettes on a train platform all scrolling phones, red and blue glow, motion blur, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic cash burning in a metal bin in a dark alley, sparks and embers, dramatic lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic dark office with a locked glass door, lights turned off, cardboard boxes and a lone phone on the floor, somber mood, film grain, vertical composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "Hollywood raised one point seven five billion dollars for an app, then killed it in six months.",
+   "img": 0,
+   "sfx": "impact"
+  },
+  {
+   "text": "It was called Quibi.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "A Hollywood mogul promised TV in quick bites, made just for your phone.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Investors believed him, and the biggest stars signed on.",
+   "img": 2,
+   "sfx": "tick"
+  },
+  {
+   "text": "It launched in April twenty twenty, just as the world went into lockdown.",
+   "img": 3,
+   "sfx": "riser"
+  },
+  {
+   "text": "But Quibi was built for people on the go, and suddenly nobody was going anywhere.",
+   "img": 3,
+   "sfx": "impact"
+  },
+  {
+   "text": "Worse, you couldn't screenshot a show or share a clip, so nothing went viral.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Meanwhile, TikTok and YouTube were free.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "Quibi charged up to eight dollars a month.",
+   "img": 5,
+   "sfx": "tick"
+  },
+  {
+   "text": "Six months after launch, it shut down.",
+   "img": 6,
+   "sfx": "impact"
+  },
+  {
+   "text": "Investors lost most of their money.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "The founder blamed bad timing. Many blamed the idea itself.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Follow for more true stories of fortunes made and lost.",
+   "img": 0,
+   "sfx": "none"
+  }
+ ]
+}
