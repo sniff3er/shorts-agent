@@ -1,0 +1,34 @@
+{
+ "slug": "amaranth",
+ "title": "He Lost $6.6 Billion on Natural Gas in Weeks #shorts",
+ "description": "In 2006, a 32-year-old energy trader at hedge fund Amaranth bet the fund on natural gas prices. Hurricane profits, a huge spread bet, and a collapse in September.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "hedgefund", "trading", "amaranth", "history"],
+ "hook_text": "HE LOST $6.6 BILLION\nON NATURAL GAS",
+ "highlight_words": ["SIX BILLION", "SIX POINT SIX BILLION", "ONE BILLION", "THIRTY-TWO", "HALF", "WEEKS", "BILLION"],
+ "first_comment": "Genius trader or reckless gambler? Where's the line when the first big bet pays off? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic glowing natural gas flames at an industrial refinery at night, dark moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a young trader alone in a glass office in Calgary at night, many glowing screens, dramatic backlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic massive hurricane seen from satellite over the Gulf of Mexico, dark ocean, dramatic light, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stacks of cash on a polished hedge fund boardroom table, cold spotlight, moody, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic close-up of hands gripping a desk beside a screen with a red plunging price chart, tense noir mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic glass hedge fund office building in Connecticut at dusk, lights going out floor by floor, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty trading desks with dark monitors and a chair pushed back, cold light, somber mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic frozen winter landscape with a gas pipeline vanishing into the fog, cold blue tones, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "In September two thousand six, one trader lost six billion dollars on natural gas.", "img": 0, "sfx": "impact"},
+  {"text": "It took him just a few weeks.", "img": 4, "sfx": "none"},
+  {"text": "His name was Brian Hunter, and he was thirty-two.", "img": 1, "sfx": "none"},
+  {"text": "A year earlier, he was the hero of a hedge fund called Amaranth.", "img": 3, "sfx": "none"},
+  {"text": "He had bet that hurricanes would send gas prices soaring.", "img": 2, "sfx": "riser"},
+  {"text": "Hurricane Katrina hit, and he made the fund about one billion dollars.", "img": 2, "sfx": "tick"},
+  {"text": "So the fund trusted him with more. Much more.", "img": 3, "sfx": "none"},
+  {"text": "Soon, his bets were about half of the entire fund.", "img": 1, "sfx": "impact"},
+  {"text": "In two thousand six, no hurricane came.", "img": 7, "sfx": "none"},
+  {"text": "Prices moved against him. The fund could not sell without crashing the market.", "img": 4, "sfx": "riser"},
+  {"text": "Six point six billion dollars vanished. Gone.", "img": 5, "sfx": "impact"},
+  {"text": "Amaranth shut down within weeks.", "img": 6, "sfx": "none"},
+  {"text": "Follow for more true stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
