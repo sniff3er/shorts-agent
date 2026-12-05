@@ -1,0 +1,34 @@
+{
+ "slug": "youtube_google",
+ "title": "A Video Site Sold for $1.65 Billion in 20 Months #shorts",
+ "description": "In 2006, three friends sold a video site with sixty-five employees and no profit to Google for one point six five billion dollars. Twenty months from launch to jackpot.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "youtube", "google", "startup", "history"],
+ "hook_text": "20 MONTHS.\n$1.65 BILLION.",
+ "highlight_words": ["TWENTY MONTHS", "ONE POINT SIX FIVE BILLION", "SIXTY-FIVE", "ZERO", "ONE BILLION", "BILLION"],
+ "first_comment": "Genius move or crazy overpay by Google: was $1.65 billion for YouTube worth it? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic glowing computer screen in a dark cramped garage office at night, cables and pizza boxes, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouettes of three young men around a laptop in a dim apartment, warm lamp glow, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic dark data center corridor with racks of blinking servers, blue light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of unpaid bills and a red warning light on a desk in a dark startup office, tense mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic glass skyscraper boardroom at dusk, empty long table, city lights, dramatic backlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic hands signing a thick contract with a fountain pen, dramatic spotlight, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic hundreds of glowing phone and laptop screens in a dark room, light trails, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic mountain of gold coins glittering under a single beam of light, dark background, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "Twenty months. That's all it took to turn a website into one point six five billion dollars.", "img": 0, "sfx": "impact"},
+  {"text": "It started as a dating site.", "img": 1, "sfx": "none"},
+  {"text": "Three friends, who had worked at PayPal, launched it in two thousand five.", "img": 1, "sfx": "none"},
+  {"text": "Nobody wanted it. So they changed it into a place to share any video.", "img": 2, "sfx": "none"},
+  {"text": "Suddenly, people showed up. Millions of them.", "img": 6, "sfx": "tick"},
+  {"text": "But there was a problem. Every video cost a fortune to stream.", "img": 3, "sfx": "none"},
+  {"text": "The company made almost zero money, and it had only sixty-five employees.", "img": 3, "sfx": "tick"},
+  {"text": "Lawsuits from media giants were looming.", "img": 4, "sfx": "riser"},
+  {"text": "Then Google made an offer.", "img": 4, "sfx": "impact"},
+  {"text": "One point six five billion dollars, paid in stock.", "img": 5, "sfx": "tick"},
+  {"text": "Experts called it insane. A bubble waiting to pop.", "img": 5, "sfx": "none"},
+  {"text": "Today, YouTube earns tens of billions of dollars a year.", "img": 7, "sfx": "impact"},
+  {"text": "Follow for more true stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
