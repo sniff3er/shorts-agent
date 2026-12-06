@@ -1,0 +1,34 @@
+{
+ "slug": "terra_luna",
+ "title": "$40 Billion Vanished in One Week #shorts",
+ "description": "In May 2022, a crypto coin that promised to always be worth one dollar collapsed. Terra and Luna lost about forty billion dollars in days.\nFollow for more stories of money that vanished overnight.",
+ "hashtags": ["finance", "money", "crypto", "terra", "luna", "crash"],
+ "hook_text": "A $1 COIN\nERASED $40 BILLION",
+ "highlight_words": ["ONE DOLLAR", "TWENTY PERCENT", "FORTY BILLION", "ZERO", "FIFTEEN YEARS", "MAY 2022"],
+ "first_comment": "Would you have put your savings in a 20% yield? Be honest. 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic single glowing digital coin floating in a dark void, blue light, reflections, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic glowing financial screens in a dark room showing a steady green line, calm mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowd of silhouetted people staring at their phones in a dark city at night, blue screen glow on their faces, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of gold coins towering high and about to tip over, dramatic spotlight, dark background, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic red chart line crashing down a dark screen, glowing red light in a dark room, motion blur, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic cracked glass coin shattering into pieces mid-air, red light, dark background, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty dark apartment at dawn with a lone phone glowing on a table, somber mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic barred prison window with cold light on a concrete wall, somber mood, vertical composition, no text"}
+ ],
+ "lines": [
+  {"text": "In May 2022, a coin that promised to always be worth one dollar fell to almost zero.", "img": 0, "sfx": "none"},
+  {"text": "Forty billion dollars vanished in a week.", "img": 5, "sfx": "impact"},
+  {"text": "It was called TerraUSD, built by a Korean founder named Do Kwon.", "img": 1, "sfx": "none"},
+  {"text": "It had no dollars behind it. Only a sister coin, Luna, and a clever code.", "img": 3, "sfx": "tick"},
+  {"text": "The bait was irresistible. Twenty percent interest, every year.", "img": 2, "sfx": "riser"},
+  {"text": "Millions of people moved their savings in.", "img": 2, "sfx": "none"},
+  {"text": "Then one week, big money started to sell.", "img": 4, "sfx": "impact"},
+  {"text": "The coin slipped under one dollar, and panic spread.", "img": 4, "sfx": "none"},
+  {"text": "The code printed more Luna to save it. Which made Luna worthless.", "img": 5, "sfx": "tick"},
+  {"text": "In days, Luna fell from over eighty dollars to almost zero.", "img": 4, "sfx": "impact"},
+  {"text": "Families lost their life savings. Some never recovered.", "img": 6, "sfx": "none"},
+  {"text": "Do Kwon was arrested, and sentenced to fifteen years in prison.", "img": 7, "sfx": "impact"},
+  {"text": "Follow for more stories of money that vanished overnight.", "img": 0, "sfx": "none"}
+ ]
+}
