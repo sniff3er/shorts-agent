@@ -36,3 +36,4 @@
 - 2026-12-04 | quibi | Hollywood Burned $1.75 Billion in Six Months (Quibi, Katzenberg, Whitman)
 - 2026-12-05 | youtube_google | A Video Site Sold for $1.65 Billion in 20 Months (YouTube, Google, 2006)
 - 2026-12-05 | amaranth | He Lost $6.6 Billion on Natural Gas in Weeks (Amaranth Advisors, Brian Hunter, 2006)
+- 2026-12-06 | simons_medallion | A Math Professor Beat Wall Street for 30 Years (Jim Simons, Renaissance Medallion)

@@ -1,0 +1,34 @@
+{
+ "slug": "simons_medallion",
+ "title": "A Math Professor Beat Wall Street for 30 Years #shorts",
+ "description": "Jim Simons, a codebreaker turned mathematician, built Renaissance Technologies and its Medallion fund, which averaged about 66% a year before fees from 1988 to 2018.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "hedgefund", "jimsimons", "renaissance", "history"],
+ "hook_text": "HE BEAT WALL STREET\nFOR THIRTY YEARS",
+ "highlight_words": ["SIXTY-SIX", "SIXTY-SIX PERCENT", "THIRTY", "EIGHTY PERCENT", "THIRTY-EIGHT PERCENT", "BILLION", "MATHEMATICIANS", "PERCENT"],
+ "first_comment": "Would you trust a pure math model with your money, or does it break the day the market changes? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic glowing green numbers and equations floating over a dark trading floor, dramatic light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a man in a blazer standing before a huge blackboard covered in chalk equations, moody backlight, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic quiet research campus on Long Island at dusk, glass building, lit windows, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic rows of servers with blinking blue lights in a dark data center, cold light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stock market screens full of red numbers in a dark Wall Street room, panic mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic hands writing a formula on paper beside a coffee cup, desk lamp, noir mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic glowing upward line chart rising through darkness like a skyscraper, dramatic light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stacks of cash in a vault, cold spotlight, moody, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "One fund averaged sixty-six percent a year for thirty years.", "img": 6, "sfx": "impact"},
+  {"text": "It was run by a math professor.", "img": 1, "sfx": "none"},
+  {"text": "His name was Jim Simons. He once worked as a codebreaker.", "img": 5, "sfx": "none"},
+  {"text": "In nineteen eighty-two, he left mathematics and started a trading firm.", "img": 2, "sfx": "none"},
+  {"text": "He did not hire Wall Street bankers.", "img": 0, "sfx": "none"},
+  {"text": "He hired mathematicians and scientists, and let computers find patterns in prices.", "img": 3, "sfx": "riser"},
+  {"text": "The fund was called Medallion, and it was kept secret.", "img": 7, "sfx": "none"},
+  {"text": "In two thousand eight, the stock market crashed by about thirty-eight percent.", "img": 4, "sfx": "none"},
+  {"text": "Medallion gained about eighty percent.", "img": 6, "sfx": "impact"},
+  {"text": "Even after fees, it kept earning about thirty-nine percent a year.", "img": 3, "sfx": "tick"},
+  {"text": "Simons became one of the richest people on Earth, worth tens of billions.", "img": 7, "sfx": "impact"},
+  {"text": "The secret was never luck. It was math.", "img": 1, "sfx": "none"},
+  {"text": "Follow for more true stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
