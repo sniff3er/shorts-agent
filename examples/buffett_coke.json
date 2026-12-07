@@ -1,0 +1,34 @@
+{
+ "slug": "buffett_coke",
+ "title": "He Bet $1.3 Billion on a Soda Brand. It Paid Off Forever #shorts",
+ "description": "In 1988, Warren Buffett quietly bought Coca-Cola stock after the 1987 crash. He never sold, and today it pays him hundreds of millions of dollars every single year.\nFollow for more stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "warrenbuffett", "cocacola", "investing", "business"],
+ "hook_text": "HE BET $1.3 BILLION\nON A SODA. NEVER SOLD.",
+ "highlight_words": ["BUFFETT", "ONE POINT THREE BILLION", "COCA-COLA", "SEVEN HUNDRED", "MILLION", "NEVER SELL", "FOUR HUNDRED MILLION"],
+ "first_comment": "Would you have held a stock for thirty-plus years without ever selling? Be honest. 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic red vintage soda bottle glowing on a dark wooden table, condensation, dramatic spotlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of an elderly man in a suit looking out of a window of a modest office in Omaha at dusk, moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic 1987 New York stock exchange floor in panic, red screens, traders with hands on heads, motion blur, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic crates of red glass soda bottles on a factory conveyor belt, warm industrial light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stacks of cash on a dark table under a single spotlight, dramatic shadows, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowd of people in different countries drinking from red soda bottles on a busy street at night, neon glow, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic mailbox at a quiet house at dawn with envelopes overflowing, golden light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic old leather wallet and a folded paper certificate on a desk, soft lamp light, nostalgic mood, vertical composition, no readable text, no logos"}
+ ],
+ "lines": [
+  {"text": "In 1988, the world's best investor made one quiet bet on a soda.", "img": 0, "sfx": "none"},
+  {"text": "His name was Warren Buffett.", "img": 1, "sfx": "impact"},
+  {"text": "A year earlier, the stock market had crashed in a single day.", "img": 2, "sfx": "riser"},
+  {"text": "Everyone was selling. Buffett started buying Coca-Cola.", "img": 3, "sfx": "impact"},
+  {"text": "Over six years, he spent about one point three billion dollars.", "img": 4, "sfx": "tick"},
+  {"text": "People laughed. It was just sugar water.", "img": 3, "sfx": "none"},
+  {"text": "But Buffett saw something else: a drink loved in almost every country on Earth.", "img": 5, "sfx": "none"},
+  {"text": "And then he did the hardest thing in investing.", "img": 1, "sfx": "riser"},
+  {"text": "He did nothing. He never sold.", "img": 7, "sfx": "impact"},
+  {"text": "Today he owns four hundred million shares, worth about twenty-five billion dollars.", "img": 4, "sfx": "tick"},
+  {"text": "And every year, Coca-Cola mails him more than seven hundred million dollars in dividends.", "img": 6, "sfx": "impact"},
+  {"text": "Every year, more than half of what he paid. For doing nothing.", "img": 6, "sfx": "none"},
+  {"text": "Follow for more stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
