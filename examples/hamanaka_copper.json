@@ -1,0 +1,34 @@
+{
+ "slug": "hamanaka_copper",
+ "title": "Mr. Copper Secretly Controlled The Metal Market #shorts",
+ "description": "In 1996, a Japanese trader known as Mr. Five Percent controlled a huge slice of the world's copper. His hidden bets cost Sumitomo billions.\nFollow for more stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "copper", "trading", "sumitomo", "history"],
+ "hook_text": "MR. COPPER\nHID $2.6 BILLION OF LOSSES",
+ "highlight_words": ["FIVE PERCENT", "TEN YEARS", "TWO POINT SIX BILLION", "FORGED", "COPPER", "EIGHT YEARS"],
+ "first_comment": "How does a trader hide losses for ten years inside a giant company? Dishonest, or did nobody want to look? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic raw copper cathodes stacked in a dark metal warehouse, orange glow, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a lone trader in a suit at a Tokyo trading desk at night, city lights behind glass, dramatic backlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic giant copper ingots glowing in a vault, a single spotlight, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic close-up of a hand signing a document under a desk lamp, noir mood, shadows, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic dark office tower in Tokyo at night with a few lit windows, rain on glass, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic chaotic trading floor, screens flashing red, traders panicking, papers flying, motion blur, dramatic red lighting, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty boardroom with leather chairs and a rain-streaked window, cold light, somber mood, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic prison corridor with a heavy steel door, cold light, somber mood, vertical composition, no text"}
+ ],
+ "lines": [
+  {"text": "In the nineteen nineties, one man secretly controlled the price of copper.", "img": 0, "sfx": "none"},
+  {"text": "His name was Yasuo Hamanaka.", "img": 1, "sfx": "impact"},
+  {"text": "Traders called him Mr. Five Percent, because he moved about five percent of the world's copper.", "img": 2, "sfx": "none"},
+  {"text": "He worked for Sumitomo, one of the biggest trading houses in Japan.", "img": 4, "sfx": "none"},
+  {"text": "But he was gambling with the company's money.", "img": 3, "sfx": "riser"},
+  {"text": "He made huge bets nobody had approved, and forged signatures to hide them.", "img": 3, "sfx": "tick"},
+  {"text": "For ten years, it worked.", "img": 1, "sfx": "impact"},
+  {"text": "Then the price of copper started to fall.", "img": 5, "sfx": "none"},
+  {"text": "In nineteen ninety-six, the truth came out.", "img": 6, "sfx": "impact"},
+  {"text": "Two point six billion dollars of hidden losses.", "img": 5, "sfx": "tick"},
+  {"text": "Copper crashed, and Sumitomo's reputation went with it.", "img": 4, "sfx": "none"},
+  {"text": "Hamanaka was sentenced to eight years in prison.", "img": 7, "sfx": "impact"},
+  {"text": "Follow for more stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}

@@ -39,3 +39,4 @@
 - 2026-12-06 | simons_medallion | A Math Professor Beat Wall Street for 30 Years (Jim Simons, Renaissance Medallion)
 - 2026-12-06 | terra_luna | $40 Billion Vanished in One Week (Terra/Luna, Do Kwon, May 2022)
 - 2026-12-07 | buffett_coke | He Bet $1.3 Billion on a Soda Brand. It Paid Off Forever (Warren Buffett, Coca-Cola 1988)
+- 2026-12-07 | hamanaka_copper | Mr. Copper Secretly Controlled The Metal Market (Yasuo Hamanaka, Sumitomo, 1996)
