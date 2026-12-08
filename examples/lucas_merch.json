@@ -1,0 +1,34 @@
+{
+ "slug": "lucas_merch",
+ "title": "He Gave Up $500,000 and Got $4 Billion #shorts",
+ "description": "In 1973, George Lucas traded a bigger paycheck for the rights Fox thought were worthless: sequels and merchandising. Star Wars toys built an empire he sold to Disney for four billion dollars.\nFollow for more stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "starwars", "georgelucas", "business", "disney"],
+ "hook_text": "HE TOOK LESS MONEY.\nIT MADE HIM A BILLIONAIRE.",
+ "highlight_words": ["FIVE HUNDRED THOUSAND", "WORTHLESS", "TOYS", "FOUR BILLION", "DISNEY", "FIVE HUNDRED THOUSAND DOLLARS"],
+ "first_comment": "Would you take the smaller paycheck for rights everyone calls worthless? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic toy space fighter and tiny action figures on a dark table under a single spotlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a bearded young filmmaker seen from behind facing a huge movie studio gate at dusk, moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic boardroom table with suited executives in silhouette, a contract with a pen in the center, cold light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty 1970s movie theater seats lit by projector beam, dust in the air, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic long line of people outside a cinema at night, glowing marquee without readable text, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic toy store shelves packed with colorful space toys and boxes, warm light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic stacks of cash and gold coins glowing on a dark table, dramatic shadows, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic handshake of two silhouettes in front of a giant fairytale castle at sunset, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "In 1973, a young director made a deal that every studio executive laughed at.", "img": 1, "sfx": "none"},
+  {"text": "George Lucas was making a strange space movie for Fox.", "img": 3, "sfx": "impact"},
+  {"text": "He asked for less money. About five hundred thousand dollars less.", "img": 2, "sfx": "tick"},
+  {"text": "In exchange, he wanted two things: the sequel rights, and the merchandising rights.", "img": 2, "sfx": "riser"},
+  {"text": "Fox said yes instantly. Toys from a movie? Worthless.", "img": 0, "sfx": "none"},
+  {"text": "Then Star Wars opened in nineteen seventy-seven.", "img": 4, "sfx": "impact"},
+  {"text": "Lines wrapped around the block. And every kid wanted the toys.", "img": 4, "sfx": "none"},
+  {"text": "Stores couldn't keep them on the shelves.", "img": 5, "sfx": "none"},
+  {"text": "Toys, games, clothes, lunchboxes. Billions of dollars, and Lucas owned the rights.", "img": 5, "sfx": "riser"},
+  {"text": "In twenty twelve, he sold his whole company to Disney.", "img": 7, "sfx": "none"},
+  {"text": "The price: four billion dollars.", "img": 6, "sfx": "impact"},
+  {"text": "He gave up half a million dollars, and got a four billion dollar empire.", "img": 6, "sfx": "tick"},
+  {"text": "Follow for more stories of fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
