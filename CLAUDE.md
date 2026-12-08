@@ -20,14 +20,21 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
    Pick ONE new topic not already in `topics.md`, alternating with the last entry: after a
    loss story (collapse, scam, heist, bubble) pick a WIN story (a fortune made: legendary trade,
    startup that exploded, lottery-like bet, comeback, self-made fortune), and vice versa.
-   It must be real and well documented, with a shocking number. Prefer stories you know
-   well; facts must be solid.
+   It must be real and well documented, with a shocking number. Prefer stories with one person
+   at the centre over stories about companies, banks or markets, and stories you know well;
+   facts must be solid.
 3. Write `examples/<slug>.json` yourself, following the schema and rules in `writer.py`
-   (SCHEMA and SYSTEM): 10-14 lines, 110-140 words, numbers as words, exactly 8 image prompts,
-   no real faces, sfx cues, hook_text, highlight_words, first_comment. `examples/barings.json` is the model.
+   (SCHEMA and SYSTEM): 7-10 lines, 65-90 words (25-35 s), numbers as words, exactly 8 image
+   prompts, no real faces, sfx cues, hook_text (sums up line 1), highlight_words, first_comment.
+   Line 1 = hook, max 10 words, the shocking number, never a date or context ("In 1995, ..." is
+   banned). Then how it happened -> twist -> consequence, no filler. No "follow/subscribe" at the
+   end: the last line leads back into line 1 so the video loops ("...All because of this man." ->
+   "This man secretly lost..."). Title starts with "He" or "She" + number + mystery, max 60 chars
+   with " #shorts". `examples/barings.json` is the model.
    No ANTHROPIC_API_KEY is needed: you are the writer.
 4. Render: `python agent.py --script examples/<slug>.json`.
-5. Check it: extract 4-5 frames with ffmpeg and look at them (captions readable, images fit,
+5. Check it: length must be 25-35 s and `agent.py` must print no `WARNING:` (rule checks).
+   Extract 4-5 frames with ffmpeg and look at them (captions readable, images fit,
    no garbled text in images). If an image is bad, delete `output/<slug>/img/N.jpg`, change
    its prompt in `output/<slug>/script.json` and run `python agent.py --resume output/<slug>`.
 6. Send `output/<slug>/short_<slug>.mp4` and `short_<slug>_upload.txt` to the user with

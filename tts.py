@@ -7,7 +7,7 @@ import soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODELS = os.path.join(HERE, "models")
-GAP = 0.18
+GAP = 0.12
 BASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 FILES = ["voices-v1.0.bin", "kokoro-v1.0.onnx"]
 
@@ -25,7 +25,7 @@ def ensure_models() -> None:
         os.replace(path + ".part", path)
 
 
-def synth(lines: list[dict], out_dir: str, voice: str = "am_michael", speed: float = 1.08) -> list[dict]:
+def synth(lines: list[dict], out_dir: str, voice: str = "am_michael", speed: float = 1.12) -> list[dict]:
     from kokoro_onnx import Kokoro
     ensure_models()
     k = Kokoro(os.path.join(MODELS, "kokoro-v1.0.onnx"), os.path.join(MODELS, "voices-v1.0.bin"))

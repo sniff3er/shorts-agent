@@ -8,6 +8,7 @@
 import argparse
 import json
 import os
+import re
 import shutil
 import sys
 
@@ -29,6 +30,32 @@ def upload_text(s):
     return (f"TITLE:\n{s['title']}\n\nDESCRIPTION:\n{s['description']}\n\n{tags}\n\n"
             + (f"FIRST COMMENT (pin it):\n{s['first_comment']}\n\n" if s.get("first_comment") else "")
             + "NOTE: YouTube Studio -> \"Altered or synthetic content\" = Yes (realistic AI images).\n")
+
+
+MONTHS = ("january|february|march|april|may|june|july|august|september|october|november|december")
+DATE_START = re.compile(r"^\s*(in|on|by|back in)?\s*(the\s+)?(\d{3,4}s?|(nineteen|twenty)[\w-]*|(early|late)\b|"
+                        + MONTHS + r")\b", re.I)
+
+
+def check_rules(script, total):
+    """v2 rules: warn (never block) when the script breaks them."""
+    warn = []
+    first, last = script["lines"][0]["text"], script["lines"][-1]["text"]
+    if len(first.split()) > 10:
+        warn.append(f"line 1 has {len(first.split())} words (max 10)")
+    if DATE_START.match(first):
+        warn.append("line 1 starts with a date/context")
+    if re.search(r"\b(follow|subscribe)", last, re.I):
+        warn.append("last line asks to follow/subscribe (it should loop back to line 1)")
+    if not re.match(r"(He|She) ", script["title"]):
+        warn.append("title does not start with 'He ' or 'She '")
+    if len(script["title"]) > 60:
+        warn.append(f"title is {len(script['title'])} chars (max 60)")
+    if not 25 <= total <= 35:
+        warn.append(f"length {total:.1f}s is outside 25-35s")
+    for w in warn:
+        log(f"WARNING: {w}")
+    return warn
 
 
 def main():
@@ -62,6 +89,7 @@ def main():
     timing = tts.synth(script["lines"], d, voice=a.voice)
     log("sound effects")
     total = timing[-1]["start"] + timing[-1]["dur"] + 0.6
+    check_rules(script, total)
     sfx.build_track(timing, total, d)
     log("montage (ffmpeg)")
     name = f"short_{script['slug']}.mp4"

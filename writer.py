@@ -13,10 +13,10 @@ SCHEMA = {
                  "highlight_words", "first_comment", "images", "lines"],
     "properties": {
         "slug": {"type": "string", "description": "short snake_case file name"},
-        "title": {"type": "string", "description": "YouTube title, max 60 chars, ends with #shorts"},
+        "title": {"type": "string", "description": "YouTube title: starts with \"He\" or \"She\", then a number and a mystery/curiosity twist, max 60 chars including \" #shorts\" (e.g. \"He Lost $7 Billion and Nobody Noticed for a Year #shorts\")"},
         "description": {"type": "string"},
         "hashtags": {"type": "array", "items": {"type": "string"}},
-        "hook_text": {"type": "string", "description": "2 short ALL CAPS lines separated by \\n, shown on top in the first seconds"},
+        "hook_text": {"type": "string", "description": "2 short ALL CAPS lines separated by \\n summarising line 1, shown on top only while line 1 plays"},
         "highlight_words": {"type": "array", "items": {"type": "string"},
                             "description": "UPPERCASE words/numbers to colour yellow in captions"},
         "first_comment": {"type": "string", "description": "comment the channel posts and pins, max 150 chars"},
@@ -37,10 +37,18 @@ fortunes lost, told like a thriller (e.g. "He lost $20 billion in 48 hours", "He
 in one day betting against a country").
 
 Rules:
-- 40-55 seconds of narration (about 110-140 words), 10-14 lines, one sentence or two very short ones per line.
-- Line 1 is the hook: a shocking concrete fact with a number. Line 2 twists it. No intro, no "in this video".
+- 25-35 seconds of narration (about 65-90 words), 7-10 lines, one sentence or two very short ones per line.
+- Prefer stories with one person at the centre over stories about companies, banks or markets.
+- Line 1 is the hook: max 10 words, the most shocking fact with its number, about a person.
+  Never open with a date or context ("In 1995, ..." is forbidden). No intro, no "in this video".
+  Example: "This man lost twenty billion dollars in forty-eight hours."
+- Structure: hook -> how it happened -> the twist -> the consequence. Only the turns, no filler context.
 - Write numbers as words when spoken ("twenty billion dollars") so the TTS reads them well.
-- Last line: a short call to follow ("Follow for more true stories of fortunes made and lost.").
+- Last line: NO call to follow or subscribe. It must lead back into line 1 so the video loops
+  (e.g. last line "...All because of this man." -> line 1 "This man lost twenty billion dollars...").
+- title: starts with "He" or "She", then a number and a mystery or curiosity twist, max 60 chars
+  including " #shorts". Best model: "He Lost $7 Billion and Nobody Noticed for a Year #shorts".
+- hook_text: 2 short ALL CAPS lines summarising line 1 (shown only while line 1 plays).
 - Only well-established facts. If unsure of a detail, leave it out.
 - Exactly 8 images. Each prompt: cinematic, photo-realistic, dark moody lighting, film grain, vertical
   composition, "no text, no logos". Never depict a real person's face: use silhouettes, hands,

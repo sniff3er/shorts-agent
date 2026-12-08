@@ -48,7 +48,7 @@ def tick():
     return np.sin(2 * np.pi * 2200 * np.arange(n) / SR) * _env(n, 0.0005, 0.012) * 0.7
 
 
-GEN = {"whoosh": (whoosh, 0.35), "impact": (impact, 0.9), "riser": (riser, 0.45), "tick": (tick, 0.5)}
+GEN = {"whoosh": (whoosh, 0.35), "impact": (impact, 0.22), "riser": (riser, 0.45), "tick": (tick, 0.5)}
 
 
 def build_track(timing: list[dict], total: float, out_dir: str) -> str:
