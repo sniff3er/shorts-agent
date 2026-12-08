@@ -1,0 +1,31 @@
+{
+ "slug": "eike_batista",
+ "title": "He Lost $34 Billion in 18 Months #shorts",
+ "description": "Eike Batista promised to become the richest man on Earth. Then the oil he promised never came, and one of the biggest fortunes in Brazil collapsed.\nFollow for more stories of money that vanished overnight.",
+ "hashtags": ["finance", "money", "billionaire", "brazil", "business", "history"],
+ "hook_text": "HE LOST\n$34 BILLION",
+ "highlight_words": ["THIRTY-FOUR BILLION", "BILLION", "RICHEST MAN", "SEVENTH", "OIL", "DRY", "BANKRUPT", "THIRTY"],
+ "first_comment": "Fraud, or just a man who believed his own hype? Where would you draw the line? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic silhouette of a billionaire in a suit seen from behind, face not visible, standing on a skyscraper balcony above Rio de Janeiro at sunset, dramatic light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic luxury yacht and sports cars in front of a mansion in Rio de Janeiro at golden hour, opulent mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic offshore oil platform in the Atlantic ocean at dusk, dramatic sky, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic boardroom with executives in suits looking at a huge screen with a rising golden chart, bright optimistic lighting, faces not visible, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic oil drill pipe pulled out of the sea, completely dry, empty, grey stormy light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stock market screens glowing red, numbers plunging, dark trading room, motion blur, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic abandoned unfinished shipyard and rusty cranes at dawn, fog, somber mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty prison corridor with a single barred window, cold light, somber mood, film grain, vertical composition, no text"}
+ ],
+ "lines": [
+  {"text": "This man lost thirty-four billion dollars.", "img": 0, "sfx": "none"},
+  {"text": "Eike Batista, Brazil. The seventh richest man on Earth.", "img": 1, "sfx": "impact"},
+  {"text": "He swore he would become number one.", "img": 3, "sfx": "riser"},
+  {"text": "His secret weapon was oil, buried deep under the Atlantic.", "img": 2, "sfx": "tick"},
+  {"text": "Investors poured in billions.", "img": 3, "sfx": "none"},
+  {"text": "Then the wells came up almost dry.", "img": 4, "sfx": "impact"},
+  {"text": "His shares crashed. His empire went bankrupt.", "img": 5, "sfx": "riser"},
+  {"text": "In eighteen months, nearly everything was gone.", "img": 6, "sfx": "impact"},
+  {"text": "Years later, he was sentenced to prison for bribery.", "img": 7, "sfx": "none"},
+  {"text": "The richest man dream ended. All because of this man.", "img": 0, "sfx": "none"}
+ ]
+}
