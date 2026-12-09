@@ -1,0 +1,31 @@
+{
+ "slug": "choe_facebook",
+ "title": "He Painted Walls and Got $200 Million #shorts",
+ "description": "A graffiti artist chose Facebook shares over cash for painting its first office. Years later, the paint job was worth a fortune.\nFollow for more stories of fortunes made overnight.",
+ "hashtags": ["finance", "money", "facebook", "startup", "investing", "history"],
+ "hook_text": "HE PAINTED WALLS\nGOT $200 MILLION",
+ "highlight_words": ["TWO HUNDRED", "MILLION", "SIXTY THOUSAND", "SHARES", "CASH", "DOLLARS"],
+ "first_comment": "Cash or shares in a startup nobody trusted: which one would you have taken? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic graffiti artist seen from behind, face not visible, spray painting a huge colorful mural on an office wall, dramatic lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic early 2000s startup office at night, empty desks, glowing monitors, cardboard boxes, dark moody lighting, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic close-up of a stack of cash on a desk next to a single paper contract, a hand hovering between them, tense mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic hand holding a pen over a contract, signing it, shallow depth of field, dramatic light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic friends laughing and shaking heads in a dim bar, seen from behind and in silhouette, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stock exchange building facade with a huge crowd and flashing lights on opening day, golden hour, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic phone screen glowing in the dark showing rising green numbers, a silhouette of a man looking at it, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic paint-splattered boots and empty spray cans on a concrete floor, a golden light beam falling on them, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "This artist painted walls and got two hundred million dollars.", "img": 0, "sfx": "none"},
+  {"text": "David Choe, a graffiti artist, was hired to paint Facebook's first real office.", "img": 1, "sfx": "impact"},
+  {"text": "The young company offered him cash. About sixty thousand dollars.", "img": 2, "sfx": "tick"},
+  {"text": "Or shares in a startup nobody trusted.", "img": 2, "sfx": "riser"},
+  {"text": "He took the shares.", "img": 3, "sfx": "impact"},
+  {"text": "Friends laughed. A website for college kids?", "img": 4, "sfx": "none"},
+  {"text": "Seven years later, Facebook went public.", "img": 5, "sfx": "whoosh"},
+  {"text": "His paint job was suddenly worth about two hundred million dollars.", "img": 6, "sfx": "impact"},
+  {"text": "He painted walls. They paid him with a fortune.", "img": 7, "sfx": "tick"},
+  {"text": "All because of this artist.", "img": 0, "sfx": "none"}
+ ]
+}
