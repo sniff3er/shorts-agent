@@ -1,0 +1,30 @@
+{
+ "slug": "allen_stanford",
+ "title": "He Stole $7 Billion and Was Knighted First #shorts",
+ "description": "Allen Stanford sold 'safe' certificates of deposit from Antigua. It was one of the biggest Ponzi schemes in history, and he got one hundred and ten years.\nFollow for more stories of money that vanished overnight.",
+ "hashtags": ["finance", "money", "ponzi", "scam", "billionaire", "history"],
+ "hook_text": "HE STOLE\n$7 BILLION",
+ "highlight_words": ["SEVEN BILLION", "BILLION", "KNIGHT", "SAFE", "TWO THOUSAND NINE", "ONE HUNDRED AND TEN YEARS", "TENS OF THOUSANDS"],
+ "first_comment": "Would you have trusted a knighted billionaire with your savings? Be honest. 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic silhouette of a man in a suit seen from behind, face not visible, standing on a Caribbean mansion terrace at dusk, palm trees, dramatic light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic cricket stadium at night under floodlights, huge crowd, a briefcase of cash on a table in the foreground, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic small Caribbean island bank office with palm trees outside, glowing windows at night, moody lighting, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic elderly couple's hands holding a stack of paper certificates over a kitchen table, warm lamp light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic private jet and luxury yacht at a tropical marina at sunset, opulent mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic federal agents in dark jackets seen from behind entering a glass office building at dawn, flashing lights, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty vault with open door and bare shelves, cold light, somber mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic prison corridor with steel doors fading into darkness, cold light, somber mood, film grain, vertical composition, no text"}
+ ],
+ "lines": [
+  {"text": "This man stole seven billion dollars from his own clients.", "img": 0, "sfx": "none"},
+  {"text": "Allen Stanford, a Texan, was a billionaire and a knight.", "img": 1, "sfx": "impact"},
+  {"text": "His Caribbean bank sold certificates with returns no other bank could match.", "img": 2, "sfx": "none"},
+  {"text": "Tens of thousands of people trusted him with their savings.", "img": 3, "sfx": "tick"},
+  {"text": "But the money was never safe. He spent it on his own empire.", "img": 4, "sfx": "riser"},
+  {"text": "Then, in two thousand nine, federal agents closed in.", "img": 5, "sfx": "impact"},
+  {"text": "Seven billion dollars, gone.", "img": 6, "sfx": "tick"},
+  {"text": "He was sentenced to one hundred and ten years in prison.", "img": 7, "sfx": "impact"},
+  {"text": "The knight of Antigua, finished. All because of this man.", "img": 0, "sfx": "none"}
+ ]
+}

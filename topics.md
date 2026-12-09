@@ -43,3 +43,4 @@
 - 2026-12-08 | lucas_merch | He Gave Up $500,000 and Got $4 Billion (George Lucas, Star Wars merchandising, Disney 2012)
 - 2026-12-08 | eike_batista | He Lost $34 Billion in 18 Months (Eike Batista, EBX/OGX, Brazil)
 - 2026-12-09 | choe_facebook | He Painted Walls and Got $200 Million (David Choe, Facebook shares, 2005)
+- 2026-12-09 | allen_stanford | He Stole $7 Billion and Was Knighted First (Allen Stanford, Stanford Financial Ponzi)
