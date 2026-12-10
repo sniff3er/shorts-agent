@@ -1,0 +1,898 @@
+{
+ "kind": "long",
+ "slug": "kerviel",
+ "short_slug": "kerviel",
+ "title": "How One Trader Secretly Bet €50 Billion and Lost $7 Billion",
+ "description": "In January 2008, a junior trader at Société Générale was found holding €50 billion of secret bets, more than his whole bank was worth. Unwinding them cost €4.9 billion (about $7 billion). This is the full story of Jérôme Kerviel: how he hid it for more than a year, the weekend it all came out, and the trial that still divides France.",
+ "hashtags": [
+  "kerviel",
+  "societegenerale",
+  "roguetrader",
+  "finance",
+  "truestory"
+ ],
+ "first_comment": "Rogue trader acting alone, or a bank that looked away while he made money? Pick a side 👇",
+ "thumbnail_text": "€50 BILLION\nHIDDEN",
+ "thumbnail_prompt": "Cinematic photo-realistic young trader seen from behind, face not visible, standing on the right side of the frame in front of a wall of glowing red crashing trading screens, the left half of the image is dark and empty, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos",
+ "highlight_words": [
+  "FIFTY BILLION",
+  "SEVEN BILLION",
+  "FOUR POINT NINE BILLION",
+  "ONE POINT FOUR BILLION",
+  "FIVE BILLION",
+  "FOUR MILLION",
+  "ONE MILLION",
+  "FIVE YEARS"
+ ],
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic young trader seen from behind, face not visible, alone at a desk with six glowing monitors on an empty trading floor at night, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic modern glass skyscrapers of the La Defense business district in Paris at night, lights in the windows, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic small Breton harbour town at dawn, fishing boats, grey stone houses, mist, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic quiet ordinary family kitchen in a small French town, morning light through the window, a school bag on a chair, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic bank back office at night, rows of desks with stacks of paperwork under fluorescent light, empty chairs, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of young man's hands typing fast on a keyboard, reflections of trading screens, shallow depth of field, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic trading screens full of blue and green futures charts and candlesticks, no readable numbers, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of hands sliding printed order tickets into a folder in a dark office, secretive mood, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic desk calendar with untouched pages next to a cold cup of coffee and a desk lamp at night, lonely mood, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic computer monitor in a dark office showing red warning triangle icons blinking, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic glass meeting room at night with two managers seen from behind talking, city lights outside, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic unopened champagne bottle and glasses on a trading desk at year end, festive lights reflected on screens, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stock chart on a big screen rising steeply in bright green, dark trading room, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic massive steel bank vault door half open, cold light, dramatic shadows, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic towering stacks of euro banknotes in a dark room under a single spotlight, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic antique brass balance scale on a dark wooden desk, one side heavier, dramatic spotlight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic trading screens glowing red with crashing charts in a dark office, papers scattered, panic mood, no readable numbers, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty corporate office on a Saturday, pale daylight, one desk lamp still on, chairs pushed back, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic tense meeting room, a young man seen from behind sitting alone facing a long table of executives in silhouette, faces not visible, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic black desk phone ringing on a cluttered trading desk at night, glowing screens behind, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic chaotic Monday morning trading floor, traders seen from behind shouting into phones, red screens, motion blur, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic newspaper stand at dawn with stacks of financial newspapers, headlines blurred and unreadable, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic crowd of journalists and TV cameras outside a glass skyscraper at night, camera flashes, people seen from behind, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic blue police lights reflecting on wet asphalt near a mountain border road at night, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Paris Palais de Justice courthouse exterior on a grey rainy day, stone columns, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic French courtroom interior with wooden benches and tall windows, empty, cold light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic judge's wooden gavel on a bench, close-up, cold window light, somber mood, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic lone walker with a backpack seen from behind on a long empty road through the Italian countryside at sunset, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic St Peter's Square in Rome at dawn, empty, soft golden light, colonnade, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic heavy prison gate with barbed wire at dusk, cold light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty trading desk with a pushed-back office chair and switched-off monitors, morning light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hourglass with sand running out on a dark desk, close-up, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic chessboard with a fallen black king, close-up, dramatic side light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic fog over the Seine river in Paris at night, street lamps, bridges, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a man seen from behind on a Paris bridge looking at the city lights, face not visible, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic pile of shredded documents in a dark office, a shredder light glowing, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic rows of servers in a dark data center with blinking blue and red lights, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic long row of dominoes falling in a dark room, dramatic light, motion, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty long boardroom table with leather chairs at night, city skyline through the windows, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic sunrise over the La Defense business district in Paris, glass towers reflecting gold light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "This man secretly bet fifty billion euros, and nobody noticed.",
+   "img": 0,
+   "sfx": "none",
+   "chapter": "The Bet Nobody Saw"
+  },
+  {
+   "text": "Fifty billion. More than his entire bank was worth.",
+   "img": 14,
+   "sfx": "tick"
+  },
+  {
+   "text": "He was not a star. He was a junior trader, on a modest salary.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "And when his bank finally found out, it lost almost five billion euros in three days.",
+   "img": 16,
+   "sfx": "impact"
+  },
+  {
+   "text": "About seven billion dollars.",
+   "img": 16,
+   "sfx": "tick"
+  },
+  {
+   "text": "But the real mystery is not how he lost it.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "It's how one young man hid it from one of the biggest banks in Europe.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "For more than a year.",
+   "img": 31,
+   "sfx": "riser"
+  },
+  {
+   "text": "His name is Jerome Kerviel.",
+   "img": 2,
+   "sfx": "impact",
+   "chapter": "The Kid From Brittany"
+  },
+  {
+   "text": "He grew up in a small town in Brittany, on the west coast of France.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "His family was ordinary. No bankers, no connections.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "He studied finance at university in Lyon.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "Not at the elite schools that feed the big Paris banks.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "In 2000, he joined Societe Generale, one of the largest banks in France.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "But not on the trading floor. In the back office.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "His job was checking other people's trades.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Matching orders. Confirming numbers. Finding mistakes.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "It was boring work. But it taught him something dangerous.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "He learned exactly how the bank's control systems worked.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "Which checks ran when. Which alarms fired. And which ones nobody really watched.",
+   "img": 9,
+   "sfx": "riser"
+  },
+  {
+   "text": "In 2005, he got his chance.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "He was promoted to a trading desk called Delta One.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "The name sounds exotic. The job was supposed to be simple.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "The desk traded futures on stock market indexes.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "Bets on whole markets, like Germany's DAX or Europe's Euro Stoxx.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "But every bet was supposed to be hedged.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "Buy here, sell there. Small profits, almost no risk.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "That was the rule.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "Kerviel had other plans.",
+   "img": 5,
+   "sfx": "impact"
+  },
+  {
+   "text": "At first, the bets were small.",
+   "img": 5,
+   "sfx": "none",
+   "chapter": "The Secret Bets"
+  },
+  {
+   "text": "He took positions on where the market was going, with nothing to cover them.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "That's not hedging. That's gambling with the bank's money.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "To hide it, he did something simple, and brilliant.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "For every real bet, he entered a fake trade in the opposite direction.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "On the screen, his book looked perfectly balanced.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "In reality, the bank was exposed to the full size of his bets.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "The fake trades were built to disappear before anyone checked them.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "He knew when the controls ran. He had worked there.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "So he would cancel a fake trade just in time, and enter a new one.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Again. And again. And again.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "It worked.",
+   "img": 0,
+   "sfx": "impact"
+  },
+  {
+   "text": "In 2007, the markets turned wild.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "And his secret bets started to pay off.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "By the end of that year, his hidden positions showed a profit of around one point four billion euros.",
+   "img": 14,
+   "sfx": "tick"
+  },
+  {
+   "text": "One point four billion. From a junior trader.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "And he couldn't tell anyone.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "Officially, he reported a much smaller profit.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "The rest, he hid.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Think about that.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "He was hiding not his losses, but his winnings.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "Because a profit that big would have raised one simple question.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "How?",
+   "img": 10,
+   "sfx": "impact"
+  },
+  {
+   "text": "There were warnings.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "Internal systems flagged his trades again and again over the months.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "Each time, he had an explanation.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "A typing error. A trade about to be cancelled. A confirmation that would come later.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "And each time, people believed him.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "There was one more strange detail.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "He almost never took a day off.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "In banking, that is a classic red flag.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "When you are hiding something, you cannot let anyone else look at your book.",
+   "img": 8,
+   "sfx": "riser"
+  },
+  {
+   "text": "In January 2008, Kerviel made his biggest move yet.",
+   "img": 0,
+   "sfx": "impact",
+   "chapter": "Fifty Billion"
+  },
+  {
+   "text": "He bet that European stock markets would go up.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "Not a little.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "His positions grew to around fifty billion euros.",
+   "img": 14,
+   "sfx": "tick"
+  },
+  {
+   "text": "At that moment, the whole of Societe Generale was worth less than that on the stock market.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "One junior trader, at his desk in Paris.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "Holding a bet bigger than his entire bank.",
+   "img": 13,
+   "sfx": "impact"
+  },
+  {
+   "text": "And the markets were already shaking.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "The American housing crisis was spreading.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "Banks around the world were nervous.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "Instead of going up, European stocks started to fall.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "Every day, his hidden losses grew.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "And now there was no fake trade big enough to cover them.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Around Friday, January eighteenth, the bank's controllers found a trade they could not explain.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "It was supposedly with another bank.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "They called that bank to check.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "The other bank had never heard of it.",
+   "img": 19,
+   "sfx": "impact"
+  },
+  {
+   "text": "That weekend, the bank called Kerviel in.",
+   "img": 17,
+   "sfx": "none",
+   "chapter": "The Weekend"
+  },
+  {
+   "text": "Executives questioned him for hours.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "Piece by piece, the truth came out.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "The fake trades. The hidden bets.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "And the number at the bottom of it all.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "Fifty billion euros of open positions, sitting on the bank's books.",
+   "img": 14,
+   "sfx": "tick"
+  },
+  {
+   "text": "The bank's top managers were stunned.",
+   "img": 38,
+   "sfx": "none"
+  },
+  {
+   "text": "And they had a terrible choice to make.",
+   "img": 38,
+   "sfx": "none"
+  },
+  {
+   "text": "If the market found out, other traders would bet against them.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "Prices would fall even further.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "So they decided to sell everything, quietly, and fast.",
+   "img": 20,
+   "sfx": "riser"
+  },
+  {
+   "text": "On Monday, January twenty-first, they started selling.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "That same day, stock markets around the world crashed.",
+   "img": 16,
+   "sfx": "impact"
+  },
+  {
+   "text": "Fears of an American recession sent prices tumbling.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "And Societe Generale was selling into the panic.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "Billions of euros of futures, dumped onto a falling market.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "It took three days.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "When it was over, the loss was four point nine billion euros.",
+   "img": 14,
+   "sfx": "impact"
+  },
+  {
+   "text": "Around seven billion dollars.",
+   "img": 14,
+   "sfx": "tick"
+  },
+  {
+   "text": "At the time, the biggest trading loss ever blamed on a single trader.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "On January twenty-fourth, the bank told the world.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "A single trader. Fifty billion euros. Nearly five billion lost.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "The news exploded.",
+   "img": 22,
+   "sfx": "impact"
+  },
+  {
+   "text": "Overnight, Jerome Kerviel became the most famous trader on the planet.",
+   "img": 22,
+   "sfx": "none",
+   "chapter": "Rogue Trader or Scapegoat?"
+  },
+  {
+   "text": "His bank called him a fraudster who acted alone.",
+   "img": 38,
+   "sfx": "none"
+  },
+  {
+   "text": "But Kerviel told a very different story.",
+   "img": 34,
+   "sfx": "none"
+  },
+  {
+   "text": "He said his bosses knew what he was doing.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "He said they looked away, as long as he was making money.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "And there was one fact that stood out.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "He hadn't stolen anything.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "Investigators found no hidden accounts. No secret fortune.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "He didn't do it to get rich.",
+   "img": 34,
+   "sfx": "none"
+  },
+  {
+   "text": "He did it, he said, to be a great trader. To make money for the bank.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "In 2010, he went on trial in Paris.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "The court found him guilty of breach of trust, forgery, and unauthorised computer use.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "He was sentenced to five years in prison, two of them suspended.",
+   "img": 26,
+   "sfx": "impact"
+  },
+  {
+   "text": "And then came the number that made headlines around the world.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "The court ordered him to repay the full loss.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "Four point nine billion euros.",
+   "img": 14,
+   "sfx": "tick"
+  },
+  {
+   "text": "One man. A bill he could never pay in a thousand lifetimes.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "He appealed, and lost again.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "Before going to prison, he did something nobody expected.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "He went to Rome and shook hands with Pope Francis.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "Then he walked hundreds of kilometres back toward France, on foot.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "At the border, the police were waiting.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "He spent a few months in prison, then was released with an electronic tag.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "And then, the story twisted again.",
+   "img": 33,
+   "sfx": "riser"
+  },
+  {
+   "text": "In 2014, France's highest court threw out the four point nine billion euro bill.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "The judges said the bank's own failures had to be taken into account.",
+   "img": 38,
+   "sfx": "none"
+  },
+  {
+   "text": "Two years later, a new court set the damages at one million euros.",
+   "img": 26,
+   "sfx": "impact"
+  },
+  {
+   "text": "Not four point nine billion. One million.",
+   "img": 14,
+   "sfx": "tick"
+  },
+  {
+   "text": "So who really lost seven billion dollars?",
+   "img": 32,
+   "sfx": "none",
+   "chapter": "Who Really Lost?"
+  },
+  {
+   "text": "Societe Generale survived.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Within weeks, it raised billions of euros in fresh money from investors and kept going.",
+   "img": 39,
+   "sfx": "none"
+  },
+  {
+   "text": "Its boss, Daniel Bouton, gave up his job as chief executive a few months later.",
+   "img": 38,
+   "sfx": "none"
+  },
+  {
+   "text": "French regulators fined the bank four million euros for its weak controls.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "Four million euros. Against a loss of almost five billion.",
+   "img": 15,
+   "sfx": "tick"
+  },
+  {
+   "text": "As for Kerviel, he never got rich.",
+   "img": 34,
+   "sfx": "none"
+  },
+  {
+   "text": "He lost his job, his career, and his name.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "For years, he was simply the man who cost a bank seven billion dollars.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "But here's what still bothers people today.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "Fifty billion euros of secret bets.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "Warning after warning.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "More than a year of fake trades.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Could one junior trader really do all that alone?",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "Or did a whole bank look the other way, as long as the money kept coming?",
+   "img": 39,
+   "sfx": "impact"
+  },
+  {
+   "text": "Maybe we will never know.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "What we do know is that the system built to stop him didn't.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "And it took one phone call, to a bank that had never heard of his trade, to bring it all down.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "If you like stories like this, subscribe for more.",
+   "img": 39,
+   "sfx": "none"
+  }
+ ]
+}
