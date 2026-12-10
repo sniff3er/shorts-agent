@@ -7,7 +7,7 @@ Da un argomento a uno YouTube Short finito, in inglese (1080x1920, circa 50 seco
 | Script, prompt immagini, effetti, titolo e descrizione | Claude (`claude-opus-5-5`) |
 | Immagini | Cloudflare Workers AI, `flux-2-klein-4b` con ripiego su `flux-1-schnell` (gratis entro il limite giornaliero) |
 | Voce | Kokoro `am_michael` (gira sul tuo PC, gratis, ok per canali monetizzati) |
-| Effetti sonori | generati da zero (whoosh, colpi, tensione, tick) |
+| Effetti sonori | pacchetto nel repository privato `sniff3er/shorts-sfx` (whoosh, colpi, riser, glitch, scatti, tastiera; uno diverso ogni volta), più quelli generati da zero |
 | Montaggio | ffmpeg: zoom lenti, sottotitoli con numeri in giallo, scritta d'apertura |
 
 ## Installazione (una volta sola)
@@ -55,6 +55,13 @@ Il risultato è in `output/<nome>/`: il video `short_<nome>.mp4` e il file
 
 Prima di pubblicare: guarda il video, ricontrolla i fatti e in YouTube Studio segna
 "Contenuti alterati o sintetici" (le immagini IA sono realistiche).
+
+## Effetti sonori
+
+`sfx.py` cerca i suoni nella cartella `shorts-sfx` accanto a questo progetto (oppure in
+`SHORTS_SFX_DIR`): una sottocartella per tipo (`whoosh`, `impact`, `riser`, `glitch`, `shutter`,
+`typing`). Per aggiungerne basta mettere un mp3 nella sottocartella giusta. Se la cartella
+manca usa solo i suoni generati da zero.
 
 ## Video lunghi (`long.py`)
 

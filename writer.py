@@ -4,7 +4,7 @@ import json
 import anthropic
 
 MODEL = "claude-opus-5-5"
-SFX = ["none", "whoosh", "impact", "riser", "tick"]
+SFX = ["none", "whoosh", "impact", "riser", "tick", "glitch", "shutter", "typing"]
 
 SCHEMA = {
     "type": "object",
@@ -54,8 +54,11 @@ Rules:
   composition, "no text, no logos". Never depict a real person's face: use silhouettes, hands,
   backs, places and objects instead. Reuse images across lines; change image every 1-2 lines.
 - sfx: "impact" on 3-4 key reveals, "riser" on the line right before the climax, "tick" on a
-  money figure, otherwise "none". Whooshes on image changes are added automatically, so use
-  "whoosh" rarely.
+  money figure. Use the others at most once each, only where they fit the line: "glitch" when
+  something breaks or turns out fake (a crash, a fraud exposed, a system failure), "shutter" on
+  a photo, a document, a headline or evidence, "typing" on computers, trading screens, code or
+  emails. Otherwise "none". Whooshes on image changes are added automatically (a different sound
+  each time), so use "whoosh" rarely.
 - highlight_words: the key numbers and money words as they appear in the text, uppercase.
 - first_comment: the comment the channel pins under the Short to start the discussion. A sharp
   either/or or "what would you do" question tied to this story, easy to answer in a few words,

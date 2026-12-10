@@ -1,5 +1,13 @@
-"""Step 4: original sound effects synthesised from scratch (no copyright issues)."""
+"""Step 4: sound effects track.
+
+Uses the sound pack in the private repository sniff3er/shorts-sfx (cloned next to this one, or
+SHORTS_SFX_DIR): one folder per cue type, a different sound each time. The original synthesised
+whoosh/impact/riser/tick stay in the mix as extra options, and are the only ones used when the
+pack is missing.
+"""
+import glob
 import os
+import random
 
 import numpy as np
 import soundfile as sf
@@ -48,26 +56,82 @@ def tick():
     return np.sin(2 * np.pi * 2200 * np.arange(n) / SR) * _env(n, 0.0005, 0.012) * 0.7
 
 
-GEN = {"whoosh": (whoosh, 0.35), "impact": (impact, 0.22), "riser": (riser, 0.45), "tick": (tick, 0.5)}
+GEN = {"whoosh": whoosh, "impact": impact, "riser": riser, "tick": tick}
+# Cue types and their level in the mix (every sound is first normalised to peak 1).
+GAIN = {"whoosh": 0.22, "impact": 0.24, "riser": 0.28, "tick": 0.35,
+        "glitch": 0.17, "shutter": 0.22, "typing": 0.12}
+# "peak": the loudest moment lands on the cue time (whoosh on the cut, riser on the line);
+# otherwise the sound starts at the cue time.
+PEAK_ALIGNED = {"whoosh", "riser"}
+FALLBACK = {"glitch": "tick", "shutter": "tick", "typing": None}  # when the pack is missing
+CUES = ["none", *GAIN]  # allowed "sfx" values in scripts
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SFX_DIR = os.environ.get("SHORTS_SFX_DIR") or os.path.join(os.path.dirname(HERE), "shorts-sfx")
+
+
+def _norm(x):
+    return x / (np.abs(x).max() or 1)
+
+
+def _load(path):
+    x, sr = sf.read(path, dtype="float32", always_2d=True)
+    x = x.mean(axis=1)
+    if sr != SR:
+        x = np.interp(np.arange(int(len(x) * SR / sr)) * sr / SR, np.arange(len(x)), x)
+    return _norm(x)
+
+
+def load_pools():
+    """{cue: [sound arrays]}: the pack's sounds plus the synthesised ones."""
+    pools = {k: [_norm(f())] for k, f in GEN.items()}
+    for cue in GAIN:
+        for f in sorted(glob.glob(os.path.join(SFX_DIR, cue, "*.mp3")) + glob.glob(os.path.join(SFX_DIR, cue, "*.wav"))):
+            pools.setdefault(cue, []).append(_load(f))
+    return pools
+
+
+def _peak(x):
+    env = np.convolve(np.abs(x), np.ones(480) / 480, mode="same")  # 10 ms
+    return int(env.argmax())
 
 
 def build_track(timing: list[dict], total: float, out_dir: str) -> str:
     track = np.zeros(int(SR * (total + 3)))
-    cache = {k: f() for k, (f, _) in GEN.items()}
+    pools = load_pools()
+    n_pack = sum(len(v) for v in pools.values()) - len(GEN)
+    print(f"[shorts] sfx: {n_pack} sounds from {SFX_DIR}" if n_pack else
+          f"[shorts] sfx: pack not found at {SFX_DIR}, synthesised sounds only", flush=True)
+    rng = random.Random(os.path.basename(os.path.abspath(out_dir)))  # same video, same sounds
+    last = {}
 
-    def put(name, at):
-        x = cache[name] * GEN[name][1]
-        if name == "riser":
-            at -= len(x) / SR  # riser ends where the line starts
-        i = max(int(at * SR), 0)
+    def pick(cue):
+        while cue and cue not in pools:
+            cue = FALLBACK.get(cue)
+        if not cue:
+            return None, None
+        options = [i for i in range(len(pools[cue])) if i != last.get(cue)] or [0]
+        last[cue] = rng.choice(options)
+        return cue, pools[cue][last[cue]]
+
+    def put(cue, at):
+        cue, x = pick(cue)
+        if x is None:
+            return
+        x = x * GAIN[cue]
+        if cue in PEAK_ALIGNED:
+            at -= _peak(x) / SR
+        i = int(at * SR)
+        if i < 0:
+            x, i = x[-i:], 0
         track[i:i + len(x)] += x[:len(track) - i]
 
     prev_img = None
     for i, t in enumerate(timing):
         if i > 0 and t["img"] != prev_img:
-            put("whoosh", t["start"] - 0.25)
+            put("whoosh", t["start"])
         prev_img = t["img"]
-        if t.get("sfx", "none") in GEN:
+        if t.get("sfx", "none") in GAIN:
             put(t["sfx"], t["start"])
     put("impact", 0.0)  # hit on the opening hook
     path = os.path.join(out_dir, "sfx.wav")

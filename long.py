@@ -100,7 +100,9 @@ Rules:
   composition, "no text, no logos". Never a real person's face: silhouettes, hands, backs,
   places, objects, documents, screens.
 - sfx: "impact" on key reveals (about one a minute), "riser" before each chapter's climax,
-  "tick" on money figures, otherwise "none".
+  "tick" on money figures, "glitch" when something breaks or turns out fake, "shutter" on photos,
+  documents, headlines or evidence, "typing" on computers, trading screens or emails (a few of
+  each per video, where they fit), otherwise "none".
 - title: max 70 chars, no #shorts, a number + a promise or mystery, may name the person.
 - thumbnail_text: max 5 words in 2 lines, ALL CAPS, with the number. thumbnail_prompt: one
   strong subject on the right half, empty dark space on the left for the text."""
