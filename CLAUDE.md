@@ -50,13 +50,18 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
    (the API cannot pin: remind the user to pin it in Studio, the command prints the link).
 8. Append a line to `topics.md` (date, slug, title), run `git pull --rebase origin main`, commit `topics.md` and
    `examples/<slug>.json` on `main` and push. Never commit `output/` or `models/`.
-9. Final message, 3-4 lines in Italian: title, length, YouTube link, scheduled time (New York and Rome), first comment to pin, replies posted, any fact you are less than sure of.
+9. Long video with the leftover quota (only after the Short is committed, never before, and
+   skip it if the Short was skipped for the quota): follow "Long videos" below with
+   `--max-images auto`. In progress = an `examples/long/<slug>.json` with no "(LONG)" line for it in
+   `topics.md`: resume it. None in progress: start a new one, unless the last "(LONG)" line in
+   `topics.md` is less than 3 days old.
+10. Final message, 3-4 lines in Italian: title, length, YouTube link, scheduled time (New York and Rome), first comment to pin, replies posted, any fact you are less than sure of; plus one line on the long video (images ready X/Y, or rendered and scheduled when).
 
 ## Long videos ("crea il video lungo" / "continua il video lungo")
 
 Two per week (published Tuesday and Friday 12:00 New York, `LONG_SLOTS` in `publisher.py`), 8-12 min,
-16:9: the full story behind one of our best Shorts. Images take 2 days of free quota, so start one
-on Sunday/Monday for Tuesday and on Wednesday/Thursday for Friday.
+16:9: the full story behind one of our best Shorts. Images use what the day's Shorts leave of the
+free quota (step 9 of the daily routine), so a video usually takes 1-2 days of images.
 
 1. `git pull origin main`. Pick the story: `python engager.py top` (only if YT_* variables exist)
    lists the most viewed uploads; take the best Short that has no `examples/long/<slug>.json` yet.
@@ -64,14 +69,16 @@ on Sunday/Monday for Tuesday and on Wednesday/Thursday for Friday.
 2. Write `examples/long/<slug>.json` yourself following the schema and `SYSTEM` rules in `long.py`
    (1,250-1,700 words, 4-7 chapters, 35-45 horizontal image prompts, thumbnail_text and
    thumbnail_prompt, short_slug). Same fact rules as the Shorts: only what is well documented.
-3. Run `python long.py --script examples/long/<slug>.json`. It makes at most 22 images a day
-   (thumbnail first) and stops with "still missing" when the rest must wait: commit the script,
-   tell the user, and on the next day run `python long.py --resume output/long_<slug>`.
+3. Commit `examples/long/<slug>.json` on `main` and push right away (so the other person sees
+   it is in progress), then run `python long.py --script examples/long/<slug>.json --max-images auto`
+   (next days: `python long.py --resume output/long_<slug> --max-images auto`). `auto` counts
+   today's Shorts in `topics.md`: both done = images until the quota runs out; one done = at most
+   28, leaving room for the other person's Short; none = no images. It stops with "still missing"
+   when the rest must wait for tomorrow; the quota error 4006 here is expected, not a problem.
    New images and `script.json` are pushed to the `long-images` branch (never merge it into main),
    so `--resume` works in a new container too: it restores them first. After editing a prompt
    and deleting `img/N.jpg`, the next run saves the change; use `--save` to push an edited
    `script.json` alone.
-   Cloudflare quota error 4006: stop and say so, as for Shorts.
 4. When it renders: no `WARNING:` lines, 8-12 min. Look at 6-8 frames spread over the video and at
    `thumbnail.jpg` (text readable, subject on the right). Bad image: delete `img/N.jpg`, change
    its prompt in `output/long_<slug>/script.json`, rerun `--resume`.
@@ -80,5 +87,4 @@ on Sunday/Monday for Tuesday and on Wednesday/Thursday for Friday.
    not verified it warns: tell the user to upload thumbnail.jpg in Studio). `send_later` 5 minutes
    after the slot for `engager.py pending` as for Shorts. Remind the user to set the long video as
    "Related video" of its Short in Studio (the API cannot).
-7. Append to `topics.md` with "(LONG)" after the title, commit `examples/long/<slug>.json` and
-   `topics.md` on `main`, push. Final message in Italian as for Shorts.
+7. Append to `topics.md` with "(LONG)" after the title, commit `topics.md` on `main`, push. Final message in Italian as for Shorts.

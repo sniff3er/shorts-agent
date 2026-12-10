@@ -4,9 +4,13 @@
   python long.py --script examples/long/barings.json     # start (or continue) a long video
   python long.py --resume output/long_barings            # continue / re-render after edits
   python long.py --resume output/long_barings --max-images 0   # render only, no new images
+  python long.py --resume output/long_barings --max-images auto  # daily routine, after the Short
 
 Images are spread over several days of the free Cloudflare quota: each run makes at most
 --max-images new ones (default 22, about 3,500 neurons, leaving room for the two daily Shorts).
+"--max-images auto" (daily routine, run AFTER making the day's Short) spends what the Shorts left:
+it counts today's Shorts in topics.md (UTC date, the quota resets at 00:00 UTC): with both done it
+goes on until the quota runs out, with one done it keeps room for the other, with none it waits.
 When some are still missing it stops (exit code 2) and says how many; run it again the next day.
 New images and script.json are pushed to the git branch "long-images" (see save/restore), so the
 next day a fresh cloud container picks up where the last one stopped.
@@ -33,6 +37,30 @@ from agent import DATE_START  # noqa: E402
 
 SPEED = 1.05  # a bit calmer than Shorts (1.12)
 MAX_IMAGES_PER_DAY = 22
+# --max-images auto: new images allowed by Shorts already made today (~160 neurons each out of
+# 10,000/day; a Short takes ~1,300 with 8 images, more with retries)
+AUTO_BUDGET = {0: 0, 1: 28, 2: 999}
+
+
+def shorts_today():
+    """Shorts listed in topics.md with today's UTC date (long videos are marked "(LONG)")."""
+    import datetime as dt
+    today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    try:
+        rows = open(os.path.join(HERE, "topics.md")).read().splitlines()
+    except OSError:
+        return 0
+    return sum(1 for r in rows if r.startswith(f"- {today} ") and "(LONG)" not in r)
+
+
+def image_budget(arg):
+    if arg != "auto":
+        return max(int(arg), 0)
+    n = shorts_today()
+    budget = AUTO_BUDGET[min(n, 2)]
+    log(f"{n} Short(s) made today: " + ("make the Short first, no images now" if not budget else
+        "using the rest of the quota" if n >= 2 else f"up to {budget} images, room left for the other Short"))
+    return budget
 
 # Script schema (examples/long/<slug>.json), written by Claude like the Shorts:
 #   kind            "long"
@@ -177,10 +205,16 @@ def _git(*args, cwd=HERE, check=True):
     return r
 
 
+def _pull():
+    r = _git("pull", "-q", "--rebase", "-X", "theirs", "origin", STORE_BRANCH, cwd=STORE, check=False)
+    if r.returncode:
+        _git("rebase", "--abort", cwd=STORE, check=False)
+
+
 def _open_store():
     """Worktree of STORE_BRANCH, up to date with origin; created (empty) if it does not exist."""
     if os.path.isdir(os.path.join(STORE, ".git")) or os.path.isfile(os.path.join(STORE, ".git")):
-        _git("pull", "-q", "--rebase", "origin", STORE_BRANCH, cwd=STORE, check=False)
+        _pull()
         return
     _git("worktree", "prune", check=False)
     if _git("fetch", "-q", "origin", STORE_BRANCH, check=False).returncode == 0:
@@ -234,7 +268,7 @@ def save(d):
             if _git("push", "-q", "-u", "origin", STORE_BRANCH, cwd=STORE, check=False).returncode == 0:
                 log(f"images saved on branch {STORE_BRANCH}")
                 return
-            _git("pull", "-q", "--rebase", "origin", STORE_BRANCH, cwd=STORE, check=False)
+            _pull()
         raise RuntimeError("push failed")
     except (RuntimeError, OSError) as e:
         log(f"WARNING: images NOT saved on branch {STORE_BRANCH} ({e}): "
@@ -245,8 +279,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--script", help="examples/long/<slug>.json")
     ap.add_argument("--resume", help="existing output/long_<slug> folder")
-    ap.add_argument("--max-images", type=int, default=MAX_IMAGES_PER_DAY,
-                    help="new images to generate in this run (free quota is shared with Shorts)")
+    ap.add_argument("--max-images", default=str(MAX_IMAGES_PER_DAY),
+                    help="new images to generate in this run (a number, or 'auto': what today's "
+                         "Shorts left of the free quota)")
     ap.add_argument("--save", action="store_true",
                     help="save script.json and images on the branch even if no new image was made "
                          "(after editing a prompt)")
@@ -282,7 +317,7 @@ def main():
     img_dir = os.path.join(d, "img")
     os.makedirs(img_dir, exist_ok=True)
     thumb = os.path.join(img_dir, "thumb.jpg")
-    budget = max(a.max_images, 0)
+    budget = image_budget(a.max_images)
     prompts = [i["prompt"] for i in script["images"]]
     snap = lambda: {f: os.path.getmtime(os.path.join(img_dir, f)) for f in os.listdir(img_dir)}
     before = snap()
@@ -293,6 +328,9 @@ def main():
             budget -= 1
         log(f"{len(prompts)} images ({images.MODEL}), up to {budget} new in this run")
         missing = images.generate_images(prompts, img_dir, size=images.HORIZONTAL, limit=budget)
+    except images.QuotaError:
+        missing = sum(not os.path.exists(os.path.join(img_dir, f"{i}.jpg")) for i in range(len(prompts)))
+        log("Cloudflare daily quota used up: stopping here for today")
     finally:  # also after a quota error: keep what was made
         if snap() != before or a.save:
             save(d)
