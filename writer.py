@@ -4,7 +4,7 @@ import json
 import anthropic
 
 MODEL = "claude-opus-5-5"
-SFX = ["none", "whoosh", "impact", "riser", "tick", "glitch", "shutter", "typing"]
+SFX = ["none", "whoosh", "impact", "riser", "tick", "glitch", "shutter", "typing", "coin", "cash", "register"]
 
 SCHEMA = {
     "type": "object",
@@ -53,8 +53,11 @@ Rules:
 - Exactly 8 images. Each prompt: cinematic, photo-realistic, dark moody lighting, film grain, vertical
   composition, "no text, no logos". Never depict a real person's face: use silhouettes, hands,
   backs, places and objects instead. Reuse images across lines; change image every 1-2 lines.
-- sfx: "impact" on 3-4 key reveals, "riser" on the line right before the climax, "tick" on a
-  money figure. Use the others at most once each, only where they fit the line: "glitch" when
+- sfx: "impact" on 3-4 key reveals, "riser" on the line right before the climax. Money sounds on
+  1-2 money lines: "cash" (bill counting machine) when a fortune piles up or big money is made,
+  "register" (ka-ching) on a sale, a deal, a payday or a price paid, "coin" on a small amount, a
+  tiny bet or money slipping away; "tick" on a bare number. Use the others at most once each,
+  only where they fit the line: "glitch" when
   something breaks or turns out fake (a crash, a fraud exposed, a system failure), "shutter" on
   a photo, a document, a headline or evidence, "typing" on computers, trading screens, code or
   emails. Otherwise "none". Whooshes on image changes are added automatically (a different sound

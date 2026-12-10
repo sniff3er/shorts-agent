@@ -56,10 +56,86 @@ def tick():
     return np.sin(2 * np.pi * 2200 * np.arange(n) / SR) * _env(n, 0.0005, 0.012) * 0.7
 
 
+# ---------- money sounds (synthesised, several variants each) ----------
+
+def _bp(x, lo, hi, order=2):
+    return sosfilt(butter(order, [lo, min(hi, SR / 2 - 100)], btype="band", fs=SR, output="sos"), x)
+
+
+def _ring(n, freqs, amps, taus, t0=0):
+    """Metallic ring: inharmonic sine partials with their own exponential decays."""
+    t = np.arange(n) / SR
+    return sum(a * np.sin(2 * np.pi * f * t + t0) * np.exp(-t / d) for f, a, d in zip(freqs, amps, taus))
+
+
+def coin(seed=0):
+    """A coin dropped on a table: a bright clink, a few bounces, then a short rattle."""
+    r = np.random.default_rng(100 + seed)
+    n = int(SR * 1.1)
+    out = np.zeros(n)
+    base = r.uniform(3300, 4300)
+    ratios = [1.0, 1.47, 2.09, 2.58, 3.3]
+    hits, t, gap, amp = [], 0.0, r.uniform(0.16, 0.22), 1.0
+    while amp > 0.06 and t < 0.95:
+        hits.append((t, amp))
+        t += gap
+        gap *= r.uniform(0.55, 0.7)
+        amp *= r.uniform(0.55, 0.7)
+    for i, (at, a) in enumerate(hits):
+        m = n - int(at * SR)
+        ring = _ring(m, [base * k * r.uniform(0.99, 1.01) for k in ratios],
+                     [1, .7, .5, .35, .2], [0.30, 0.22, 0.15, 0.10, 0.07] if i == 0 else [0.05] * 5)
+        click = _bp(r.standard_normal(m), 3000, 12000) * _env(m, 0.0002, 0.003) * 0.6
+        out[int(at * SR):] += a * (ring + click)
+    return out
+
+
+def cash(seed=0):
+    """Bill counting machine: motor whirr and fast paper flicks speeding up, then slowing down."""
+    r = np.random.default_rng(200 + seed)
+    dur = r.uniform(1.1, 1.5)
+    n = int(SR * dur)
+    t = np.arange(n) / SR
+    env = np.minimum(t / 0.08, 1) * np.minimum((dur - t) / 0.12, 1)
+    hz = r.uniform(95, 125)
+    motor = sosfilt(butter(2, 600, fs=SR, output="sos"), ((t * hz) % 1 - 0.5)) * 0.15 * env
+    out = motor + _bp(r.standard_normal(n), 200, 1200) * 0.05 * env
+    rate, at = r.uniform(24, 32), 0.05
+    while at < dur - 0.1:
+        k = int(at * SR)
+        m = min(int(SR * 0.012), n - k)
+        flick = _bp(r.standard_normal(m), 1500, 7000) * _env(m, 0.0004, 0.004) * r.uniform(0.6, 1.0)
+        thump = np.sin(2 * np.pi * 180 * np.arange(m) / SR) * _env(m, 0.0005, 0.006) * 0.25
+        out[k:k + m] += flick + thump
+        slow = 1 if at < dur - 0.3 else 1.6  # the stack runs out
+        at += slow / rate * r.uniform(0.9, 1.1)
+    return out
+
+
+def register(seed=0):
+    """Cash register "ka-ching": mechanical clunk and drawer, then a bright bell."""
+    r = np.random.default_rng(300 + seed)
+    n = int(SR * 1.3)
+    out = np.zeros(n)
+    m = int(SR * 0.09)
+    out[:m] += _bp(r.standard_normal(m), 300, 3000) * _env(m, 0.001, 0.025)  # "ka"
+    out[:m] += np.sin(2 * np.pi * 110 * np.arange(m) / SR) * _env(m, 0.001, 0.03) * 0.5
+    k = int(SR * r.uniform(0.11, 0.15))
+    f = r.uniform(1900, 2300)
+    out[k:] += _ring(n - k, [f, f * 2.76, f * 5.4, f * 1.5], [1, .45, .2, .3], [0.55, 0.3, 0.12, 0.4])  # "ching"
+    d0, dl = int(SR * 0.2), int(SR * 0.35)  # drawer sliding out
+    slide = _bp(r.standard_normal(dl), 150, 900) * np.sin(np.pi * np.arange(dl) / dl) * 0.25
+    out[d0:d0 + dl] += slide
+    return out
+
+
 GEN = {"whoosh": whoosh, "impact": impact, "riser": riser, "tick": tick}
+MONEY = {"coin": coin, "cash": cash, "register": register}
+MONEY_VARIANTS = 4
 # Cue types and their level in the mix (every sound is first normalised to peak 1).
 GAIN = {"whoosh": 0.22, "impact": 0.24, "riser": 0.28, "tick": 0.35,
-        "glitch": 0.17, "shutter": 0.22, "typing": 0.12}
+        "glitch": 0.17, "shutter": 0.22, "typing": 0.12,
+        "coin": 0.30, "cash": 0.24, "register": 0.30}
 # "peak": the loudest moment lands on the cue time (whoosh on the cut, riser on the line);
 # otherwise the sound starts at the cue time.
 PEAK_ALIGNED = {"whoosh", "riser"}
@@ -85,6 +161,7 @@ def _load(path):
 def load_pools():
     """{cue: [sound arrays]}: the pack's sounds plus the synthesised ones."""
     pools = {k: [_norm(f())] for k, f in GEN.items()}
+    pools.update({k: [_norm(f(i)) for i in range(MONEY_VARIANTS)] for k, f in MONEY.items()})
     for cue in GAIN:
         for f in sorted(glob.glob(os.path.join(SFX_DIR, cue, "*.mp3")) + glob.glob(os.path.join(SFX_DIR, cue, "*.wav"))):
             pools.setdefault(cue, []).append(_load(f))
@@ -99,7 +176,7 @@ def _peak(x):
 def build_track(timing: list[dict], total: float, out_dir: str) -> str:
     track = np.zeros(int(SR * (total + 3)))
     pools = load_pools()
-    n_pack = sum(len(v) for v in pools.values()) - len(GEN)
+    n_pack = sum(len(v) for v in pools.values()) - len(GEN) - len(MONEY) * MONEY_VARIANTS
     print(f"[shorts] sfx: {n_pack} sounds from {SFX_DIR}" if n_pack else
           f"[shorts] sfx: pack not found at {SFX_DIR}, synthesised sounds only", flush=True)
     rng = random.Random(os.path.basename(os.path.abspath(out_dir)))  # same video, same sounds

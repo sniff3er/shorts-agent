@@ -7,7 +7,7 @@ Da un argomento a uno YouTube Short finito, in inglese (1080x1920, circa 50 seco
 | Script, prompt immagini, effetti, titolo e descrizione | Claude (`claude-opus-5-5`) |
 | Immagini | Cloudflare Workers AI, `flux-2-klein-4b` con ripiego su `flux-1-schnell` (gratis entro il limite giornaliero) |
 | Voce | Kokoro `am_michael` (gira sul tuo PC, gratis, ok per canali monetizzati) |
-| Effetti sonori | pacchetto nel repository privato `sniff3er/shorts-sfx` (whoosh, colpi, riser, glitch, scatti, tastiera; uno diverso ogni volta), più quelli generati da zero |
+| Effetti sonori | pacchetto nel repository privato `sniff3er/shorts-sfx` (whoosh, colpi, riser, glitch, scatti, tastiera; uno diverso ogni volta), più quelli generati da zero, compresi i suoni dei soldi (monetina, contasoldi, registratore di cassa) |
 | Montaggio | ffmpeg: zoom lenti, sottotitoli con numeri in giallo, scritta d'apertura |
 
 ## Installazione (una volta sola)
