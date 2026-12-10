@@ -71,9 +71,9 @@ free quota (step 9 of the daily routine), so a video usually takes 1-2 days of i
    thumbnail_prompt, short_slug). Same fact rules as the Shorts: only what is well documented.
 3. Commit `examples/long/<slug>.json` on `main` and push right away (so the other person sees
    it is in progress), then run `python long.py --script examples/long/<slug>.json --max-images auto`
-   (next days: `python long.py --resume output/long_<slug> --max-images auto`). `auto` counts
-   today's Shorts in `topics.md`: both done = images until the quota runs out; one done = at most
-   28, leaving room for the other person's Short; none = no images. It stops with "still missing"
+   (next days: `python long.py --resume output/long_<slug> --max-images auto`). `auto` generates
+   until the quota runs out: each person has their own Cloudflare account, so after your Short the
+   rest is ours. It stops with "still missing"
    when the rest must wait for tomorrow; the quota error 4006 here is expected, not a problem.
    New images and `script.json` are pushed to the `long-images` branch (never merge it into main),
    so `--resume` works in a new container too: it restores them first. After editing a prompt

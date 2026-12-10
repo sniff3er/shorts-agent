@@ -66,8 +66,8 @@ python long.py --resume output/long_barings
 ```
 
 Le immagini (circa 40 più la miniatura) si generano con la quota gratuita avanzata dagli Short:
-con `--max-images auto`, da lanciare dopo aver fatto lo Short del giorno, il comando guarda quanti
-Short di oggi ci sono in `topics.md` e lascia spazio a quello che manca (oppure `--max-images N`). Quando mancano
+con `--max-images auto`, da lanciare dopo aver fatto lo Short del giorno, il comando genera
+immagini finché la quota non finisce (ognuno di voi ha il suo account Cloudflare) (oppure `--max-images N`). Quando mancano
 ancora immagini il comando si ferma e dice di rilanciarlo il giorno dopo con `--resume`.
 Le immagini già fatte vengono salvate nel branch `long-images` del repository (da non unire a
 `main`), così il giorno dopo si riparte anche da un altro computer o da una nuova sessione cloud.
