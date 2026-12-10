@@ -68,6 +68,8 @@ python long.py --resume output/long_barings
 Le immagini (circa 40 più la miniatura) si generano in 2 giorni: ogni esecuzione ne fa al massimo
 22 (opzione `--max-images`), così resta quota gratuita per gli Short del giorno. Quando mancano
 ancora immagini il comando si ferma e dice di rilanciarlo il giorno dopo con `--resume`.
+Le immagini già fatte vengono salvate nel branch `long-images` del repository (da non unire a
+`main`), così il giorno dopo si riparte anche da un altro computer o da una nuova sessione cloud.
 Il risultato è in `output/long_<nome>/`: `long_<nome>.mp4`, `thumbnail.jpg` (1280x720),
 `chapters.json` e `long_<nome>_upload.txt`. Si pubblica con
 `python publisher.py output/long_<nome> --slot auto` (martedì e venerdì alle 12:00 di New York).

@@ -67,8 +67,10 @@ on Sunday/Monday for Tuesday and on Wednesday/Thursday for Friday.
 3. Run `python long.py --script examples/long/<slug>.json`. It makes at most 22 images a day
    (thumbnail first) and stops with "still missing" when the rest must wait: commit the script,
    tell the user, and on the next day run `python long.py --resume output/long_<slug>`.
-   `output/` is not committed and the cloud container is temporary, so if the folder is gone the
-   next day, rerun with `--script` (the images already made are lost and are generated again).
+   New images and `script.json` are pushed to the `long-images` branch (never merge it into main),
+   so `--resume` works in a new container too: it restores them first. After editing a prompt
+   and deleting `img/N.jpg`, the next run saves the change; use `--save` to push an edited
+   `script.json` alone.
    Cloudflare quota error 4006: stop and say so, as for Shorts.
 4. When it renders: no `WARNING:` lines, 8-12 min. Look at 6-8 frames spread over the video and at
    `thumbnail.jpg` (text readable, subject on the right). Bad image: delete `img/N.jpg`, change

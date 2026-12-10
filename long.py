@@ -8,6 +8,8 @@
 Images are spread over several days of the free Cloudflare quota: each run makes at most
 --max-images new ones (default 22, about 3,500 neurons, leaving room for the two daily Shorts).
 When some are still missing it stops (exit code 2) and says how many; run it again the next day.
+New images and script.json are pushed to the git branch "long-images" (see save/restore), so the
+next day a fresh cloud container picks up where the last one stopped.
 
 Output: output/long_<slug>/long_<slug>.mp4, thumbnail.jpg, chapters.json and
 long_<slug>_upload.txt. publisher.py uploads it (see LONG_SLOTS there).
@@ -17,6 +19,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -160,23 +163,111 @@ def upload_text(s, chaps):
             + "NOTE: YouTube Studio -> \"Altered or synthetic content\" = Yes (realistic AI images).\n")
 
 
+# ---------- images kept between days ----------
+# The cloud container is temporary, so the images made on day 1 are saved on the git branch
+# STORE_BRANCH (never merged into main): long_<slug>/script.json and long_<slug>/img/*.jpg.
+STORE_BRANCH = "long-images"
+STORE = os.path.join(HERE, ".long-images")  # git worktree of STORE_BRANCH (git-ignored)
+
+
+def _git(*args, cwd=HERE, check=True):
+    r = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True)
+    if check and r.returncode:
+        raise RuntimeError(f"git {' '.join(args)}: {r.stderr.strip()}")
+    return r
+
+
+def _open_store():
+    """Worktree of STORE_BRANCH, up to date with origin; created (empty) if it does not exist."""
+    if os.path.isdir(os.path.join(STORE, ".git")) or os.path.isfile(os.path.join(STORE, ".git")):
+        _git("pull", "-q", "--rebase", "origin", STORE_BRANCH, cwd=STORE, check=False)
+        return
+    _git("worktree", "prune", check=False)
+    if _git("fetch", "-q", "origin", STORE_BRANCH, check=False).returncode == 0:
+        _git("worktree", "add", "-q", "-B", STORE_BRANCH, STORE, "FETCH_HEAD")
+    else:
+        _git("worktree", "add", "-q", "--orphan", "-b", STORE_BRANCH, STORE)
+
+
+def restore(d):
+    """Copy saved script.json and images into the output folder (only files it lacks)."""
+    try:
+        _open_store()
+    except RuntimeError as e:
+        log(f"WARNING: cannot read saved images ({e})")
+        return 0
+    src = os.path.join(STORE, os.path.basename(d))
+    if not os.path.isdir(src):
+        return 0
+    n = 0
+    for root, _, files in os.walk(src):
+        for f in files:
+            dst = os.path.join(d, os.path.relpath(os.path.join(root, f), src))
+            if not os.path.exists(dst):
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                shutil.copy2(os.path.join(root, f), dst)
+                n += f.endswith(".jpg")
+    if n:
+        log(f"restored {n} saved images from branch {STORE_BRANCH}")
+    return n
+
+
+def save(d):
+    """Commit and push script.json and images of this video to STORE_BRANCH."""
+    try:
+        _open_store()
+        name = os.path.basename(d)
+        dst = os.path.join(STORE, name)
+        os.makedirs(os.path.join(dst, "img"), exist_ok=True)
+        shutil.copy2(os.path.join(d, "script.json"), dst)
+        local = {f for f in os.listdir(os.path.join(d, "img")) if f.endswith(".jpg")}
+        for f in os.listdir(os.path.join(dst, "img")):
+            if f not in local:  # deleted to be regenerated
+                os.remove(os.path.join(dst, "img", f))
+        for f in local:
+            shutil.copy2(os.path.join(d, "img", f), os.path.join(dst, "img", f))
+        _git("add", "-A", name, cwd=STORE)
+        if _git("diff", "--cached", "--quiet", cwd=STORE, check=False).returncode == 0:
+            return
+        _git("commit", "-q", "-m", f"{name}: images", cwd=STORE)
+        for _ in range(4):
+            if _git("push", "-q", "-u", "origin", STORE_BRANCH, cwd=STORE, check=False).returncode == 0:
+                log(f"images saved on branch {STORE_BRANCH}")
+                return
+            _git("pull", "-q", "--rebase", "origin", STORE_BRANCH, cwd=STORE, check=False)
+        raise RuntimeError("push failed")
+    except (RuntimeError, OSError) as e:
+        log(f"WARNING: images NOT saved on branch {STORE_BRANCH} ({e}): "
+            f"they are lost if this container is reclaimed")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--script", help="examples/long/<slug>.json")
     ap.add_argument("--resume", help="existing output/long_<slug> folder")
     ap.add_argument("--max-images", type=int, default=MAX_IMAGES_PER_DAY,
                     help="new images to generate in this run (free quota is shared with Shorts)")
+    ap.add_argument("--save", action="store_true",
+                    help="save script.json and images on the branch even if no new image was made "
+                         "(after editing a prompt)")
     ap.add_argument("--voice", default="am_michael")
     ap.add_argument("--out", default=os.path.join(HERE, "output"))
     a = ap.parse_args()
 
     if a.resume:
         d = os.path.abspath(a.resume)
+        os.makedirs(d, exist_ok=True)
+        if not os.path.exists(os.path.join(d, "script.json")):
+            restore(d)  # new container: bring back yesterday's script and images
+        if not os.path.exists(os.path.join(d, "script.json")):
+            sys.exit(f"{d}: no script.json here nor on branch {STORE_BRANCH}; start with --script")
         script = json.load(open(os.path.join(d, "script.json")))
     elif a.script:
         script = json.load(open(a.script))
         d = os.path.join(os.path.abspath(a.out), f"long_{script['slug']}")
         os.makedirs(d, exist_ok=True)
+        if not os.path.exists(os.path.join(d, "script.json")):
+            restore(d)
         if os.path.exists(os.path.join(d, "script.json")):
             log("folder exists: keeping its script.json (edit that one, or delete it to restart)")
             script = json.load(open(os.path.join(d, "script.json")))
@@ -192,13 +283,19 @@ def main():
     os.makedirs(img_dir, exist_ok=True)
     thumb = os.path.join(img_dir, "thumb.jpg")
     budget = max(a.max_images, 0)
-    if not os.path.exists(thumb) and budget > 0:
-        log("thumbnail image")
-        images._gen(script["thumbnail_prompt"], thumb, size=images.HORIZONTAL)
-        budget -= 1
     prompts = [i["prompt"] for i in script["images"]]
-    log(f"{len(prompts)} images ({images.MODEL}), up to {budget} new in this run")
-    missing = images.generate_images(prompts, img_dir, size=images.HORIZONTAL, limit=budget)
+    snap = lambda: {f: os.path.getmtime(os.path.join(img_dir, f)) for f in os.listdir(img_dir)}
+    before = snap()
+    try:
+        if not os.path.exists(thumb) and budget > 0:
+            log("thumbnail image")
+            images._gen(script["thumbnail_prompt"], thumb, size=images.HORIZONTAL)
+            budget -= 1
+        log(f"{len(prompts)} images ({images.MODEL}), up to {budget} new in this run")
+        missing = images.generate_images(prompts, img_dir, size=images.HORIZONTAL, limit=budget)
+    finally:  # also after a quota error: keep what was made
+        if snap() != before or a.save:
+            save(d)
     missing += 0 if os.path.exists(thumb) else 1
     if missing:
         log(f"images: {len(prompts) + 1 - missing}/{len(prompts) + 1} ready, {missing} still missing. "
