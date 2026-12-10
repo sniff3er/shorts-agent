@@ -1,0 +1,101 @@
+{
+ "slug": "airbnb_cereal",
+ "title": "He Sold Cereal to Build a $100 Billion Company #shorts",
+ "description": "Broke, in debt and rejected by investors, Brian Chesky kept Airbnb alive by selling election-themed cereal boxes for $40 each. Twelve years later the company went public worth over $100 billion.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": [
+  "airbnb",
+  "startup",
+  "entrepreneur",
+  "money",
+  "business",
+  "success"
+ ],
+ "hook_text": "HE SOLD CEREAL\nFOR $100 BILLION",
+ "highlight_words": [
+  "HUNDRED-BILLION",
+  "FORTY DOLLARS",
+  "THIRTY THOUSAND",
+  "ONE HUNDRED BILLION",
+  "TWELVE YEARS",
+  "OBAMA O'S"
+ ],
+ "first_comment": "Would you have bought a $40 box of cereal to keep a stranger's startup alive? Be honest 👇",
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic cramped San Francisco apartment living room at night, three inflatable air mattresses on the wooden floor with folded blankets, warm lamp light, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a young man seen from behind standing at a window overlooking San Francisco city lights at night, face not visible, lonely mood, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic close-up of a pile of envelopes, credit cards and overdue bills on a kitchen table under a single desk lamp, red warning stamps without readable words, tense noir mood, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hands folding and gluing colorful cardboard cereal boxes on a cluttered kitchen counter late at night, hundreds of flat boxes stacked around, dramatic warm light, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic close-up of hands counting a thick stack of US dollar bills next to a row of colorful cereal boxes on a table, dramatic side light, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic small startup office at night, plain unbranded black laptops with blank lids glowing on a messy desk, coffee cups, sticky notes on the wall, people seen from behind, film grain, vertical composition, no readable text, no logos, no brand marks"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stock exchange floor celebration, confetti falling, large screens glowing green with rising charts, crowd seen from behind, dramatic light, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic suitcase and a set of keys at the open door of a cozy apartment at dusk, warm welcoming light inside, film grain, vertical composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "This man sold cereal to build a hundred-billion-dollar company.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "Brian Chesky couldn't even pay his rent.",
+   "img": 1,
+   "sfx": "impact"
+  },
+  {
+   "text": "So he rented air mattresses on his floor to strangers.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "Investors laughed at the idea.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "Soon he was buried in credit card debt.",
+   "img": 2,
+   "sfx": "impact"
+  },
+  {
+   "text": "So he made cereal boxes for the election. Obama O's.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "Forty dollars a box. Thirty thousand dollars in sales.",
+   "img": 4,
+   "sfx": "tick"
+  },
+  {
+   "text": "That crazy hustle got Airbnb into Y Combinator.",
+   "img": 5,
+   "sfx": "riser"
+  },
+  {
+   "text": "Twelve years later, Airbnb went public worth over one hundred billion dollars.",
+   "img": 6,
+   "sfx": "impact"
+  },
+  {
+   "text": "A hundred-billion-dollar giant. All because of this man.",
+   "img": 7,
+   "sfx": "none"
+  }
+ ]
+}
