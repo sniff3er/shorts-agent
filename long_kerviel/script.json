@@ -2,8 +2,8 @@
  "kind": "long",
  "slug": "kerviel",
  "short_slug": "kerviel",
- "title": "How One Trader Secretly Bet \u20ac50 Billion and Lost $7 Billion",
- "description": "In January 2008, a junior trader at Soci\u00e9t\u00e9 G\u00e9n\u00e9rale was found holding \u20ac50 billion of secret bets, more than his whole bank was worth. Unwinding them cost \u20ac4.9 billion (about $7 billion). This is the full story of J\u00e9r\u00f4me Kerviel: how he hid it for more than a year, the weekend it all came out, and the trial that still divides France.",
+ "title": "How One Trader Secretly Bet €50 Billion and Lost $7 Billion",
+ "description": "In January 2008, a junior trader at Société Générale was found holding €50 billion of secret bets, more than his whole bank was worth. Unwinding them cost €4.9 billion (about $7 billion). This is the full story of Jérôme Kerviel: how he hid it for more than a year, the weekend it all came out, and the trial that still divides France.",
  "hashtags": [
   "kerviel",
   "societegenerale",
@@ -11,8 +11,8 @@
   "finance",
   "truestory"
  ],
- "first_comment": "Rogue trader acting alone, or a bank that looked away while he made money? Pick a side \ud83d\udc47",
- "thumbnail_text": "\u20ac50 BILLION\nHIDDEN",
+ "first_comment": "Rogue trader acting alone, or a bank that looked away while he made money? Pick a side 👇",
+ "thumbnail_text": "€50 BILLION\nHIDDEN",
  "thumbnail_prompt": "Cinematic photo-realistic young trader seen from behind, face not visible, standing on the right side of the frame in front of a wall of glowing red crashing trading screens, the left half of the image is dark and empty, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos",
  "highlight_words": [
   "FIFTY BILLION",
@@ -451,6 +451,11 @@
    "sfx": "none"
   },
   {
+   "text": "Because when a trader goes on holiday, someone else has to look after his positions.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
    "text": "When you are hiding something, you cannot let anyone else look at your book.",
    "img": 8,
    "sfx": "riser"
@@ -628,6 +633,11 @@
    "sfx": "none"
   },
   {
+   "text": "Three days of selling, while the bank told almost no one.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
    "text": "When it was over, the loss was four point nine billion euros.",
    "img": 14,
    "sfx": "impact"
@@ -656,6 +666,11 @@
    "text": "The news exploded.",
    "img": 22,
    "sfx": "impact"
+  },
+  {
+   "text": "Newspapers around the world put his face on the front page.",
+   "img": 21,
+   "sfx": "none"
   },
   {
    "text": "Overnight, Jerome Kerviel became the most famous trader on the planet.",
@@ -690,6 +705,11 @@
   },
   {
    "text": "He hadn't stolen anything.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "Not one euro of it went into his own pocket.",
    "img": 13,
    "sfx": "none"
   },
@@ -877,6 +897,11 @@
   {
    "text": "Maybe we will never know.",
    "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "Kerviel has always said he was a scapegoat.",
+   "img": 34,
    "sfx": "none"
   },
   {
