@@ -69,7 +69,7 @@ free quota (step 9 of the daily routine), so a video usually takes 1-2 days of i
    lists the most viewed uploads; take the best Short that has no `examples/long/<slug>.json` yet.
    Without YT_* variables, ask the user which Short did best.
 2. Write `examples/long/<slug>.json` yourself following the schema and `SYSTEM` rules in `long.py`
-   (1,250-1,700 words, 4-7 chapters, 35-45 horizontal image prompts, thumbnail_text and
+   (1,450-1,900 words, 4-7 chapters, 35-45 horizontal image prompts, thumbnail_text and
    thumbnail_prompt, short_slug). Same fact rules as the Shorts: only what is well documented.
 3. Commit `examples/long/<slug>.json` on `main` and push right away (so the next run sees
    it is in progress), then run `python long.py --script examples/long/<slug>.json --max-images auto`

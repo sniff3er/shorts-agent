@@ -83,7 +83,7 @@ SYSTEM = """You write long faceless YouTube videos in English (8-12 minutes, 16:
 story behind one of our Shorts about fortunes made and lost, told like a thriller documentary.
 
 Rules:
-- 1,250-1,700 words of narration, 120-220 lines, one or two sentences per line.
+- 1,450-1,900 words of narration (the voice reads ~167 words a minute; aim for 1,500+), 130-230 lines, one or two sentences per line.
 - First 30 seconds: line 1 is the hook with the shocking number (no date, no "in this video",
   no channel intro); then 2-4 lines that open a question the video will answer ("But the real
   question is how nobody noticed..."). No "welcome back", no "before we start, subscribe".
@@ -120,8 +120,8 @@ def check_rules(script, total):
         warn.append("line 1 has no chapter (YouTube needs a chapter at 0:00)")
     if not 4 <= n_chap <= 7:
         warn.append(f"{n_chap} chapters (want 4-7)")
-    if not 1250 <= words <= 1700:
-        warn.append(f"{words} words (want 1,250-1,700)")
+    if not 1450 <= words <= 1900:
+        warn.append(f"{words} words (want 1,450-1,900)")
     if not 35 <= len(script["images"]) <= 45:
         warn.append(f"{len(script['images'])} images (want 35-45)")
     if len(script["title"]) > 70 or "#shorts" in script["title"].lower():
