@@ -46,3 +46,4 @@
 - 2026-12-09 | allen_stanford | He Stole $7 Billion and Was Knighted First (Allen Stanford, Stanford Financial Ponzi)
 - 2026-12-10 | airbnb_cereal | He Sold Cereal to Build a $100 Billion Company (Brian Chesky, Airbnb, Obama O's 2008)
 - 2026-12-10 | sean_quinn | He Lost €3 Billion Betting on One Bank (Sean Quinn, Anglo Irish Bank, Ireland)
+- 2026-12-10 | kerviel | How One Trader Secretly Bet €50 Billion and Lost $7 Billion (LONG) (Jerome Kerviel, Societe Generale, 8.2 min)
