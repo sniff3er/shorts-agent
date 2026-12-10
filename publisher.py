@@ -7,6 +7,7 @@
   python publisher.py output/barings --dry-run    # only write/print title, description, tags
   python publisher.py output/barings --privacy private --at 2026-11-18T17:00:00Z
   python publisher.py output/barings --slot auto  # next free slot: 14:00 or 18:00 New York time
+  python publisher.py output/long_barings --slot auto  # long video (long.py): Tue/Fri 12:00 NY
 
 Needs YT_CLIENT_ID, YT_CLIENT_SECRET and (after --auth) YT_REFRESH_TOKEN.
 Writes output/<slug>/youtube.json with the video id, so a Short is never uploaded twice.
@@ -35,6 +36,8 @@ TOKEN_FILE = os.path.join(HERE, "youtube_token.json")
 # Daily publishing slots (local time). Shorts are uploaded as scheduled and go public then.
 SLOTS = ["14:00", "18:00"]
 SLOT_TZ = "America/New_York"  # US Eastern time
+# Long videos (long.py): weekday (Mon=0) -> time, 2 per week, away from the Shorts slots.
+LONG_SLOTS = {1: "12:00", 4: "12:00"}
 MIN_LEAD = dt.timedelta(minutes=20)  # YouTube needs publishAt a bit in the future
 
 # Channel-wide hashtags: always present, after the story-specific ones.
@@ -68,7 +71,9 @@ def build_hashtags(script, limit=12):
     return out[:limit]
 
 
-def build_metadata(script):
+def build_metadata(script, chapters=None):
+    if script.get("kind") == "long":
+        return build_long_metadata(script, chapters or [])
     tags = build_hashtags(script)
     title = script["title"].strip()
     if "#shorts" not in title.lower() and len(title) + 8 <= 100:
@@ -88,6 +93,31 @@ def build_metadata(script):
             break
         kept.append(k)
     return {"title": title[:100], "description": description[:5000], "tags": kept}
+
+
+def build_long_metadata(script, chapters):
+    """Long video: no #shorts, 3-5 story hashtags + 2 channel ones, chapters in the description."""
+    tags = []
+    for t in list(script.get("hashtags", []))[:5] + ["truestory", "finance"]:
+        t = _clean_tag(t)
+        if t and t not in tags:
+            tags.append(t)
+    def mmss(s):
+        s = int(s)
+        return f"{s // 3600}:{s % 3600 // 60:02d}:{s % 60:02d}" if s >= 3600 else f"{s // 60}:{s % 60:02d}"
+    chap = "\n".join(f"{mmss(t)} {name}" for t, name in chapters)
+    desc = script["description"].strip()
+    description = (f"{desc}\n\n" + (f"Chapters:\n{chap}\n\n" if chap else "")
+                   + "Subscribe for more true stories of fortunes made and lost.\n\n"
+                   + f"{DISCLAIMER}\n\n" + " ".join("#" + t for t in tags))
+    keywords = tags + [w for w in script["slug"].split("_") if len(w) > 2]
+    kept, total = [], 0
+    for k in dict.fromkeys(keywords):
+        total += len(k) + 1
+        if total > 480:
+            break
+        kept.append(k)
+    return {"title": script["title"].strip()[:100], "description": description[:5000], "tags": kept}
 
 
 # ---------- OAuth ----------
@@ -210,14 +240,16 @@ def local_scheduled(output_dir):
     return out
 
 
-def next_slot(taken, now=None):
-    """First slot (UTC, RFC3339) at least MIN_LEAD from now with no video within 90 min of it."""
+def next_slot(taken, now=None, long=False):
+    """First slot (UTC, RFC3339) at least MIN_LEAD from now with no video within 90 min of it.
+    long=True uses LONG_SLOTS (given weekdays only)."""
     from zoneinfo import ZoneInfo
     tz = ZoneInfo(SLOT_TZ)
     now = now or dt.datetime.now(dt.timezone.utc)
     day = now.astimezone(tz).date()
     for d in range(14):
-        for s in SLOTS:
+        wd = (day + dt.timedelta(days=d)).weekday()
+        for s in ([LONG_SLOTS[wd]] if wd in LONG_SLOTS else []) if long else SLOTS:
             hh, mm = map(int, s.split(":"))
             t = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz) + dt.timedelta(days=d)
             t = t.astimezone(dt.timezone.utc)
@@ -256,11 +288,24 @@ def upload(video, meta, privacy, publish_at, token):
     return r.json()["id"]
 
 
+def set_thumbnail(vid, path, token):
+    """Custom thumbnails need a verified channel (phone verification); on failure only warn."""
+    with open(path, "rb") as f:
+        r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set",
+                          params={"videoId": vid}, data=f, timeout=120,
+                          headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"})
+    if r.status_code != 200:
+        log(f"WARNING: thumbnail not set ({r.status_code}): upload thumbnail.jpg in Studio. {r.text[:200]}")
+        return False
+    return True
+
+
 def publish(d, a, token=None):
     d = os.path.abspath(d)
     script = json.load(open(os.path.join(d, "script.json")))
     slug = script["slug"]
-    video = os.path.join(d, f"short_{slug}.mp4")
+    long = script.get("kind") == "long"
+    video = os.path.join(d, f"{'long' if long else 'short'}_{slug}.mp4")
     done = os.path.join(d, "youtube.json")
     if not os.path.exists(video):
         log(f"skip {slug}: no video")
@@ -268,7 +313,9 @@ def publish(d, a, token=None):
     if os.path.exists(done) and not a.dry_run:
         log(f"skip {slug}: already published ({json.load(open(done))['url']})")
         return
-    meta = build_metadata(script)
+    chap_file = os.path.join(d, "chapters.json")
+    chaps = json.load(open(chap_file)) if os.path.exists(chap_file) else None
+    meta = build_metadata(script, chaps)
     with open(os.path.join(d, "youtube_metadata.json"), "w") as f:
         json.dump(meta, f, indent=1, ensure_ascii=False)
     if a.dry_run:
@@ -276,12 +323,15 @@ def publish(d, a, token=None):
         return
     token = token or access_token()
     if a.slot == "auto" and not a.at:
-        a.at = next_slot(taken_times(token) + local_scheduled(os.path.dirname(d)))
+        a.at = next_slot(taken_times(token) + local_scheduled(os.path.dirname(d)), long=long)
         log(f"slot: {a.at}")
     log(f"uploading {slug} ({os.path.getsize(video) / 1e6:.1f} MB, "
         f"{'scheduled ' + a.at if a.at else a.privacy})")
     vid = upload(video, meta, a.privacy, a.at, token)
-    url = f"https://youtube.com/shorts/{vid}"
+    url = f"https://youtube.com/{'watch?v=' if long else 'shorts/'}{vid}"
+    thumb = os.path.join(d, "thumbnail.jpg")
+    if long and os.path.exists(thumb):
+        set_thumbnail(vid, thumb, token)
     json.dump({"id": vid, "url": url, "privacy": a.privacy, "publish_at": a.at,
                "title": meta["title"]}, open(done, "w"), indent=1)
     log(f"scheduled for {a.at}: {url}" if a.at else f"published: {url}")
@@ -308,7 +358,7 @@ def main():
         for s in folders:
             publish(os.path.dirname(s), a, token)
             if a.slot:
-                a.at = None  # each Short gets its own slot
+                a.at = None  # each video gets its own slot
     elif a.folder:
         publish(a.folder, a)
     else:

@@ -1,4 +1,4 @@
-"""Step 2: vertical images via Cloudflare Workers AI."""
+"""Step 2: images via Cloudflare Workers AI (vertical for Shorts, horizontal for long videos)."""
 import base64
 import os
 import time
@@ -18,27 +18,30 @@ class QuotaError(RuntimeError):
     pass
 
 
-def _call(model: str, prompt: str) -> dict:
+VERTICAL, HORIZONTAL = (768, 1344), (1344, 768)
+
+
+def _call(model: str, prompt: str, size=VERTICAL) -> dict:
     url = f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT}/ai/run/{model}"
     hdr = {"Authorization": f"Bearer {TOKEN}"}
     if "flux-2" in model:  # multipart input
         r = requests.post(url, headers=hdr, timeout=180,
-                          files={"prompt": (None, prompt), "width": (None, "768"),
-                                 "height": (None, "1344")})
+                          files={"prompt": (None, prompt), "width": (None, str(size[0])),
+                                 "height": (None, str(size[1]))})
     elif "schnell" in model:
         r = requests.post(url, headers=hdr, json={"prompt": prompt, "steps": 4}, timeout=180)
     else:
-        r = requests.post(url, headers=hdr, json={"prompt": prompt, "width": 1080, "height": 1920},
+        r = requests.post(url, headers=hdr, json={"prompt": prompt, "width": size[0], "height": size[1]},
                           timeout=180)
     return r.json()
 
 
-def _gen(prompt: str, out: str, tries: int = 3) -> None:
+def _gen(prompt: str, out: str, size=VERTICAL, tries: int = 3) -> None:
     err = None
     for model in dict.fromkeys([MODEL, FALLBACK]):
         for attempt in range(tries):
             try:
-                d = _call(model, prompt)
+                d = _call(model, prompt, size)
                 if d.get("success") and d["result"].get("image"):
                     with open(out, "wb") as f:
                         f.write(base64.b64decode(d["result"]["image"]))
@@ -55,9 +58,13 @@ def _gen(prompt: str, out: str, tries: int = 3) -> None:
     raise RuntimeError(f"Image generation failed for {out}: {err}")
 
 
-def generate_images(prompts: list[str], img_dir: str) -> None:
+def generate_images(prompts: list[str], img_dir: str, size=VERTICAL, limit=None) -> int:
+    """Generate the missing images (at most `limit` new ones). Returns how many are still missing,
+    so a long video can spread its images over several days of free quota."""
     os.makedirs(img_dir, exist_ok=True)
     jobs = [(p, os.path.join(img_dir, f"{i}.jpg")) for i, p in enumerate(prompts)
             if not os.path.exists(os.path.join(img_dir, f"{i}.jpg"))]
+    todo = jobs if limit is None else jobs[:limit]
     with ThreadPoolExecutor(3) as ex:
-        list(ex.map(lambda j: _gen(*j), jobs))
+        list(ex.map(lambda j: _gen(*j, size=size), todo))
+    return len(jobs) - len(todo)

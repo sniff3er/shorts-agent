@@ -56,6 +56,23 @@ Il risultato è in `output/<nome>/`: il video `short_<nome>.mp4` e il file
 Prima di pubblicare: guarda il video, ricontrolla i fatti e in YouTube Studio segna
 "Contenuti alterati o sintetici" (le immagini IA sono realistiche).
 
+## Video lunghi (`long.py`)
+
+Video orizzontali di 8-12 minuti, 2 a settimana: la storia completa dietro uno Short andato bene.
+
+```
+python long.py --script examples/long/barings.json
+python long.py --resume output/long_barings
+```
+
+Le immagini (circa 40 più la miniatura) si generano in 2 giorni: ogni esecuzione ne fa al massimo
+22 (opzione `--max-images`), così resta quota gratuita per gli Short del giorno. Quando mancano
+ancora immagini il comando si ferma e dice di rilanciarlo il giorno dopo con `--resume`.
+Il risultato è in `output/long_<nome>/`: `long_<nome>.mp4`, `thumbnail.jpg` (1280x720),
+`chapters.json` e `long_<nome>_upload.txt`. Si pubblica con
+`python publisher.py output/long_<nome> --slot auto` (martedì e venerdì alle 12:00 di New York).
+`python engager.py top` mostra i video più visti, per scegliere la prossima storia.
+
 ## Pubblicare su YouTube (`publisher.py`)
 
 Il secondo agente prende gli Short in `output/`, prepara titolo, descrizione e hashtag

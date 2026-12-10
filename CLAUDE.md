@@ -51,3 +51,32 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
 8. Append a line to `topics.md` (date, slug, title), run `git pull --rebase origin main`, commit `topics.md` and
    `examples/<slug>.json` on `main` and push. Never commit `output/` or `models/`.
 9. Final message, 3-4 lines in Italian: title, length, YouTube link, scheduled time (New York and Rome), first comment to pin, replies posted, any fact you are less than sure of.
+
+## Long videos ("crea il video lungo" / "continua il video lungo")
+
+Two per week (published Tuesday and Friday 12:00 New York, `LONG_SLOTS` in `publisher.py`), 8-12 min,
+16:9: the full story behind one of our best Shorts. Images take 2 days of free quota, so start one
+on Sunday/Monday for Tuesday and on Wednesday/Thursday for Friday.
+
+1. `git pull origin main`. Pick the story: `python engager.py top` (only if YT_* variables exist)
+   lists the most viewed uploads; take the best Short that has no `examples/long/<slug>.json` yet.
+   Without YT_* variables, ask the user which Short did best.
+2. Write `examples/long/<slug>.json` yourself following the schema and `SYSTEM` rules in `long.py`
+   (1,250-1,700 words, 4-7 chapters, 35-45 horizontal image prompts, thumbnail_text and
+   thumbnail_prompt, short_slug). Same fact rules as the Shorts: only what is well documented.
+3. Run `python long.py --script examples/long/<slug>.json`. It makes at most 22 images a day
+   (thumbnail first) and stops with "still missing" when the rest must wait: commit the script,
+   tell the user, and on the next day run `python long.py --resume output/long_<slug>`.
+   `output/` is not committed and the cloud container is temporary, so if the folder is gone the
+   next day, rerun with `--script` (the images already made are lost and are generated again).
+   Cloudflare quota error 4006: stop and say so, as for Shorts.
+4. When it renders: no `WARNING:` lines, 8-12 min. Look at 6-8 frames spread over the video and at
+   `thumbnail.jpg` (text readable, subject on the right). Bad image: delete `img/N.jpg`, change
+   its prompt in `output/long_<slug>/script.json`, rerun `--resume`.
+5. Send `long_<slug>.mp4`, `thumbnail.jpg` and `long_<slug>_upload.txt` with SendUserFile.
+6. `python publisher.py output/long_<slug> --slot auto` (sets the thumbnail too; if the channel is
+   not verified it warns: tell the user to upload thumbnail.jpg in Studio). `send_later` 5 minutes
+   after the slot for `engager.py pending` as for Shorts. Remind the user to set the long video as
+   "Related video" of its Short in Studio (the API cannot).
+7. Append to `topics.md` with "(LONG)" after the title, commit `examples/long/<slug>.json` and
+   `topics.md` on `main`, push. Final message in Italian as for Shorts.

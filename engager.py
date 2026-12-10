@@ -5,6 +5,7 @@
   python engager.py pending                       # first comment on scheduled Shorts now public
   python engager.py inbox                         # list comments still waiting for a reply
   python engager.py reply replies.json            # post replies [{"comment_id", "text"}]
+  python engager.py top                           # most viewed uploads (pick the next long video)
   python engager.py auto                          # inbox + Claude drafts + reply (ANTHROPIC_API_KEY)
 
 Uses the same YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN as publisher.py, but the token
@@ -89,12 +90,12 @@ def _title_key(title):
 
 def pending_first_comments(token, days=3):
     """Stateless: for every recent public Short with no comment from the channel, post the
-    first_comment of its examples/<slug>.json (matched by title). For Shorts uploaded with
+    first_comment of its examples/<slug>.json or examples/long/<slug>.json (matched by title). For Shorts uploaded with
     --slot, which cannot take comments until they go public."""
     import glob
     here = os.path.dirname(os.path.abspath(__file__))
     scripts = {}
-    for f in glob.glob(os.path.join(here, "examples", "*.json")):
+    for f in glob.glob(os.path.join(here, "examples", "*.json")) + glob.glob(os.path.join(here, "examples", "long", "*.json")):
         s = json.load(open(f))
         if s.get("title"):
             scripts[_title_key(s["title"])] = s
@@ -137,6 +138,22 @@ def recent_videos(token, uploads, days):
         "part": "snippet,contentDetails", "playlistId": uploads, "maxResults": 25})["items"]
     return [(i["contentDetails"]["videoId"], i["snippet"]["title"]) for i in items
             if i["contentDetails"].get("videoPublishedAt", "") >= since]
+
+
+def top_videos(token, n=10):
+    """Most viewed of the last 50 uploads: pick the story of the next long video from here."""
+    _, uploads = my_channel(token)
+    items = api("GET", "playlistItems", token, params={
+        "part": "contentDetails", "playlistId": uploads, "maxResults": 50})["items"]
+    ids = [i["contentDetails"]["videoId"] for i in items]
+    if not ids:
+        return []
+    vids = api("GET", "videos", token, params={"part": "snippet,statistics", "id": ",".join(ids)})["items"]
+    rows = [{"id": v["id"], "title": v["snippet"]["title"],
+             "views": int(v["statistics"].get("viewCount", 0)),
+             "likes": int(v["statistics"].get("likeCount", 0)),
+             "comments": int(v["statistics"].get("commentCount", 0))} for v in vids]
+    return sorted(rows, key=lambda r: r["views"], reverse=True)[:n]
 
 
 def inbox(token, days=14, limit=20):
@@ -200,6 +217,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("first"); p.add_argument("folder")
     sub.add_parser("pending")
+    p = sub.add_parser("top"); p.add_argument("--n", type=int, default=10)
     for name in ("inbox", "auto"):
         p = sub.add_parser(name)
         p.add_argument("--days", type=int, default=14, help="only Shorts published in the last N days")
@@ -212,6 +230,9 @@ def main():
         first_comment(a.folder, token)
     elif a.cmd == "pending":
         pending_first_comments(token)
+    elif a.cmd == "top":
+        for r in top_videos(token, a.n):
+            print(f"{r['views']:>8} views {r['likes']:>5} likes {r['comments']:>4} comm.  {r['title']}")
     elif a.cmd == "inbox":
         print(json.dumps(inbox(token, a.days, a.max), indent=1, ensure_ascii=False))
     elif a.cmd == "reply":

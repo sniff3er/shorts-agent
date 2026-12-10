@@ -1,10 +1,14 @@
-"""Step 5: 1080x1920 montage with ~1.7 s shots (zoom/pan), word-chunk captions, hook, drone, voice and SFX."""
+"""Step 5: montage with zoom/pan shots, word-chunk captions, drone, voice and SFX.
+Shorts: 1080x1920, ~1.7 s shots, hook on top. Long videos: 1920x1080, ~4.5 s shots, smaller
+captions at the bottom and a chapter title at each chapter start."""
 import os
 import re
 import subprocess
+from concurrent.futures import ThreadPoolExecutor
 
 FPS = 30
 SHOT = 1.7  # target seconds per shot: each image segment is cut into several framings
+SHOT_LONG = 4.5
 # (zoom_start, zoom_end, x_start, x_end, y_start, y_end); x/y = 0..1 position of the crop
 # inside the zoomed image (0 = left/top, 0.5 = centre, 1 = right/bottom)
 FIRST = (1.10, 1.38, 0.5, 0.5, 0.45, 0.5)  # opening shot: already moving, faster push-in
@@ -38,12 +42,12 @@ def _segments(timing, total):
     return segs
 
 
-def _shots(segs):
+def _shots(segs, shot=SHOT):
     """Cut each (img, dur) segment into ~SHOT-second framings; frame counts are rounded on the
     running total so the video stays in sync with the voice."""
     shots, t, done, k = [], 0.0, 0, 0
     for img, dur in segs:
-        n = max(1, round(dur / SHOT))
+        n = max(1, round(dur / shot))
         for j in range(n):
             t += dur / n
             frames = int(round(t * FPS)) - done
@@ -92,26 +96,78 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         f.write(hdr + "\n".join(ev) + "\n")
 
 
-def render(d, timing, hook, highlights, out_name):
+def _hl_re(highlights):
+    words = {w.strip(".,!?").upper() for h in highlights for w in h.split()}
+    hl = sorted((re.escape(w) for w in words if len(w) > 2), key=len, reverse=True)
+    return re.compile(r"(\b\d[\d,.]*%?|\$[\d,.]+\w*" + ("|" + "|".join(hl) if hl else "") + r")", re.I)
+
+
+def _subs_long(timing, highlights, path):
+    """Bottom captions (up to ~6 words) and a chapter title at the top left of each chapter."""
+    hdr = """[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Display,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,160,160,70,1
+Style: Chap,Inter Display,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,4,2,7,70,70,60,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    hl_re, ev, n = _hl_re(highlights), [], 0
+    for t in timing:
+        if t.get("chapter"):
+            n += 1
+            ev.append(f"Dialogue: 1,{_ts(t['start'])},{_ts(t['start'] + 4)},Chap,,0,0,0,,"
+                      f"{{\\fad(300,400)}}{{\\c&H00D7FF&}}CHAPTER {n}{{\\c&HFFFFFF&}}\\N"
+                      f"{t['chapter'].upper()}")
+        chunks, cur = [], []
+        for w in t["text"].split():
+            cur.append(w)
+            if len(cur) == 6 or re.search(r"[.!?;:]$", w) or len(" ".join(cur)) > 34:
+                chunks.append(cur); cur = []
+        if cur:
+            chunks.append(cur)
+        total_len = sum(len(" ".join(c)) + 2 for c in chunks)
+        s = t["start"]
+        for c in chunks:
+            d = t["dur"] * (len(" ".join(c)) + 2) / total_len
+            txt = hl_re.sub(r"{\\c&H00D7FF&}\1{\\c&HFFFFFF&}", " ".join(c))
+            ev.append(f"Dialogue: 0,{_ts(s)},{_ts(s + d)},Cap,,0,0,0,,{txt}")
+            s += d
+    with open(path, "w") as f:
+        f.write(hdr + "\n".join(ev) + "\n")
+
+
+def _shot(args):
+    i, (img, n, (z0, z1, x0, x1, y0, y1)), w, h = args
+    out = f"shot{i:03d}.mp4"
+    p = f"(on/{max(n - 1, 1)})"
+    z = f"{z0}+({z1 - z0:.3f})*{p}"
+    x = f"(iw-iw/zoom)*({x0}+({x1 - x0:.3f})*{p})"
+    y = f"(ih-ih/zoom)*({y0}+({y1 - y0:.3f})*{p})"
+    vf = (f"scale={2 * w}:{2 * h}:force_original_aspect_ratio=increase,crop={2 * w}:{2 * h},"
+          f"zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={w}x{h}:fps={FPS},"
+          f"eq=brightness=-0.04:contrast=1.08,vignette=PI/5,format=yuv420p")
+    _run(["-loop", "1", "-i", f"img/{img}.jpg", "-vf", vf, "-frames:v", str(n),
+          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
+    return out
+
+
+def render(d, timing, hook, highlights, out_name, long=False):
     os.chdir(d)
-    total = timing[-1]["start"] + timing[-1]["dur"] + 0.6
-    parts = []
-    for i, (img, n, (z0, z1, x0, x1, y0, y1)) in enumerate(_shots(_segments(timing, total))):
-        out = f"shot{i:02d}.mp4"
-        p = f"(on/{max(n - 1, 1)})"
-        z = f"{z0}+({z1 - z0:.3f})*{p}"
-        x = f"(iw-iw/zoom)*({x0}+({x1 - x0:.3f})*{p})"
-        y = f"(ih-ih/zoom)*({y0}+({y1 - y0:.3f})*{p})"
-        vf = (f"scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,"
-              f"zoompan=z='{z}':x='{x}':y='{y}':d={n}:s=1080x1920:fps={FPS},"
-              f"eq=brightness=-0.04:contrast=1.08,vignette=PI/5,format=yuv420p")
-        _run(["-loop", "1", "-i", f"img/{img}.jpg", "-vf", vf, "-frames:v", str(n),
-              "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
-        parts.append(out)
+    total = timing[-1]["start"] + timing[-1]["dur"] + (2.0 if long else 0.6)
+    w, h = (1920, 1080) if long else (1080, 1920)
+    shots = _shots(_segments(timing, total), SHOT_LONG if long else SHOT)
+    with ThreadPoolExecutor(os.cpu_count() or 2) as ex:
+        parts = list(ex.map(_shot, [(i, s, w, h) for i, s in enumerate(shots)]))
     with open("list.txt", "w") as f:
         f.write("".join(f"file '{p}'\n" for p in parts))
     _run(["-f", "concat", "-safe", "0", "-i", "list.txt", "-c", "copy", "video.mp4"])
-    _subs(timing, hook, highlights, "subs.ass")
+    if long:
+        _subs_long(timing, highlights, "subs.ass")
+    else:
+        _subs(timing, hook, highlights, "subs.ass")
 
     # fixed voice gain from measured peak (dynamic loudnorm faded the ending)
     comp = "acompressor=threshold=0.1:ratio=3:attack=5:release=80"
@@ -125,6 +181,8 @@ def render(d, timing, hook, highlights, out_name):
           f"[3:a]aresample=48000[s];"
           f"[v][m][s]amix=inputs=3:duration=longest:normalize=0,alimiter=limit=0.89[a];"
           f"[0:v]subtitles=subs.ass[vv]")
+    if long:
+        fc = fc.replace("volume=0.05,afade", "volume=0.035,afade")  # softer drone for 10 min
     _run(["-i", "video.mp4", "-i", "voice.wav", "-f", "lavfi", "-t", f"{total}", "-i", drone,
           "-i", "sfx.wav", "-filter_complex", fc, "-map", "[vv]", "-map", "[a]",
           "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-c:a", "aac", "-b:a", "192k",
