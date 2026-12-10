@@ -8,8 +8,10 @@
 
 Images are spread over several days of the free Cloudflare quota: each run makes at most
 --max-images new ones (default 22, about 3,500 neurons, leaving room for the two daily Shorts).
-"--max-images auto" (daily routine, run AFTER making the day's Short) goes on until the free quota
-runs out: each person has their own Cloudflare account, so what the Short leaves is all ours.
+"--max-images auto" (daily routine, run AFTER making a Short) spends what the Shorts leave: it counts
+today's Shorts in topics.md (UTC date; the quota resets at 00:00 UTC). After the first Short of the
+day it makes at most 28 images, keeping room for the second; after the second it goes on until the
+quota runs out.
 When some are still missing it stops (exit code 2) and says how many; run it again the next day.
 New images and script.json are pushed to the git branch "long-images" (see save/restore), so the
 next day a fresh cloud container picks up where the last one stopped.
@@ -36,16 +38,31 @@ from agent import DATE_START  # noqa: E402
 
 SPEED = 1.05  # a bit calmer than Shorts (1.12)
 MAX_IMAGES_PER_DAY = 22
-# --max-images auto: no limit, go on until the Cloudflare quota runs out. Each person uses their own
-# Cloudflare account, so run it only AFTER your own Short of the day: what is left is all ours.
-AUTO_BUDGET = 999
+# --max-images auto: what the day's Shorts leave of the free quota (10,000 neurons/day, ~160 per
+# image; a Short takes ~1,300 with its 8 images, more with retries). The scheduled task makes two
+# Shorts a day on the same Cloudflare account, so after the first one room is kept for the second.
+AUTO_BUDGET = {0: 0, 1: 28, 2: 999}  # Shorts made today -> max new images
+
+
+def shorts_today():
+    """Shorts listed in topics.md with today's UTC date (long videos are marked "(LONG)")."""
+    import datetime as dt
+    today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    try:
+        rows = open(os.path.join(HERE, "topics.md")).read().splitlines()
+    except OSError:
+        return 0
+    return sum(1 for r in rows if r.startswith(f"- {today} ") and "(LONG)" not in r)
 
 
 def image_budget(arg):
     if arg != "auto":
         return max(int(arg), 0)
-    log("auto: generating until the free quota runs out (run this only after today's Short)")
-    return AUTO_BUDGET
+    n = shorts_today()
+    budget = AUTO_BUDGET[min(n, 2)]
+    log(f"{n} Short(s) made today: " + ("make the Short first, no images now" if not budget else
+        "using the rest of the quota" if n >= 2 else f"up to {budget} images, room kept for the second Short"))
+    return budget
 
 # Script schema (examples/long/<slug>.json), written by Claude like the Shorts:
 #   kind            "long"
@@ -265,8 +282,8 @@ def main():
     ap.add_argument("--script", help="examples/long/<slug>.json")
     ap.add_argument("--resume", help="existing output/long_<slug> folder")
     ap.add_argument("--max-images", default=str(MAX_IMAGES_PER_DAY),
-                    help="new images to generate in this run (a number, or 'auto': until the "
-                         "free quota runs out, after today's Short)")
+                    help="new images to generate in this run (a number, or 'auto': what today's "
+                         "Shorts leave of the free quota)")
     ap.add_argument("--save", action="store_true",
                     help="save script.json and images on the branch even if no new image was made "
                          "(after editing a prompt)")

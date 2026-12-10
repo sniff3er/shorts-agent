@@ -16,7 +16,8 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
    Cloudflare images work through the proxy, no key needed. If Cloudflare answers with the
    daily quota error (code 4006, "daily free allocation"), stop: do not switch provider, tell the
    user the free quota is used up and the Short was skipped.
-2. Run `git pull origin main` first (two people publish on this channel, two Shorts a day).
+2. Run `git pull origin main` first. The channel has one owner; the scheduled task "Short giornaliero"
+   runs this routine twice a day (12:12 and 16:12 Rome), so there are two Shorts a day.
    Pick ONE new topic not already in `topics.md`, alternating with the last entry: after a
    loss story (collapse, scam, heist, bubble) pick a WIN story (a fortune made: legendary trade,
    startup that exploded, lottery-like bet, comeback, self-made fortune), and vice versa.
@@ -43,7 +44,7 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
    YT_REFRESH_TOKEN). If they are missing, skip this step and say so; never ask for them in chat.
    Shorts go out at 14:00 and 18:00 US Eastern time (New York; 20:00 and 24:00 in Rome most of
    the year): `--slot auto` uploads the video as scheduled for
-   the next free slot (it reads the channel, so it also sees the other person's Shorts).
+   the next free slot (it reads the channel, so it also sees the Shorts already scheduled).
    A scheduled video cannot take comments yet: call `send_later` 5 minutes after the slot with
    "run `python engager.py pending` in shorts-agent (pull main first) and tell me the link to pin".
    `engager.py pending` posts the first comment on any public recent Short that has none
@@ -69,11 +70,11 @@ free quota (step 9 of the daily routine), so a video usually takes 1-2 days of i
 2. Write `examples/long/<slug>.json` yourself following the schema and `SYSTEM` rules in `long.py`
    (1,250-1,700 words, 4-7 chapters, 35-45 horizontal image prompts, thumbnail_text and
    thumbnail_prompt, short_slug). Same fact rules as the Shorts: only what is well documented.
-3. Commit `examples/long/<slug>.json` on `main` and push right away (so the other person sees
+3. Commit `examples/long/<slug>.json` on `main` and push right away (so the next run sees
    it is in progress), then run `python long.py --script examples/long/<slug>.json --max-images auto`
-   (next days: `python long.py --resume output/long_<slug> --max-images auto`). `auto` generates
-   until the quota runs out: each person has their own Cloudflare account, so after your Short the
-   rest is ours. It stops with "still missing"
+   (next days: `python long.py --resume output/long_<slug> --max-images auto`). `auto` counts
+   today's Shorts in `topics.md`: after the first one at most 28 images, keeping quota for the
+   second Short; after the second, images until the quota runs out. It stops with "still missing"
    when the rest must wait for tomorrow; the quota error 4006 here is expected, not a problem.
    New images and `script.json` are pushed to the `long-images` branch (never merge it into main),
    so `--resume` works in a new container too: it restores them first. After editing a prompt
