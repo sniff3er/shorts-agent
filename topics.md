@@ -45,3 +45,4 @@
 - 2026-12-09 | choe_facebook | He Painted Walls and Got $200 Million (David Choe, Facebook shares, 2005)
 - 2026-12-09 | allen_stanford | He Stole $7 Billion and Was Knighted First (Allen Stanford, Stanford Financial Ponzi)
 - 2026-12-10 | airbnb_cereal | He Sold Cereal to Build a $100 Billion Company (Brian Chesky, Airbnb, Obama O's 2008)
+- 2026-12-10 | sean_quinn | He Lost €3 Billion Betting on One Bank (Sean Quinn, Anglo Irish Bank, Ireland)

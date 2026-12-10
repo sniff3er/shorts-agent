@@ -1,0 +1,31 @@
+{
+ "slug": "sean_quinn",
+ "title": "He Lost €3 Billion Betting on One Bank #shorts",
+ "description": "Sean Quinn turned a gravel pit into an empire and became Ireland's richest man. Then he secretly bet on Anglo Irish Bank, and four years later he was bankrupt.\nFollow for more true stories of fortunes made and lost.",
+ "hashtags": ["seanquinn", "ireland", "money", "finance", "stockmarket", "history"],
+ "hook_text": "HE LOST €3 BILLION\nON ONE BANK",
+ "highlight_words": ["THREE BILLION", "EUROS", "HUNDRED POUNDS", "RICHEST", "QUARTER", "BANKRUPT", "NINE WEEKS", "FOUR YEARS"],
+ "first_comment": "Greedy gambler or a builder who trusted the wrong bank? Pick one 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic gravel quarry on a green Irish farm at dawn, mist over the hills, an old tractor, dark moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic huge cement factory with tall chimneys and conveyor belts at dusk, industrial lights, smoke, dramatic sky, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a man in a suit seen from behind standing in a grand mansion hall with a chandelier, face not visible, powerful mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic old grand bank building facade in Dublin at night, wet street, glowing windows, noir mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic close-up of a hand signing secret financial contracts on a dark wooden desk under a desk lamp, stacks of papers, tense mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic trading screens glowing red with crashing charts in a dark office, papers scattered, panic mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty courtroom with a judge's wooden bench and gavel, cold light through tall windows, somber mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic narrow prison corridor with barred cell doors, a single cold light, somber mood, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "This man lost three billion euros betting on one bank.", "img": 2, "sfx": "none"},
+  {"text": "Sean Quinn started with a hundred pounds and a gravel pit.", "img": 0, "sfx": "impact"},
+  {"text": "He built a cement, glass and insurance empire.", "img": 1, "sfx": "none"},
+  {"text": "By 2008, he was Ireland's richest man.", "img": 2, "sfx": "tick"},
+  {"text": "Then he made one secret bet: Anglo Irish Bank.", "img": 3, "sfx": "impact"},
+  {"text": "Through hidden contracts, he controlled over a quarter of it.", "img": 4, "sfx": "riser"},
+  {"text": "Then the crash hit, and the bank collapsed.", "img": 5, "sfx": "impact"},
+  {"text": "His fortune vanished. He was declared bankrupt.", "img": 6, "sfx": "none"},
+  {"text": "He even spent nine weeks in prison.", "img": 7, "sfx": "none"},
+  {"text": "A whole empire, gone in four years. All because of this man.", "img": 2, "sfx": "none"}
+ ]
+}
