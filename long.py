@@ -8,10 +8,9 @@
 
 Images are spread over several days of the free Cloudflare quota: each run makes at most
 --max-images new ones (default 22, about 3,500 neurons, leaving room for the two daily Shorts).
-"--max-images auto" (daily routine, run AFTER making a Short) spends what the Shorts leave: it counts
-today's Shorts in topics.md (UTC date; the quota resets at 00:00 UTC). After the first Short of the
-day it makes at most 28 images, keeping room for the second; after the second it goes on until the
-quota runs out.
+"--max-images auto" (daily routine) spends what the Shorts leave: it counts today's Shorts in
+topics.md (UTC date; the quota resets at 00:00 UTC) and makes images only once both of the day's
+Shorts are made, then goes on until the quota runs out.
 When some are still missing it stops (exit code 2) and says how many; run it again the next day.
 New images and script.json are pushed to the git branch "long-images" (see save/restore), so the
 next day a fresh cloud container picks up where the last one stopped.
@@ -39,9 +38,9 @@ from agent import DATE_START  # noqa: E402
 SPEED = 1.05  # a bit calmer than Shorts (1.12)
 MAX_IMAGES_PER_DAY = 22
 # --max-images auto: what the day's Shorts leave of the free quota (10,000 neurons/day, ~160 per
-# image; a Short takes ~1,300 with its 8 images, more with retries). The scheduled task makes two
-# Shorts a day on the same Cloudflare account, so after the first one room is kept for the second.
-AUTO_BUDGET = {0: 0, 1: 28, 2: 999}  # Shorts made today -> max new images
+# image). The scheduled task makes two Shorts a day on the same Cloudflare account: images for the
+# long video start only once both are made, then go on until the quota runs out.
+AUTO_BUDGET = {0: 0, 1: 0, 2: 999}  # Shorts made today -> max new images
 
 
 def shorts_today():
@@ -60,8 +59,8 @@ def image_budget(arg):
         return max(int(arg), 0)
     n = shorts_today()
     budget = AUTO_BUDGET[min(n, 2)]
-    log(f"{n} Short(s) made today: " + ("make the Short first, no images now" if not budget else
-        "using the rest of the quota" if n >= 2 else f"up to {budget} images, room kept for the second Short"))
+    log(f"{n} Short(s) made today: " + ("using the rest of the quota" if budget else
+        "no images until both of today's Shorts are made"))
     return budget
 
 # Script schema (examples/long/<slug>.json), written by Claude like the Shorts:

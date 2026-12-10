@@ -51,9 +51,10 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
    (the API cannot pin: remind the user to pin it in Studio, the command prints the link).
 8. Append a line to `topics.md` (date, slug, title), run `git pull --rebase origin main`, commit `topics.md` and
    `examples/<slug>.json` on `main` and push. Never commit `output/` or `models/`.
-9. Long video with the leftover quota (only after the Short is committed, never before, and
-   skip it if the Short was skipped for the quota): follow "Long videos" below with
-   `--max-images auto`. In progress = an `examples/long/<slug>.json` with no "(LONG)" line for it in
+9. Long video with the leftover quota: only in the run that made the SECOND Short of the day
+   (two lines with today's UTC date in `topics.md`), after it is committed; skip it in the first run
+   and if a Short was skipped for the quota. Follow "Long videos" below with `--max-images auto`.
+   In progress = an `examples/long/<slug>.json` with no "(LONG)" line for it in
    `topics.md`: resume it. None in progress: start a new one, unless the last "(LONG)" line in
    `topics.md` is less than 3 days old.
 10. Final message, 3-4 lines in Italian: title, length, YouTube link, scheduled time (New York and Rome), first comment to pin, replies posted, any fact you are less than sure of; plus one line on the long video (images ready X/Y, or rendered and scheduled when).
@@ -72,9 +73,8 @@ free quota (step 9 of the daily routine), so a video usually takes 1-2 days of i
    thumbnail_prompt, short_slug). Same fact rules as the Shorts: only what is well documented.
 3. Commit `examples/long/<slug>.json` on `main` and push right away (so the next run sees
    it is in progress), then run `python long.py --script examples/long/<slug>.json --max-images auto`
-   (next days: `python long.py --resume output/long_<slug> --max-images auto`). `auto` counts
-   today's Shorts in `topics.md`: after the first one at most 28 images, keeping quota for the
-   second Short; after the second, images until the quota runs out. It stops with "still missing"
+   (next days: `python long.py --resume output/long_<slug> --max-images auto`). `auto` makes
+   images only when both of today's Shorts are in `topics.md`, then until the quota runs out. It stops with "still missing"
    when the rest must wait for tomorrow; the quota error 4006 here is expected, not a problem.
    New images and `script.json` are pushed to the `long-images` branch (never merge it into main),
    so `--resume` works in a new container too: it restores them first. After editing a prompt
