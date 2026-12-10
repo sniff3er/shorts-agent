@@ -156,7 +156,7 @@
   {
    "text": "Fifty billion. More than his entire bank was worth.",
    "img": 14,
-   "sfx": "tick"
+   "sfx": "cash"
   },
   {
    "text": "He was not a star. He was a junior trader, on a modest salary.",
@@ -171,7 +171,7 @@
   {
    "text": "About seven billion dollars.",
    "img": 16,
-   "sfx": "tick"
+   "sfx": "coin"
   },
   {
    "text": "But the real mystery is not how he lost it.",
@@ -232,7 +232,7 @@
   {
    "text": "Matching orders. Confirming numbers. Finding mistakes.",
    "img": 7,
-   "sfx": "none"
+   "sfx": "typing"
   },
   {
    "text": "It was boring work. But it taught him something dangerous.",
@@ -242,7 +242,7 @@
   {
    "text": "He learned exactly how the bank's control systems worked.",
    "img": 36,
-   "sfx": "none"
+   "sfx": "typing"
   },
   {
    "text": "Which checks ran when. Which alarms fired. And which ones nobody really watched.",
@@ -318,7 +318,7 @@
   {
    "text": "For every real bet, he entered a fake trade in the opposite direction.",
    "img": 7,
-   "sfx": "none"
+   "sfx": "typing"
   },
   {
    "text": "On the screen, his book looked perfectly balanced.",
@@ -348,7 +348,7 @@
   {
    "text": "Again. And again. And again.",
    "img": 31,
-   "sfx": "none"
+   "sfx": "typing"
   },
   {
    "text": "It worked.",
@@ -368,7 +368,7 @@
   {
    "text": "By the end of that year, his hidden positions showed a profit of around one point four billion euros.",
    "img": 14,
-   "sfx": "tick"
+   "sfx": "cash"
   },
   {
    "text": "One point four billion. From a junior trader.",
@@ -418,7 +418,7 @@
   {
    "text": "Internal systems flagged his trades again and again over the months.",
    "img": 9,
-   "sfx": "none"
+   "sfx": "glitch"
   },
   {
    "text": "Each time, he had an explanation.",
@@ -479,7 +479,7 @@
   {
    "text": "His positions grew to around fifty billion euros.",
    "img": 14,
-   "sfx": "tick"
+   "sfx": "cash"
   },
   {
    "text": "At that moment, the whole of Societe Generale was worth less than that on the stock market.",
@@ -565,7 +565,7 @@
   {
    "text": "The fake trades. The hidden bets.",
    "img": 35,
-   "sfx": "none"
+   "sfx": "glitch"
   },
   {
    "text": "And the number at the bottom of it all.",
@@ -575,7 +575,7 @@
   {
    "text": "Fifty billion euros of open positions, sitting on the bank's books.",
    "img": 14,
-   "sfx": "tick"
+   "sfx": "cash"
   },
   {
    "text": "The bank's top managers were stunned.",
@@ -625,7 +625,7 @@
   {
    "text": "Billions of euros of futures, dumped onto a falling market.",
    "img": 16,
-   "sfx": "none"
+   "sfx": "glitch"
   },
   {
    "text": "It took three days.",
@@ -645,7 +645,7 @@
   {
    "text": "Around seven billion dollars.",
    "img": 14,
-   "sfx": "tick"
+   "sfx": "coin"
   },
   {
    "text": "At the time, the biggest trading loss ever blamed on a single trader.",
@@ -655,7 +655,7 @@
   {
    "text": "On January twenty-fourth, the bank told the world.",
    "img": 22,
-   "sfx": "none"
+   "sfx": "shutter"
   },
   {
    "text": "A single trader. Fifty billion euros. Nearly five billion lost.",
@@ -670,7 +670,7 @@
   {
    "text": "Newspapers around the world put his face on the front page.",
    "img": 21,
-   "sfx": "none"
+   "sfx": "shutter"
   },
   {
    "text": "Overnight, Jerome Kerviel became the most famous trader on the planet.",
@@ -716,7 +716,7 @@
   {
    "text": "Investigators found no hidden accounts. No secret fortune.",
    "img": 35,
-   "sfx": "none"
+   "sfx": "shutter"
   },
   {
    "text": "He didn't do it to get rich.",
@@ -756,7 +756,7 @@
   {
    "text": "Four point nine billion euros.",
    "img": 14,
-   "sfx": "tick"
+   "sfx": "register"
   },
   {
    "text": "One man. A bill he could never pay in a thousand lifetimes.",
@@ -816,7 +816,7 @@
   {
    "text": "Not four point nine billion. One million.",
    "img": 14,
-   "sfx": "tick"
+   "sfx": "coin"
   },
   {
    "text": "So who really lost seven billion dollars?",
@@ -842,12 +842,12 @@
   {
    "text": "French regulators fined the bank four million euros for its weak controls.",
    "img": 15,
-   "sfx": "none"
+   "sfx": "register"
   },
   {
    "text": "Four million euros. Against a loss of almost five billion.",
    "img": 15,
-   "sfx": "tick"
+   "sfx": "coin"
   },
   {
    "text": "As for Kerviel, he never got rich.",
