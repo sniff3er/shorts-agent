@@ -1,0 +1,97 @@
+{
+ "slug": "livermore",
+ "title": "He Made $100 Million in One Crash, Then Lost It All #shorts",
+ "description": "Jesse Livermore, the Boy Plunger, bet against Wall Street in 1929 and made a fortune. Then he lost it again.\nFollow for more stories of money made and lost overnight.",
+ "hashtags": [
+  "finance",
+  "money",
+  "stockmarket",
+  "wallstreet",
+  "1929",
+  "history"
+ ],
+ "hook_text": "HE MADE\n$100 MILLION IN A CRASH",
+ "highlight_words": [
+  "ONE HUNDRED MILLION",
+  "MILLION",
+  "DOLLARS",
+  "NINETEEN TWENTY-NINE",
+  "BANKRUPT",
+  "NINETEEN FORTY",
+  "BOY PLUNGER"
+ ],
+ "first_comment": "Would you have bet against the 1929 market, or run for the exit like everyone else? 👇",
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic 1920s Wall Street at dusk, stock exchange building, crowds on the street, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic man in a 1920s suit and hat seen from behind, standing alone in front of a huge ticker tape board, dramatic backlight, face not visible, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic close-up of a ticker tape machine spilling paper tape onto the floor, warm lamp light, noir mood, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic panicked crowd of men in 1929 suits on a Wall Street sidewalk, motion blur, grey overcast light, faces not visible, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stacks of old banknotes and a gold pocket watch on a mahogany desk, single lamp, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty brokerage office at night, abandoned desks, papers on the floor, a single desk lamp still on, somber mood, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1930s grand New York hotel bar at night, empty stools, a lone glass on the counter, melancholic amber light, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic vintage newspaper pages and a fedora hat lying on a dark wooden table, single spotlight, somber mood, film grain, vertical composition, no readable text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "This man made one hundred million dollars in one crash.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Jesse Livermore, the Boy Plunger.",
+   "img": 0,
+   "sfx": "impact"
+  },
+  {
+   "text": "In October nineteen twenty-nine, he bet against the entire market.",
+   "img": 2,
+   "sfx": "typing"
+  },
+  {
+   "text": "Wall Street collapsed, and every bet paid off.",
+   "img": 3,
+   "sfx": "riser"
+  },
+  {
+   "text": "One hundred million dollars, in a few weeks.",
+   "img": 4,
+   "sfx": "cash"
+  },
+  {
+   "text": "But he kept betting, and the wins stopped.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "Within five years, he was bankrupt.",
+   "img": 5,
+   "sfx": "impact"
+  },
+  {
+   "text": "In nineteen forty, he died in a New York hotel, his fortune mostly gone.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "A fortune made in one crash. All because of this man.",
+   "img": 1,
+   "sfx": "none"
+  }
+ ]
+}
