@@ -1,0 +1,30 @@
+{
+ "slug": "zuckerberg_yahoo",
+ "title": "He Said No to $1 Billion at 22 #shorts",
+ "description": "In 2006 Yahoo offered Mark Zuckerberg about one billion dollars for Facebook. He turned it down. Facebook went public at $104 billion in 2012.\nFollow for more stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "facebook", "zuckerberg", "business", "history"],
+ "hook_text": "HE SAID NO TO\n$1 BILLION",
+ "highlight_words": ["ONE BILLION", "TWENTY-TWO", "YAHOO", "FACEBOOK", "ONE HUNDRED AND FOUR BILLION", "ONE TRILLION", "NO", "THOUSAND"],
+ "first_comment": "Would you have said no to a billion dollars at twenty-two? Be honest. 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic young man in a hoodie seen from behind, face not visible, standing in a dark college dorm room lit by a laptop glow, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic glowing laptop screen with abstract blue social network of connected dots in a dark dorm room, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic glass-walled corporate boardroom at dusk, executives in suits seen as silhouettes from behind around a long table, a briefcase on the table, tense mood, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic hands pushing a thick stack of cash across a polished table, dramatic spotlight, noir mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic hand pushing a stack of cash away across a dark table, one empty chair, tense mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowded stock exchange trading floor with huge screens flashing green, confetti falling, celebration, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic futuristic glass skyscraper tower rising above the clouds at golden hour, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic young man in a hoodie seen from behind, face not visible, standing at a huge window overlooking a glowing city at night, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "This man turned down one billion dollars at twenty-two.", "img": 7, "sfx": "none"},
+  {"text": "Mark Zuckerberg's website was just two years old.", "img": 1, "sfx": "impact"},
+  {"text": "In two thousand six, Yahoo made him an offer. One billion dollars.", "img": 3, "sfx": "tick"},
+  {"text": "Many of his own staff wanted him to take it.", "img": 2, "sfx": "riser"},
+  {"text": "He said no.", "img": 4, "sfx": "impact"},
+  {"text": "Yahoo later cut its offer, and the talks died.", "img": 2, "sfx": "none"},
+  {"text": "Six years later, Facebook went public at one hundred and four billion dollars.", "img": 5, "sfx": "impact"},
+  {"text": "In twenty twenty-one, it passed one trillion.", "img": 6, "sfx": "tick"},
+  {"text": "One word, worth a thousand times more. All because of this man.", "img": 0, "sfx": "none"}
+ ]
+}
