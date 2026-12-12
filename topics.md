@@ -50,3 +50,4 @@
 - 2026-12-11 | zuckerberg_yahoo | He Said No to $1 Billion at 22 (Mark Zuckerberg, Yahoo offer 2006, Facebook)
 - 2026-12-11 | livermore | He Made $100 Million in One Crash, Then Lost It All (Jesse Livermore, 1929 short, bankrupt, died 1940)
 - 2026-12-12 | burry_subprime | He Bet Against America and Made $100 Million (Michael Burry, Scion, subprime short 2005-2007)
+- 2026-12-12 | tyson_broke | He Earned $300 Million and Still Went Broke (Mike Tyson, bankruptcy 2003)

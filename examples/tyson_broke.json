@@ -1,0 +1,30 @@
+{
+ "slug": "tyson_broke",
+ "title": "He Earned $300 Million and Still Went Broke #shorts",
+ "description": "Mike Tyson was the youngest heavyweight champion ever and earned hundreds of millions in the ring. By 2003 he was bankrupt.\nFollow for more stories of money that vanished overnight.",
+ "hashtags": ["finance", "money", "miketyson", "boxing", "bankruptcy", "history"],
+ "hook_text": "HE EARNED\n$300 MILLION",
+ "highlight_words": ["THREE HUNDRED MILLION", "MILLION", "DOLLARS", "TWO MILLION", "TWENTY", "TWENTY-ONE", "TWO THOUSAND THREE", "BANKRUPTCY", "BROKE"],
+ "first_comment": "Tyson earned $300M and went broke. Was it his fault, or the people around him? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic boxer silhouette from behind in a dark empty boxing ring, single spotlight, smoke, film grain, vertical composition, face not visible, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic pair of worn red boxing gloves hanging on a nail on a dark wall, dramatic light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic huge luxury mansion at night with glowing windows and a row of sports cars in the driveway, moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic Bengal tiger in a dark mansion garden at night, glowing eyes, dramatic lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic gold-plated bathtub in a lavish dark bathroom, golden reflections, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stacks of cash on a lawyer's desk next to a gavel, cold light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of legal bankruptcy papers on a dark desk under a single lamp, a pen beside them, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty open wallet on a bare table in a dim room, a single coin beside it, somber mood, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "This man earned three hundred million dollars, then went broke.", "img": 0, "sfx": "none"},
+  {"text": "Mike Tyson, heavyweight champion at twenty.", "img": 1, "sfx": "impact"},
+  {"text": "Every fight paid millions. He spent it faster than he won it.", "img": 5, "sfx": "cash"},
+  {"text": "Mansions. Luxury cars. Even pet tigers.", "img": 2, "sfx": "none"},
+  {"text": "A gold-plated bathtub, reportedly two million dollars.", "img": 4, "sfx": "register"},
+  {"text": "Lawsuits and hangers-on drained the rest.", "img": 3, "sfx": "riser"},
+  {"text": "In two thousand three, he filed for bankruptcy.", "img": 6, "sfx": "shutter"},
+  {"text": "He owed more than twenty million dollars.", "img": 7, "sfx": "impact"},
+  {"text": "Three hundred million, gone. All because of this man.", "img": 0, "sfx": "none"}
+ ]
+}
