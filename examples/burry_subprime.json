@@ -1,0 +1,31 @@
+{
+ "slug": "burry_subprime",
+ "title": "He Bet Against America and Made $100 Million #shorts",
+ "description": "A doctor turned hedge fund manager read the fine print of mortgage bonds, saw the crash coming years early, and bet against the housing market while everyone laughed.\nFollow for more stories of money made and lost overnight.",
+ "hashtags": ["finance", "money", "stockmarket", "thebigshort", "investing", "history"],
+ "hook_text": "HE BET AGAINST AMERICA\nAND MADE $100 MILLION",
+ "highlight_words": ["ONE HUNDRED", "MILLION", "FOUR HUNDRED AND EIGHTY-NINE", "TWO THOUSAND AND FIVE", "SUBPRIME", "BET", "AGAINST"],
+ "first_comment": "Everyone called him crazy for two years. Would you have held on, or sold when your own investors turned on you? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic lone man seen from behind, back to the camera, face not visible, sitting in a dark home office at night in front of glowing monitors full of spreadsheets, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic rows of identical suburban houses at golden hour in California, quiet streets, slightly eerie calm, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic close-up of a thick stack of mortgage contract papers under a desk lamp, a pen resting on them, tense noir mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic boardroom of laughing men in suits seen from behind, one empty chair at the end of a long table, cold light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic worried investors in a dim meeting room, silhouettes only, faces not visible, tense atmosphere, dramatic backlight, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic foreclosure sign planted on a lawn in front of an empty suburban house, overcast sky, film grain, vertical composition, no readable text"},
+  {"prompt": "Cinematic photo-realistic Wall Street at dawn, stock exchange facade, red glowing screens reflecting on wet pavement, panic mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic mountain of cash stacked on a dark table under a single spotlight, a lone man silhouette far behind, face not visible, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "This man bet against America and won one hundred million.", "img": 0, "sfx": "none"},
+  {"text": "Michael Burry, a doctor turned fund manager.", "img": 0, "sfx": "impact"},
+  {"text": "In two thousand and five, he read the fine print of home loans.", "img": 2, "sfx": "tick"},
+  {"text": "He saw it: millions of homeowners could never repay.", "img": 1, "sfx": "riser"},
+  {"text": "So he bet against the housing market.", "img": 5, "sfx": "impact"},
+  {"text": "Wall Street laughed. His own investors begged to leave.", "img": 4, "sfx": "none"},
+  {"text": "For two years, he looked completely wrong.", "img": 3, "sfx": "tick"},
+  {"text": "Then the loans collapsed, and the market crashed.", "img": 6, "sfx": "impact"},
+  {"text": "His investors made four hundred and eighty-nine million dollars.", "img": 7, "sfx": "tick"},
+  {"text": "Burry made one hundred million. All because of this man.", "img": 0, "sfx": "none"}
+]
+}
