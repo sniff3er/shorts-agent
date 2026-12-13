@@ -1,0 +1,715 @@
+{
+ "kind": "long",
+ "slug": "paulson",
+ "short_slug": "paulson",
+ "title": "How One Man Bet Against America and Made $15 Billion",
+ "description": "John Paulson was a little-known hedge fund manager when he bet that the US housing market would collapse. When it did, his firm made about $15 billion in a single year. This is the full story of the greatest trade ever: how he saw it, how he waited, and what it cost everyone else.",
+ "hashtags": [
+  "paulson",
+  "subprime",
+  "finance",
+  "2008crisis",
+  "investing"
+ ],
+ "first_comment": "Genius who saw it first, or someone who profited from a disaster? Pick a side 👇",
+ "thumbnail_text": "$15 BILLION\nBET",
+ "thumbnail_prompt": "Cinematic photo-realistic man in a suit seen from behind standing on the right side of the frame looking at a collapsing suburban housing skyline, the left half of the image is dark and empty, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos",
+ "highlight_words": [
+  "FIFTEEN BILLION",
+  "FIVE HUNDRED AND NINETY"
+ ],
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a man in a suit seen from behind standing at a window above Manhattan skyscrapers at dusk, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic suburban American neighborhood of identical new houses at golden hour, aerial view, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic glowing trading screens full of green numbers in a dark Wall Street office, no people, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic cramped small New York office with a single desk, stacks of papers and a lamp at night, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hands flipping through thick binders of mortgage documents under a desk lamp, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic for sale signs on lawns in front of large suburban houses under a gray sky, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic two men in suits seen from behind studying a wall of charts in a dim conference room, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic grand old Wall Street bank building columns at night, wet street, dramatic light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a stack of insurance policy papers with a red wax seal on a dark wooden desk, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of a calculator and a small pile of coins next to a huge pile of cash, spotlight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty boardroom with leather chairs, executives laughing in silhouette behind frosted glass, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a lone figure walking through a long dark marble corridor of a bank, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic cracked suburban street with foreclosure notices taped to a front door, overcast, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hands holding a stack of mortgage papers and a house key over a table, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic red downward arrow graph glowing on a big screen in a dark trading room, no text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic abandoned half-built suburban houses in the desert at sunrise, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a newspaper rolling off a printing press with blurred headlines, motion blur, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic phones ringing on a chaotic trading floor, papers flying, red lighting, motion blur, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a stormy sky over the Manhattan skyline, dramatic lightning, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic closed bank doors with a chain and padlock at night, rain, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stacks of cash and gold bars glowing in a dark vault, spotlight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a luxury penthouse window overlooking a city at night, empty leather chair, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a gold bar lying on a dark table under a single spotlight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a candlestick stock chart glowing on a monitor falling sharply, dark office, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic federal courthouse steps with columns at dawn, empty, cold light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a stack of legal documents with a pen on a dark table, courtroom background, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a quiet university campus with old brick buildings at golden hour, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a briefcase on a dark table, spotlight, mysterious mood, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a crowded subway platform in New York with motion blur commuters, silhouettes, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a lighthouse standing against a huge storm wave at night, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a chessboard with one king standing among fallen pieces, dramatic lighting, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic an old typewriter and a handwritten ledger on a wooden desk, warm lamp, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a huge wall of glowing monitors showing blurred red and green numbers, empty trading floor at night, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic two paths splitting in a dark foggy forest, a single light ahead, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a bridge over the East River in New York at blue hour, long exposure, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a hand placing a single poker chip on a green table in a dark casino, spotlight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a long line of people outside a closed bank in the rain, seen from behind, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic a skyscraper rooftop at sunrise with a lone silhouette looking out, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "He bet against America, and it made him fifteen billion dollars.",
+   "img": 0,
+   "sfx": "none",
+   "chapter": "The Quiet Man"
+  },
+  {
+   "text": "Not a lottery ticket. Not luck. A bet that looked insane to almost everyone on Wall Street.",
+   "img": 0,
+   "sfx": "impact"
+  },
+  {
+   "text": "While the smartest bankers in the world were buying houses on paper, one man was quietly betting they would all be worth nothing.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "And in the end, the numbers say he was right to the dollar.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "But the real question is this: how did a man nobody had heard of see what the giants of finance could not?",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "His name is John Paulson.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "He grew up in Queens, New York, the son of an immigrant father who worked in accounting.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "He studied hard, earned a place at Harvard Business School, and graduated near the top of his class.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "Then he went to Wall Street, the way every ambitious young man of his generation did.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "He worked for Bear Stearns, one of the most famous banks in the country, and learned how deals were made.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "In nineteen ninety-four, he left to start his own small hedge fund.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "It was called Paulson and Company.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "For years, he was careful, patient, and almost boring.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "He specialised in something called merger arbitrage, betting on the outcome of company takeovers.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "It was steady money, and it made him comfortable.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "But he was never a celebrity. When he walked through Manhattan, nobody looked twice.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "Famous investors had giant names, giant offices, and giant egos.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "Paulson had a modest firm, a handful of employees, and a reputation for being cautious.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "He had no famous name and no billion-dollar fund to protect.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "What he did have was patience, a calculator, and a habit of checking every number twice.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "Then, in the middle of the two thousands, he started noticing something strange about American houses.",
+   "img": 27,
+   "sfx": "riser"
+  },
+  {
+   "text": "To understand what he saw, you have to understand what was happening to America.",
+   "img": 1,
+   "sfx": "none",
+   "chapter": "The House of Cards"
+  },
+  {
+   "text": "House prices had been rising for years. In about a decade, they had roughly doubled.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Everyone was getting rich on paper. Families, banks, even politicians.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "Real estate, people said, was the safest investment in the world. Prices never fall everywhere at once.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "So banks handed out mortgages to almost anyone. Some borrowers had no job, no savings, and no proof of income.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "These risky loans were called subprime.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "Wall Street did not keep them. It bundled thousands of mortgages together and sliced them into bonds.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Then it sold those bonds to pension funds, insurers, and banks all over the world.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Rating agencies stamped many of them with their top grades. Safe, they said. Triple A.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Everyone made money on every step: the brokers, the banks, the rating agencies, the traders.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "Nobody had a reason to ask a hard question.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "Paulson asked it anyway.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "His team, led by an analyst named Paolo Pellegrini, began to read the fine print of those mortgages.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "What they found shocked them.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "Borrowers were paying rates they could never afford once the low starter payments expired.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "The whole system only worked if house prices kept rising forever.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "And if prices simply stopped rising, the entire pile would collapse.",
+   "img": 14,
+   "sfx": "impact"
+  },
+  {
+   "text": "Paulson did the math again. Then again. The conclusion never changed.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "The biggest market in the world was built on a mistake.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "But seeing the mistake was only half the problem. How do you bet against a whole country?",
+   "img": 27,
+   "sfx": "riser"
+  },
+  {
+   "text": "You cannot short a house the way you short a stock.",
+   "img": 6,
+   "sfx": "none",
+   "chapter": "The Trade of a Lifetime"
+  },
+  {
+   "text": "But there was a tool, a kind of insurance, called a credit default swap.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "You pay a small fee every year, and if the bond defaults, the seller pays you the full value.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "The fees were tiny. Almost nothing, because nobody believed those bonds could fail.",
+   "img": 9,
+   "sfx": "coin"
+  },
+  {
+   "text": "Paulson could risk a small amount, and if he was right, win many times more.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "It was the kind of bet where the downside is small and the upside is enormous.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "So he started buying that insurance on subprime mortgage bonds. Billions of dollars worth.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "Even the best bankers thought he was wasting his money.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "Traders on the other side of the deals were happy to take his fees.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "They were selling him insurance on a disaster they were sure would never come.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "He raised a new fund just for this bet, and he warned his investors it could lose money.",
+   "img": 32,
+   "sfx": "typing"
+  },
+  {
+   "text": "Some believed him. Many did not. A hedge fund that bets on a housing crash sounds like a fantasy.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "Then came the worst part. He had to wait.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "Every wrong month made the bet look more foolish, and he knew it.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "If the market stayed calm for long enough, his fund would simply run out of money.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "Month after month, house prices kept going up, and his bet kept bleeding small fees.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "Every quarter cost him money. Every quarter, the critics grew louder.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Wall Street's message was simple: you are early, and early is the same as wrong.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "But Paulson stayed calm. He kept reading the data.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "He watched the mortgages and he watched the borrowers.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Slowly, the first payments began to fail.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Then, in two thousand six, the housing market finally turned.",
+   "img": 14,
+   "sfx": "impact"
+  },
+  {
+   "text": "Prices stopped rising. Then they began to fall.",
+   "img": 5,
+   "sfx": "none",
+   "chapter": "The Crash"
+  },
+  {
+   "text": "Borrowers who had counted on refinancing found they could not. The low starter rates jumped higher.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "In the spring of two thousand seven, a big subprime lender called New Century collapsed.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "The bonds that Wall Street called safe started to lose value, one after another.",
+   "img": 14,
+   "sfx": "glitch"
+  },
+  {
+   "text": "Trading rooms went from calm to panic in a matter of weeks.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "Paulson's insurance, bought for pennies, began to be worth dollars.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "His funds soared. His main credit fund ended two thousand seven up around five hundred and ninety percent.",
+   "img": 20,
+   "sfx": "cash"
+  },
+  {
+   "text": "That is not a typo. Five hundred and ninety percent in a single year.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "For his firm, the profit was about fifteen billion dollars.",
+   "img": 9,
+   "sfx": "register"
+  },
+  {
+   "text": "And for Paulson himself, the personal payday was reported at around three point seven billion dollars.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "That was the biggest annual paycheck any hedge fund manager had ever seen.",
+   "img": 21,
+   "sfx": "impact"
+  },
+  {
+   "text": "It was a number so large that it made headlines on its own.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Magazines called it the greatest trade ever.",
+   "img": 16,
+   "sfx": "shutter"
+  },
+  {
+   "text": "Screens that had glowed green for years turned red, and stayed red.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "Meanwhile, the banks that had sold him the insurance were drowning.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "In March of two thousand eight, Bear Stearns, the bank where Paulson had started his career, was sold in a rescue for a tiny fraction of its former price.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Six months later, Lehman Brothers filed the largest bankruptcy in American history.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "The world economy plunged into the worst crisis since the Great Depression.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "Millions of families lost their jobs, their savings, and their homes.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "And that is the uncomfortable truth behind the greatest trade ever.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "Paulson's fortune was built on the same disaster that ruined millions of people.",
+   "img": 27,
+   "sfx": "riser"
+  },
+  {
+   "text": "In two thousand ten, Paulson found himself pulled into a scandal.",
+   "img": 25,
+   "sfx": "shutter",
+   "chapter": "The Controversy"
+  },
+  {
+   "text": "American regulators sued Goldman Sachs over a mortgage deal called Abacus.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "They said Goldman had not told investors that Paulson's firm helped pick the bonds in that deal, and was betting against them.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "Paulson was not charged. He said he did nothing wrong, and he made no secret of his view of the market.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "Goldman paid five hundred and fifty million dollars to settle the case, without admitting wrongdoing.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "Critics asked a hard question: is it fair to profit from a disaster you helped to bet on?",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "Paulson has always defended himself, arguing that he warned the market long before it broke.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "Supporters answered that betting against a bubble is exactly what markets are supposed to allow.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "Both sides had a point, and the argument has never really ended.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "For a moment, he stood at the very top of the financial world.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "But the story does not end with a victory lap.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "Because the man who beat the market once decided he could do it again.",
+   "img": 22,
+   "sfx": "riser"
+  },
+  {
+   "text": "After the crash, Paulson turned his attention to gold.",
+   "img": 22,
+   "sfx": "none",
+   "chapter": "The Fall From the Top"
+  },
+  {
+   "text": "He argued that all the money printed to rescue the banks would cause inflation, and that gold would soar.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "For a while, he looked right. Gold climbed to record highs in two thousand eleven.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "His firm swelled to roughly thirty-eight billion dollars of other people's money.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "Then gold turned around and fell. And it kept falling.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "His gold fund lost heavily, and his other big bets did not save him.",
+   "img": 23,
+   "sfx": "glitch"
+  },
+  {
+   "text": "Investors began to pull their money out, year after year.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "The man who had been called a genius was now being asked why he had not seen it coming.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "Over the next decade, the firm shrank to a fraction of its peak size.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "Eventually, most of the money left in it was his own.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "Yet Paulson did not vanish. In two thousand fifteen, he gave four hundred million dollars to Harvard.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "It was the largest gift in the university's history, and Harvard named its engineering school after him.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "Not bad for a boy from Queens whom nobody noticed.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "So what is the lesson of the greatest trade ever?",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "That seeing the truth early can make you a fortune, and that no talent lasts forever.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "One man saw a country's mistake, bet against it, and won fifteen billion dollars.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "And all it took was the courage to be wrong for a very long time.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "If you enjoy stories like this, subscribe for the next one.",
+   "img": 0,
+   "sfx": "none"
+  }
+ ]
+}
