@@ -1,0 +1,30 @@
+{
+ "slug": "son_alibaba",
+ "title": "He Bet $20 Million in 6 Minutes. Won $58 Billion #shorts",
+ "description": "Masayoshi Son met Jack Ma in 2000, listened for six minutes and invested twenty million dollars in Alibaba. At the 2014 IPO his stake was worth about fifty-eight billion.\nFollow for more stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "investing", "alibaba", "softbank", "history"],
+ "hook_text": "HE BET $20 MILLION\nIN SIX MINUTES",
+ "highlight_words": ["TWENTY MILLION", "SIX MINUTES", "FIFTY-EIGHT BILLION", "BILLION", "MILLION", "DOLLARS", "ALIBABA", "SIX"],
+ "first_comment": "Genius gut feeling or pure luck: would you have written that check after six minutes? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic silhouette of a man in a suit standing alone in a glass office high above Tokyo at dusk, back to the camera, face not visible, dramatic backlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic close-up of an old wall clock and an hourglass on a dark desk, sand running out, tense mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic two men shaking hands across a conference table, only hands visible, faces out of frame, warm lamp light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic cramped startup office in a Chinese apartment, a few old computers and cables, dim yellow light, late night, no people, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of cash bills tied with a rubber band on a dark table, single spotlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic New York Stock Exchange facade with a giant draped banner and cheering crowd, seen from street level, bright morning light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic glowing green stock chart soaring upward on a huge screen in a dark room, dramatic light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic mountain of gold coins and bills glowing in a dark vault, dramatic light, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "This man bet twenty million dollars in six minutes.", "img": 0, "sfx": "none"},
+  {"text": "Masayoshi Son met a former English teacher named Jack Ma.", "img": 2, "sfx": "impact"},
+  {"text": "His company, Alibaba, was a tiny startup with no profit.", "img": 3, "sfx": "none"},
+  {"text": "Son listened for six minutes, then said yes.", "img": 1, "sfx": "riser"},
+  {"text": "Twenty million dollars, for a piece of the company.", "img": 4, "sfx": "cash"},
+  {"text": "Fourteen years later, Alibaba went public in New York.", "img": 5, "sfx": "impact"},
+  {"text": "It was the biggest stock market debut in history.", "img": 6, "sfx": "none"},
+  {"text": "Son's stake was worth about fifty-eight billion dollars.", "img": 7, "sfx": "register"},
+  {"text": "Six minutes. Twenty million. All because of this man.", "img": 0, "sfx": "none"}
+ ]
+}
