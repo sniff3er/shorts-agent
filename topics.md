@@ -53,3 +53,4 @@
 - 2026-12-12 | tyson_broke | He Earned $300 Million and Still Went Broke (Mike Tyson, bankruptcy 2003)
 - 2026-12-13 | son_alibaba | He Bet $20 Million in 6 Minutes. Won $58 Billion (Masayoshi Son, Alibaba, Jack Ma 2000)
 - 2026-12-13 | anil_ambani | He Fell From $42 Billion to a Net Worth of Zero (Anil Ambani, Reliance Communications, London court 2020)
+- 2026-12-13 | paulson | How One Man Bet Against America and Made $15 Billion (LONG) (John Paulson, subprime, 9.1 min)
