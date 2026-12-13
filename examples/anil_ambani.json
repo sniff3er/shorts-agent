@@ -1,0 +1,31 @@
+{
+ "slug": "anil_ambani",
+ "title": "He Fell From $42 Billion to a Net Worth of Zero #shorts",
+ "description": "Anil Ambani was the sixth richest man on Earth in 2008. Twelve years later he told a London court his net worth was zero.\nFollow for more stories of money that vanished overnight.",
+ "hashtags": ["finance", "money", "billionaire", "india", "business", "history"],
+ "hook_text": "FROM $42 BILLION\nTO ZERO",
+ "highlight_words": ["FORTY-TWO", "BILLION", "ZERO", "SIXTH", "SEVENTY-SEVEN", "MILLION", "SEVEN HUNDRED", "FREE", "JAIL"],
+ "first_comment": "He had every advantage and still lost it all. Was it bad bets, or a brother who played the game better? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic silhouette of a businessman in a suit seen from behind, standing at a huge window above a glowing Mumbai skyline at dusk, face not visible, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic grand Indian corporate tower at golden hour, dramatic sky, warm light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stacks of cash and gold coins glowing on a dark table, spotlight, luxurious mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic rows of mobile phone towers against a stormy sky over India, dramatic light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowd of people in an Indian street all looking at glowing smartphones, night, neon light, motion blur, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty dark office with abandoned desks and a single flickering lamp, somber mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic London court building interior, wooden benches, gavel on a desk, cold light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic single empty wallet lying open on a dark wooden table, cold spotlight, somber mood, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "He went from forty-two billion dollars to zero.", "img": 0, "sfx": "none"},
+  {"text": "Anil Ambani inherited half of India's biggest empire.", "img": 1, "sfx": "impact"},
+  {"text": "By two thousand eight, he was the sixth richest man on Earth.", "img": 2, "sfx": "tick"},
+  {"text": "Then he borrowed billions to build a phone giant.", "img": 3, "sfx": "riser"},
+  {"text": "But his own brother launched free data for everyone.", "img": 4, "sfx": "impact"},
+  {"text": "Customers fled, and the debts buried his company.", "img": 5, "sfx": "none"},
+  {"text": "His brother even paid seventy-seven million to keep him out of jail.", "img": 5, "sfx": "tick"},
+  {"text": "Then Chinese banks sued him for seven hundred million.", "img": 6, "sfx": "impact"},
+  {"text": "In a London court, he said his net worth was zero.", "img": 7, "sfx": "none"},
+  {"text": "A fortune of billions, gone. All because of this man.", "img": 0, "sfx": "none"}
+ ]
+}
