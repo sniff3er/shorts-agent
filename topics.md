@@ -55,3 +55,4 @@
 - 2026-12-13 | anil_ambani | He Fell From $42 Billion to a Net Worth of Zero (Anil Ambani, Reliance Communications, London court 2020)
 - 2026-12-13 | paulson | How One Man Bet Against America and Made $15 Billion (LONG) (John Paulson, subprime, 9.1 min)
 - 2026-12-14 | rowling_billionaire | She Got Rejected 12 Times, Then Made $1 Billion (J.K. Rowling, Harry Potter, first billionaire author)
+- 2026-12-14 | kozlowski | He Stole $150 Million, Starting With a Curtain (Dennis Kozlowski, Tyco, $6,000 shower curtain, convicted 2005)

@@ -1,0 +1,92 @@
+{
+ "slug": "kozlowski",
+ "title": "He Stole $150 Million, Starting With a Curtain #shorts",
+ "description": "Tyco CEO Dennis Kozlowski was one of America's most admired bosses, until prosecutors found what he had billed to his own company.\nFollow for more stories of fortunes that vanished.",
+ "hashtags": [
+  "finance",
+  "money",
+  "billionaire",
+  "tyco",
+  "scandal",
+  "history"
+ ],
+ "hook_text": "HE STOLE\n$150 MILLION",
+ "highlight_words": [
+  "ONE HUNDRED FIFTY",
+  "MILLION",
+  "SIX THOUSAND",
+  "TWO MILLION",
+  "TWENTY-FIVE",
+  "EIGHT",
+  "TYCO"
+ ],
+ "first_comment": "Be honest: if your boss handed you a company card with no limit, how long before you crossed the line? 👇",
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic glass corporate skyscraper at dusk, executive silhouette standing at a panoramic office window, back to the camera, face not visible, dramatic moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic opulent Manhattan penthouse bathroom with a lavish shower curtain, gold fixtures, dark moody lighting, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic luxury villa terrace on the Sardinian coast at night, lanterns, long banquet table, an ice sculpture of a classical statue glowing, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stack of paintings wrapped in crates in a dark warehouse, single spotlight, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic close-up of investigators' hands flipping through thick financial ledgers and receipts on a desk under a harsh lamp, noir mood, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty courtroom, wooden benches, judge's bench lit by a cold beam of light, somber mood, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic prison corridor with steel doors and a narrow barred window, cold light, somber mood, film grain, vertical composition, no text"
+  },
+  {
+   "prompt": "Cinematic photo-realistic expensive suit jacket left on a chair in an empty corner office, city lights through the window, film grain, vertical composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "This man stole one hundred fifty million from his company.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "Dennis Kozlowski, CEO of Tyco.",
+   "img": 7,
+   "sfx": "impact"
+  },
+  {
+   "text": "His company paid a six thousand dollar shower curtain.",
+   "img": 1,
+   "sfx": "register"
+  },
+  {
+   "text": "And a two million dollar birthday party, with a vodka-pouring ice David.",
+   "img": 2,
+   "sfx": "cash"
+  },
+  {
+   "text": "Then prosecutors caught him dodging taxes on paintings.",
+   "img": 3,
+   "sfx": "shutter"
+  },
+  {
+   "text": "They dug deeper and found secret loans nobody approved.",
+   "img": 4,
+   "sfx": "riser"
+  },
+  {
+   "text": "Eight to twenty-five years in prison.",
+   "img": 5,
+   "sfx": "impact"
+  },
+  {
+   "text": "A fortune, a career, gone. All because of this man.",
+   "img": 0,
+   "sfx": "none"
+  }
+ ]
+}
