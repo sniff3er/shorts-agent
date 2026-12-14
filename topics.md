@@ -54,3 +54,4 @@
 - 2026-12-13 | son_alibaba | He Bet $20 Million in 6 Minutes. Won $58 Billion (Masayoshi Son, Alibaba, Jack Ma 2000)
 - 2026-12-13 | anil_ambani | He Fell From $42 Billion to a Net Worth of Zero (Anil Ambani, Reliance Communications, London court 2020)
 - 2026-12-13 | paulson | How One Man Bet Against America and Made $15 Billion (LONG) (John Paulson, subprime, 9.1 min)
+- 2026-12-14 | rowling_billionaire | She Got Rejected 12 Times, Then Made $1 Billion (J.K. Rowling, Harry Potter, first billionaire author)

@@ -1,0 +1,30 @@
+{
+ "slug": "rowling_billionaire",
+ "title": "She Got Rejected 12 Times, Then Made $1 Billion #shorts",
+ "description": "J.K. Rowling wrote Harry Potter as a single mother on benefits. Twelve publishers said no, and she still became the first author ever to reach a billion dollars.\nFollow for more stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "success", "jkrowling", "harrypotter", "history"],
+ "hook_text": "FROM WELFARE TO\nONE BILLION DOLLARS",
+ "highlight_words": ["ONE BILLION", "TWELVE", "SIX HUNDRED", "MILLION", "DOLLARS", "WELFARE", "BILLIONAIRE"],
+ "first_comment": "Twelve publishers said no. Which 'no' in your life turned out to be the best thing that happened to you? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic woman seen from behind, face not visible, sitting alone at a small cafe table by a rainy window in Edinburgh, writing in a notebook, warm lamp light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic tiny cold apartment in Edinburgh at night, a stroller beside a small desk with a typewriter and stacks of handwritten pages, moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of twelve brown envelopes and rejection letters on a wooden desk, a single desk lamp, dramatic shadows, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic London publishing office at dusk, one lit window, a manuscript held in hands, anonymous silhouette, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic old steam train at a misty platform at dawn, glowing golden light, magical mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic enormous crowd of children and parents queuing outside a bookstore at midnight, holding books, warm lights, seen from behind, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic towering pile of hardcover fantasy books glowing with golden light in a dark room, epic mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic woman silhouette in a long coat standing on a hill above Edinburgh castle at sunrise, face not visible, golden light, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "She went from welfare to one billion dollars.", "img": 7, "sfx": "none"},
+  {"text": "Joanne Rowling was a single mother, living on benefits in Edinburgh.", "img": 1, "sfx": "impact"},
+  {"text": "She wrote her first novel in cafés, while her baby slept.", "img": 0, "sfx": "tick"},
+  {"text": "Twelve publishers rejected it.", "img": 2, "sfx": "impact"},
+  {"text": "Then one small London house said yes, for a tiny advance.", "img": 3, "sfx": "riser"},
+  {"text": "Harry Potter went on to sell over six hundred million copies.", "img": 5, "sfx": "impact"},
+  {"text": "Forbes named her the first author ever to become a billionaire.", "img": 6, "sfx": "tick"},
+  {"text": "Then she gave so much to charity that she dropped off the list.", "img": 4, "sfx": "none"},
+  {"text": "Twelve no's, then a billion. All because of this woman.", "img": 7, "sfx": "none"}
+ ]
+}
