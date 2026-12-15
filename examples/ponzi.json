@@ -1,0 +1,31 @@
+{
+ "slug": "ponzi",
+ "title": "He Promised 50% in 45 Days and Took $15 Million #shorts",
+ "description": "In 1920, Charles Ponzi told Boston he could turn postal coupons into fifty percent profit in forty-five days. Thousands believed him, until one reporter did the math.\nFollow for more stories of money that vanished overnight.",
+ "hashtags": ["finance", "money", "scam", "ponzi", "history", "investing"],
+ "hook_text": "HE PROMISED 50%\nIN 45 DAYS",
+ "highlight_words": ["FIFTY PERCENT", "FORTY-FIVE DAYS", "FIFTEEN MILLION", "DOLLARS", "COUPONS", "NINETEEN-TWENTY", "FRAUD"],
+ "first_comment": "Would you have invested with Ponzi in 1920 if your neighbour got paid? Be honest 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic 1920s Boston street at dusk, a long line of people in coats and hats waiting outside a small office, seen from behind, dark moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a man in a 1920s suit and straw hat standing at a window, back to the camera, face not visible, city lights outside, dramatic backlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic close-up of old postal reply coupons and vintage stamps spread on a wooden desk under a single lamp, noir mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic hands handing thick stacks of 1920s banknotes through a teller window, shadows, warm lamp light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic piles of cash and empty mail sacks in a dim vault, one hanging bulb, tense mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic 1920s newspaper office at night, a reporter's hands over a typewriter and papers with calculations, smoke in the air, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic angry crowd of 1920s men and women pressing against locked bank doors, dramatic red light, motion blur, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty hospital ward bed with a worn hat on a chair, harsh window light, tropical Rio de Janeiro hills outside, somber mood, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "This man promised fifty percent profit in forty-five days.", "img": 1, "sfx": "none"},
+  {"text": "Charles Ponzi, an Italian immigrant in Boston, nineteen twenty.", "img": 0, "sfx": "impact"},
+  {"text": "His secret: postal coupons, cheap in Italy, worth more in America.", "img": 2, "sfx": "shutter"},
+  {"text": "Thousands lined up with their life savings.", "img": 0, "sfx": "riser"},
+  {"text": "In months, he took in nearly fifteen million dollars.", "img": 3, "sfx": "cash"},
+  {"text": "But old investors were paid with the money of new ones.", "img": 4, "sfx": "none"},
+  {"text": "Then a reporter did the math. There weren't enough coupons on Earth.", "img": 5, "sfx": "impact"},
+  {"text": "His empire collapsed within weeks, and he went to prison.", "img": 6, "sfx": "glitch"},
+  {"text": "He died in a charity hospital in Rio, penniless.", "img": 7, "sfx": "coin"},
+  {"text": "His name still means fraud. All because of this man.", "img": 1, "sfx": "none"}
+ ]
+}
