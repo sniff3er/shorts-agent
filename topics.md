@@ -60,3 +60,4 @@
 - 2026-12-15 | ponzi | He Promised 50% in 45 Days and Took $15 Million (Charles Ponzi, postal coupons, Boston 1920)
 - 2026-12-16 | stallone_rocky | He Refused $360,000 With $106 in the Bank (Sylvester Stallone, Rocky script, $35,000 + lead role)
 - 2026-12-16 | whittaker_powerball | He Won $315 Million. It Destroyed His Family (Jack Whittaker, Powerball 2002, $314.9M, granddaughter died 2004, daughter 2009)
+- 2026-12-16 | livermore | He Made $100 Million in One Crash, Then Lost It All (LONG) (Jesse Livermore, 8.8 min)
