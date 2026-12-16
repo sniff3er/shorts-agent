@@ -1,0 +1,878 @@
+{
+ "kind": "long",
+ "slug": "livermore",
+ "short_slug": "livermore",
+ "title": "He Made $100 Million in One Crash, Then Lost It All",
+ "description": "Jesse Livermore ran away at 14, went broke five times, and made about $100 million in the 1929 crash. This is the full story of the Boy Plunger, the greatest short seller who ever lived, and how he lost everything in the end.",
+ "hashtags": [
+  "finance",
+  "money",
+  "stockmarket",
+  "history",
+  "trading"
+ ],
+ "first_comment": "Was Livermore a genius or his own worst enemy? Tell me below \ud83d\udc47",
+ "thumbnail_text": "$100 MILLION\nTHEN ZERO",
+ "thumbnail_prompt": "Cinematic photo-realistic man in a dark overcoat and hat seen from behind standing on the right side of the frame looking at a stormy New York skyline of 1929, the left half of the image is dark and empty, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos",
+ "highlight_words": [
+  "ONE HUNDRED MILLION",
+  "THREE MILLION"
+ ],
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a man in a dark overcoat seen from behind standing on an empty Wall Street at dawn, long shadows, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1920s New York Stock Exchange trading floor crowded with men in suits, hazy light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old stock ticker tape curling out of a glass-domed machine, close-up, warm lamp light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic small New England farmhouse in winter at dusk, snow, a single lit window, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic teenage boy's hands holding a few worn dollar bills, close-up, dim light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1890s Boston brokerage office with a huge chalkboard of stock prices and clerks in silhouette, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hand chalking numbers on a stock price board, close-up, dust in the light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1900s bucket shop interior with men staring at a quote board, smoky air, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old pocket notebook full of handwritten numbers on a wooden desk, lamp light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic steam train crossing countryside at night with sparks, long exposure, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1900s Manhattan street with horse carriages and tall early skyscrapers in the rain, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty wooden desk with a pile of unpaid bills and a single lamp, somber mood, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic crowd of men in bowler hats outside a bank looking worried, 1907 street scene, silhouettes, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic banker's boardroom with a long polished table and leather chairs, cold light, no people, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic newspaper pages with dramatic headlines piled on a table, close-up, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic man's hands signing papers with a fountain pen at a dark desk, close-up, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic cotton field at sunset with a wooden warehouse in the distance, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stacks of cotton bales in a dim warehouse, dust in light beams, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic vintage telephone on a desk beside a glowing desk lamp at night, close-up, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic luxury 1920s mansion on Long Island at night with lit windows, wide shot, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic black 1920s car parked in front of an elegant hotel at night, wet street, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic luxury yacht anchored at sunset on calm water, silhouette, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Wall Street street sign view looking up at skyscrapers on a foggy day, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stock exchange floor in chaos, papers flying in the air, motion blur, red light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stock ticker tape piled on the floor like a snowdrift, harsh light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hands gripping a telephone in a dark room, panicked mood, close-up, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stacks of cash on a desk under a single hanging lamp, dramatic shadows, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty private office with a leather chair and a window looking onto Manhattan at night, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hotel lobby bar at night, empty, art deco lights, a single glass on the counter, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic folded black overcoat and hat on a chair in an empty room, somber light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic cracked pocket watch on a wooden table, close-up, cold light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty bench in a rainy city park at dusk, autumn leaves, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic closed door of a hotel room along a dim corridor, art deco wall lights, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic torn pages of a ledger scattered on the floor, moody light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic long empty hallway of a courthouse, cold light from tall windows, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old black and white style bound book titled blank, lying on a desk beside a pen, close-up, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic city skyline of 1940s New York at dusk with a lone lit window, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a trader looking at a wall of falling price charts, red glow, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Wall Street street at night in the rain, reflections, lone figure walking away, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "He made one hundred million dollars in a single crash.",
+   "img": 0,
+   "sfx": "impact",
+   "chapter": "The Boy Plunger"
+  },
+  {
+   "text": "And then he lost every cent of it.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "Not once. Five times, he went completely broke.",
+   "img": 0,
+   "sfx": "tick"
+  },
+  {
+   "text": "This is the man Wall Street called the Boy Plunger.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "But the real question is this: how can a man read the market better than anyone alive and still die with nothing?",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "His name was Jesse Livermore.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "He was born in eighteen seventy-seven, on a poor farm in Massachusetts.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "His father wanted him to be a farmer, but Jesse hated every minute of it.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "He was good at one thing only. Numbers.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "At school he solved math problems so fast that he finished three years of work in one.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "His father pulled him out anyway, and handed him a shovel.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "So at fourteen, Jesse took five dollars from his mother, and ran away to Boston.",
+   "img": 2,
+   "sfx": "coin"
+  },
+  {
+   "text": "He had no family there, no connections, and no plan.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "He walked into a brokerage firm and asked for a job.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "They gave him the lowest job in the building.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "He became a quote boy, chalking the stock prices on the big board all day long.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "But while the other boys watched the clock, Jesse watched the numbers.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "He began to notice that prices moved in patterns.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "He wrote them down at night, in a small notebook, and tested his ideas the next day.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "At fifteen, he made his first bet on a stock, and won.",
+   "img": 0,
+   "sfx": "register"
+  },
+  {
+   "text": "It was a thousand dollars, more than most men earned in a year.",
+   "img": 1,
+   "sfx": "cash"
+  },
+  {
+   "text": "The firm did not like it. Neither did the men who had been there for years.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "So Jesse went looking for a place where a boy could bet without being thrown out.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "And in Boston, that place was called the bucket shop.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "A bucket shop was a fake brokerage where you never really bought a stock.",
+   "img": 7,
+   "sfx": "none",
+   "chapter": "The Bucket Shops"
+  },
+  {
+   "text": "You only bet on whether the price would go up or down.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "It was gambling, dressed up as finance, and it was everywhere.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Jesse Livermore beat them so often that they began to ban him.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "By twenty, he was winning ten thousand dollars at a time.",
+   "img": 8,
+   "sfx": "cash"
+  },
+  {
+   "text": "The owners knew his face. When he walked in, they locked the door.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "The newspapers gave him a nickname that followed him for life.",
+   "img": 8,
+   "sfx": "shutter"
+  },
+  {
+   "text": "The Boy Plunger.",
+   "img": 8,
+   "sfx": "impact"
+  },
+  {
+   "text": "But the shops were small, and his ambition was not.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "So at twenty-four, he left Boston and went to the only place that mattered.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Wall Street.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "He arrived with a few thousand dollars, and a belief that he could not lose.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "He was wrong.",
+   "img": 6,
+   "sfx": "impact"
+  },
+  {
+   "text": "Within months, the real market chewed him up.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "In the bucket shops, he could bet and leave. On Wall Street, his orders moved the price against him.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "He lost everything. Every last dollar.",
+   "img": 6,
+   "sfx": "glitch"
+  },
+  {
+   "text": "It was the first time he went broke. It would not be the last.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "He had to borrow money just to get a stake to try again.",
+   "img": 5,
+   "sfx": "coin"
+  },
+  {
+   "text": "But this time, he learned something that would make him famous.",
+   "img": 5,
+   "sfx": "riser"
+  },
+  {
+   "text": "The market is not a place to guess. It is a place to wait.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "He kept the rule for the rest of his life: the big money is not in the buying or the selling.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "It is in the sitting.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "He built himself back up, slowly, one trade at a time.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "And then, in nineteen oh seven, the whole world cracked.",
+   "img": 7,
+   "sfx": "riser"
+  },
+  {
+   "text": "By then, Livermore was sure that the market was about to fall.",
+   "img": 12,
+   "sfx": "none",
+   "chapter": "The Panic of 1907"
+  },
+  {
+   "text": "Stocks were too high. Banks were lending too much. Everything felt fragile.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "So he did something that looked insane. He bet against the whole market.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "He sold stocks he did not own, hoping to buy them back cheaper.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "Wall Street called it short selling. Most people called it treason.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "In October, a bank run began in New York.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "A famous trust company collapsed, and fear spread block by block.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "Stock prices fell off a cliff.",
+   "img": 13,
+   "sfx": "impact"
+  },
+  {
+   "text": "And Livermore made a fortune.",
+   "img": 14,
+   "sfx": "register"
+  },
+  {
+   "text": "He walked away with about three million dollars.",
+   "img": 14,
+   "sfx": "cash"
+  },
+  {
+   "text": "That was an unbelievable sum in nineteen oh seven.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "The story goes that the great banker J. P. Morgan had to step in himself, to save the system.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "Some say that Morgan's men asked Livermore to stop selling.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "Livermore said he did, out of respect, and that it cost him dearly.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "Nobody knows for sure. But the legend followed him everywhere.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "Now he was rich, famous, and young.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "And that is exactly when the market took everything back.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "He tried to corner the cotton market, buying up huge amounts of cotton.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "But the price moved against him, hard.",
+   "img": 26,
+   "sfx": "tick"
+  },
+  {
+   "text": "By nineteen oh eight, he was bankrupt for the second time.",
+   "img": 26,
+   "sfx": "glitch"
+  },
+  {
+   "text": "He owed his creditors money he could not pay.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "But Jesse Livermore did something almost unheard of on Wall Street.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "Years later, once he was rich again, he paid every one of them back.",
+   "img": 12,
+   "sfx": "register"
+  },
+  {
+   "text": "Not because he had to. Because he said a man's word was all he had.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "That gesture made his name even bigger.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "But the best, and the worst, was still ahead of him.",
+   "img": 13,
+   "sfx": "riser"
+  },
+  {
+   "text": "Over the next twenty years, Livermore was broke again, and again.",
+   "img": 16,
+   "sfx": "none",
+   "chapter": "The Comebacks"
+  },
+  {
+   "text": "In nineteen fifteen, he went bankrupt for the third time, owing millions.",
+   "img": 16,
+   "sfx": "glitch"
+  },
+  {
+   "text": "Within two years, he was back on top.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "Because he never stopped studying the tape.",
+   "img": 16,
+   "sfx": "typing"
+  },
+  {
+   "text": "He walked into his office every morning at dawn, and sat in front of the ticker.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "He built a home on Long Island, with a private office and a boat.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "He married a Ziegfeld Follies dancer named Dorothy.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "He bought a Rolls-Royce, a yacht, and a house in Palm Beach.",
+   "img": 17,
+   "sfx": "register"
+  },
+  {
+   "text": "To the public, he was the most successful gambler in the world.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "But to the people close to him, something was wrong.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "Jesse could not stop betting.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "Even when he was winning, he could not accept a small win and walk away.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "Every time he made a fortune, he rolled it into the next trade.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "And in the nineteen twenties, the market only went up.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "Everyone was getting rich. Taxi drivers and shoe shiners gave stock tips.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "But Livermore saw what they did not.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "He saw that the whole thing was a bubble.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "So in nineteen twenty-nine, he made his biggest bet ever.",
+   "img": 20,
+   "sfx": "riser"
+  },
+  {
+   "text": "He sold short, almost the whole market.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "The same market that every single person around him believed would rise forever.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "In September of nineteen twenty-nine, the market began to wobble.",
+   "img": 22,
+   "sfx": "none",
+   "chapter": "The Crash of 1929"
+  },
+  {
+   "text": "Livermore stayed calm. He added to his bet.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "Then, on October twenty-fourth, the floor of the stock exchange erupted.",
+   "img": 22,
+   "sfx": "impact"
+  },
+  {
+   "text": "Prices collapsed. Brokers screamed. The ticker ran hours behind.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "People who had been millionaires that morning were ruined by the afternoon.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "But Livermore was selling.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "Every drop of the market was a gain for him.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "On the twenty-ninth, the worst day of all, stocks dropped again.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "And Jesse Livermore watched his profits grow by millions every hour.",
+   "img": 24,
+   "sfx": "cash"
+  },
+  {
+   "text": "By the end of the crash, he had made about one hundred million dollars.",
+   "img": 24,
+   "sfx": "register"
+  },
+  {
+   "text": "That is more than one and a half billion dollars today.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "He was the man who beat the Great Crash.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "The press called him the Great Bear of Wall Street.",
+   "img": 25,
+   "sfx": "shutter"
+  },
+  {
+   "text": "But many of the people he ruined did not see a genius. They saw a vulture.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "Death threats arrived at his office. He hired bodyguards.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "He said that he was only doing his job, and that he had not caused the crash.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "But being right made him a target.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "And the truth is, he could not enjoy any of it.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "Because the man who had mastered the market was about to lose the only game that really mattered.",
+   "img": 26,
+   "sfx": "riser"
+  },
+  {
+   "text": "After the crash, the market went into a long, dark decade.",
+   "img": 27,
+   "sfx": "none",
+   "chapter": "The Fall"
+  },
+  {
+   "text": "Livermore was still rich, but he had lost his edge.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "The market had changed, and so had he.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "He kept betting, but the winning streak was over.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "Rules were tightening. Regulators were watching.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "The old bucket shop world he had grown up in was disappearing.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "His losses piled up, one after another.",
+   "img": 28,
+   "sfx": "coin"
+  },
+  {
+   "text": "His marriage fell apart, and the newspapers printed it all.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "He was drinking more, and sleeping less.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "In nineteen thirty-four, he declared bankruptcy for the fourth time.",
+   "img": 29,
+   "sfx": "glitch"
+  },
+  {
+   "text": "The Great Bear of Wall Street owed more than it was possible to pay.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "He tried to write a book to earn money. It sold poorly.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "He tried to come back one more time, with whatever money he could scrape together.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "But this time, the comeback never came.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "He started to lose the one thing he had left, his confidence.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "Friends said he sat alone in his office, staring at the numbers, and not understanding them any more.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "The man who could read a stock tape like a book could not read his own life.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "And in the autumn of nineteen forty, he walked into a hotel in New York.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "It was the Sherry-Netherland, one of the grandest in the city.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "He sat at the bar, and had a drink.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "Then he walked into the cloakroom.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "November twenty-eighth, nineteen forty. He was sixty-three years old.",
+   "img": 32,
+   "sfx": "impact"
+  },
+  {
+   "text": "He had a pistol. He did not come out.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "He left a note for his wife, Nina. It said: my life has been a failure.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "The man who had once made one hundred million dollars died with almost nothing.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "The market had taken it all back, the way it always did.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "His story became a legend on Wall Street.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "Traders still read his rules about patience, and about cutting losses.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "But the lesson he left behind is not about the trade.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "It is about the man behind it.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "Because the market never beat him. He did it himself.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "One man, one hundred million dollars, and a lifetime of being his own worst enemy.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "If you want more stories like this, subscribe for the next one.",
+   "img": 29,
+   "sfx": "none"
+  }
+ ]
+}
