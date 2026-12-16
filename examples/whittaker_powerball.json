@@ -1,0 +1,31 @@
+{
+ "slug": "whittaker_powerball",
+ "title": "He Won $315 Million. It Destroyed His Family #shorts",
+ "description": "Jack Whittaker won the biggest single-ticket Powerball jackpot ever in 2002. Within years, theft, lawsuits and two family deaths followed.\nFollow for more stories of fortunes made and lost.",
+ "hashtags": ["finance", "money", "lottery", "powerball", "truestory", "history"],
+ "hook_text": "HE WON\n$315 MILLION",
+ "highlight_words": ["THREE HUNDRED", "FIFTEEN", "MILLION", "DOLLARS", "FIVE HUNDRED", "SEVENTEEN", "FIVE YEARS", "EVERYTHING"],
+ "first_comment": "Would you have taken the ticket if you knew what came next? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic middle-aged man in a cowboy hat seen from behind, holding a lottery ticket up toward a glowing sky at dusk, small West Virginia town, film grain, vertical composition, no real face, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic rural West Virginia gas station at night on Christmas, neon glow, snow on the ground, empty road, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stacks of cash spilling from a briefcase on a table, dramatic golden light, shadows, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic small country church with warm light in the windows at dusk, a hand placing a thick envelope in a donation box, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic pickup truck parked outside a nightclub at night, rear window smashed, glass on the ground, red and blue police lights reflecting, vertical composition, no people, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty teenage bedroom at night, a single candle and a framed photo turned away from the camera, somber mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of legal papers and a gavel on a dark wooden desk, cold light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic old man alone on a porch at sunset holding a crumpled lottery ticket, seen from behind, face not visible, melancholy mood, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "This man won three hundred fifteen million dollars.", "img": 0, "sfx": "none"},
+  {"text": "Jack Whittaker, a contractor, on Christmas Day.", "img": 1, "sfx": "impact"},
+  {"text": "It was the biggest jackpot ever won with one ticket.", "img": 2, "sfx": "riser"},
+  {"text": "He gave millions to churches and strangers.", "img": 3, "sfx": "none"},
+  {"text": "Thieves robbed his truck for over five hundred thousand dollars.", "img": 4, "sfx": "tick"},
+  {"text": "Then his seventeen-year-old granddaughter died of an overdose.", "img": 5, "sfx": "impact"},
+  {"text": "Five years later, his daughter died too.", "img": 5, "sfx": "none"},
+  {"text": "Lawsuits followed him everywhere.", "img": 6, "sfx": "tick"},
+  {"text": "He said he wished he had torn up that ticket.", "img": 7, "sfx": "impact"},
+  {"text": "Winning cost him everything. All because of this man.", "img": 0, "sfx": "none"}
+ ]
+}
