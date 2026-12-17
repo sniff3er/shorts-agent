@@ -13,7 +13,7 @@ SCHEMA = {
                  "highlight_words", "first_comment", "images", "lines"],
     "properties": {
         "slug": {"type": "string", "description": "short snake_case file name"},
-        "title": {"type": "string", "description": "YouTube title: starts with \"He\" or \"She\", then a number and a mystery/curiosity twist, max 60 chars including \" #shorts\" (e.g. \"He Lost $7 Billion and Nobody Noticed for a Year #shorts\")"},
+        "title": {"type": "string", "description": "YouTube title: starts with the famous person's name, or with \"He\" or \"She\" if not famous, then a number and a mystery/curiosity twist, max 60 chars including \" #shorts\" (e.g. \"He Lost $7 Billion and Nobody Noticed for a Year #shorts\")"},
         "description": {"type": "string"},
         "hashtags": {"type": "array", "items": {"type": "string"}},
         "hook_text": {"type": "string", "description": "2 short ALL CAPS lines separated by \\n summarising line 1, shown on top only while line 1 plays"},
@@ -38,15 +38,21 @@ in one day betting against a country").
 
 Rules:
 - 25-35 seconds of narration (about 65-90 words), 7-10 lines, one sentence or two very short ones per line.
-- Prefer stories with one person at the centre over stories about companies, banks or markets.
+- Prefer stories with one person at the centre over stories about companies, banks or markets,
+  and famous people (celebrities, athletes, actors, founders everyone knows) over unknown ones.
 - Line 1 is the hook: max 10 words, the most shocking fact with its number, about a person.
+  If the person is famous, their NAME is the first word(s): the name is the hook
+  ("Mike Tyson earned three hundred million dollars. Then went broke.",
+  "Stephen King threw his first novel in the trash.").
+  If the person is not famous, open on the action or the number, not a name.
   Never open with a date or context ("In 1995, ..." is forbidden). No intro, no "in this video".
-  Example: "This man lost twenty billion dollars in forty-eight hours."
+  Do not reuse the same opening every day ("This man ..." at most once in a while).
 - Structure: hook -> how it happened -> the twist -> the consequence. Only the turns, no filler context.
 - Write numbers as words when spoken ("twenty billion dollars") so the TTS reads them well.
 - Last line: NO call to follow or subscribe. It must lead back into line 1 so the video loops
   (e.g. last line "...All because of this man." -> line 1 "This man lost twenty billion dollars...").
-- title: starts with "He" or "She", then a number and a mystery or curiosity twist, max 60 chars
+- title: starts with the person's name if famous ("Mike Tyson Earned $300 Million and Went Broke"),
+  otherwise with "He" or "She"; then a number and a mystery or curiosity twist, max 60 chars
   including " #shorts". Best model: "He Lost $7 Billion and Nobody Noticed for a Year #shorts".
 - hook_text: 2 short ALL CAPS lines summarising line 1 (shown only while line 1 plays).
 - Only well-established facts. If unsure of a detail, leave it out.

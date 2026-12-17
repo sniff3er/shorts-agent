@@ -16,6 +16,9 @@ lessons that later data contradicts.
   different loop ending each time. Same template every day risks looking mass-produced.
 - 2026-12-17: the best v2 Short (366 v, Livermore) has a rise AND a fall in the title ("Made
   $100 Million in One Crash, Then Lost It All"). Prefer titles with a reversal or a contrast.
+- 2026-12-17 (owner's request): if the protagonist is famous, put the NAME first in line 1 and in
+  the title ("Mike Tyson Earned $300 Million and Went Broke"); a known name hooks more than "This
+  man". Track in reviews: famous-name hooks vs "This man" hooks.
 
 ## Open questions / experiments
 

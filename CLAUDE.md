@@ -27,15 +27,16 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
    loss story (collapse, scam, heist, bubble) pick a WIN story (a fortune made: legendary trade,
    startup that exploded, lottery-like bet, comeback, self-made fortune), and vice versa.
    It must be real and well documented, with a shocking number. Prefer stories with one person
-   at the centre over stories about companies, banks or markets, and stories you know well;
+   at the centre over stories about companies, banks or markets, and famous people over unknown ones, and stories you know well;
    facts must be solid.
 3. Write `examples/<slug>.json` yourself, following the schema and rules in `writer.py`
    (SCHEMA and SYSTEM): 7-10 lines, 65-90 words (25-35 s), numbers as words, exactly 8 image
    prompts, no real faces, sfx cues, hook_text (sums up line 1), highlight_words, first_comment.
    Line 1 = hook, max 10 words, the shocking number, never a date or context ("In 1995, ..." is
-   banned). Then how it happened -> twist -> consequence, no filler. No "follow/subscribe" at the
+   banned). A famous person's name goes first ("Mike Tyson earned three hundred million...");
+   "This man..." only for unknown people, and not every day. Then how it happened -> twist -> consequence, no filler. No "follow/subscribe" at the
    end: the last line leads back into line 1 so the video loops ("...All because of this man." ->
-   "This man secretly lost..."). Title starts with "He" or "She" + number + mystery, max 60 chars
+   "This man secretly lost..."). Title starts with the famous name (else "He"/"She") + number + mystery, max 60 chars
    with " #shorts". `examples/barings.json` is the model. Read `insights.md` first and follow
    its current guidance (lessons from our own view counts).
    No ANTHROPIC_API_KEY is needed: you are the writer.

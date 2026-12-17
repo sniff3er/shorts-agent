@@ -47,8 +47,8 @@ def check_rules(script, total):
         warn.append("line 1 starts with a date/context")
     if re.search(r"\b(follow|subscribe)", last, re.I):
         warn.append("last line asks to follow/subscribe (it should loop back to line 1)")
-    if not re.match(r"(He|She) ", script["title"]):
-        warn.append("title does not start with 'He ' or 'She '")
+    if re.match(r"([\d$€£]|(The|A|An|How|Why|This) )", script["title"]):
+        warn.append("title should start with the person's name (if famous) or 'He'/'She'")
     if len(script["title"]) > 60:
         warn.append(f"title is {len(script['title'])} chars (max 60)")
     if not 25 <= total <= 35:
