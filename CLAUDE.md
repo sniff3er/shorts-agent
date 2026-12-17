@@ -36,7 +36,8 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
    banned). Then how it happened -> twist -> consequence, no filler. No "follow/subscribe" at the
    end: the last line leads back into line 1 so the video loops ("...All because of this man." ->
    "This man secretly lost..."). Title starts with "He" or "She" + number + mystery, max 60 chars
-   with " #shorts". `examples/barings.json` is the model.
+   with " #shorts". `examples/barings.json` is the model. Read `insights.md` first and follow
+   its current guidance (lessons from our own view counts).
    No ANTHROPIC_API_KEY is needed: you are the writer.
 4. Render: `python agent.py --script examples/<slug>.json`.
 5. Check it: length must be 25-35 s and `agent.py` must print no `WARNING:` (rule checks).
@@ -94,3 +95,19 @@ free quota (step 9 of the daily routine), so a video usually takes 1-2 days of i
    after the slot for `engager.py pending` as for Shorts. Remind the user to set the long video as
    "Related video" of its Short in Studio (the API cannot).
 7. Append to `topics.md` with "(LONG)" after the title, commit `topics.md` on `main`, push. Final message in Italian as for Shorts.
+
+## Review every 3 days ("analizza gli Short")
+
+1. `git pull origin main`, then `python analyst.py > /tmp/report.md` (needs the YT_* variables;
+   if missing, stop and say so). It lists public Shorts at least 3 days old with views, slot,
+   length, words, title and hook, medians by group, top 5 and bottom 5.
+2. Compare top and bottom: hook (line 1), title wording, topic (win/loss, person/company, how
+   famous), length, slot, ending. Open `examples/<slug>.json` of the extremes to read the scripts.
+   Small numbers: treat a pattern as a rule only if it holds across at least 5 Shorts per side;
+   otherwise write it as a hypothesis or experiment.
+3. Update `insights.md`: add, correct or delete lessons (dated, with n), keep it under ~40 lines.
+   Change the rules in `writer.py` SYSTEM / CLAUDE.md only for a pattern that held in two reviews
+   in a row, and say so in the commit message. Never touch publisher.py, engager.py or the slots.
+4. `git pull --rebase origin main`, commit `insights.md` (and any rule change) on `main`, push.
+5. Final message in Italian, 4-6 lines: best and worst 3 Shorts with views, what changed in the
+   rules, what is still only a hypothesis, anything that looks broken (e.g. many Shorts at 0 views).
