@@ -56,6 +56,11 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
    "run `python engager.py pending` in shorts-agent (pull main first) and tell me the link to pin".
    `engager.py pending` posts the first comment on any public recent Short that has none
    (the API cannot pin: remind the user to pin it in Studio, the command prints the link).
+   Then update the channel dashboard: `python dashboard.py` writes `output/dashboard_artifact.html`;
+   publish that file over the artifact https://claude.ai/artifact/VPKAgpvy1WkxgtL5XgAase
+   ("Finance Commm Dashboard": read it first for the live version, keep title and icon; on a
+   version conflict read it again and retry once). If the artifact tools are missing, skip it and
+   say so. Do the same after any other change to the queue (video deleted, re-uploaded, moved).
 8. Append a line to `topics.md` (date, slug, title), run `git pull --rebase origin main`, commit `topics.md` and
    `examples/<slug>.json` on `main` and push. Never commit `output/` or `models/`.
 9. Long video with the leftover quota: only in the run that made the SECOND Short of the day
