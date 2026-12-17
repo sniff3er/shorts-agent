@@ -1,10 +1,10 @@
 {
  "slug": "whittaker_powerball",
- "title": "He Won $315 Million. It Destroyed His Family #shorts",
+ "title": "He Won $315 Million, Then Wished He Hadn't #shorts",
  "description": "Jack Whittaker won the biggest single-ticket Powerball jackpot ever in 2002. Within years, theft, lawsuits and two family deaths followed.\nFollow for more stories of fortunes made and lost.",
  "hashtags": ["finance", "money", "lottery", "powerball", "truestory", "history"],
- "hook_text": "HE WON\n$315 MILLION",
- "highlight_words": ["THREE HUNDRED", "FIFTEEN", "MILLION", "DOLLARS", "FIVE HUNDRED", "SEVENTEEN", "FIVE YEARS", "EVERYTHING"],
+ "hook_text": "$315 MILLION\nON ONE TICKET",
+ "highlight_words": ["THREE HUNDRED", "FIFTEEN", "MILLION", "DOLLARS", "HALF A MILLION", "SEVENTEEN", "FIVE YEARS"],
  "first_comment": "Would you have taken the ticket if you knew what came next? 👇",
  "images": [
   {"prompt": "Cinematic photo-realistic middle-aged man in a cowboy hat seen from behind, holding a lottery ticket up toward a glowing sky at dusk, small West Virginia town, film grain, vertical composition, no real face, no text, no logos"},
@@ -17,15 +17,15 @@
   {"prompt": "Cinematic photo-realistic old man alone on a porch at sunset holding a crumpled lottery ticket, seen from behind, face not visible, melancholy mood, film grain, vertical composition, no text, no logos"}
  ],
  "lines": [
-  {"text": "This man won three hundred fifteen million dollars.", "img": 0, "sfx": "none"},
-  {"text": "Jack Whittaker, a contractor, on Christmas Day.", "img": 1, "sfx": "impact"},
-  {"text": "It was the biggest jackpot ever won with one ticket.", "img": 2, "sfx": "riser"},
+  {"text": "Three hundred fifteen million dollars, on one lottery ticket.", "img": 0, "sfx": "none"},
+  {"text": "Jack Whittaker won it on Christmas Day.", "img": 1, "sfx": "impact"},
+  {"text": "The biggest single-ticket jackpot ever, at the time.", "img": 2, "sfx": "riser"},
   {"text": "He gave millions to churches and strangers.", "img": 3, "sfx": "none"},
-  {"text": "Thieves robbed his truck for over five hundred thousand dollars.", "img": 4, "sfx": "tick"},
-  {"text": "Then his seventeen-year-old granddaughter died of an overdose.", "img": 5, "sfx": "impact"},
+  {"text": "Then thieves stole over half a million dollars from his truck.", "img": 4, "sfx": "tick"},
+  {"text": "His seventeen-year-old granddaughter died of an overdose.", "img": 5, "sfx": "impact"},
   {"text": "Five years later, his daughter died too.", "img": 5, "sfx": "none"},
   {"text": "Lawsuits followed him everywhere.", "img": 6, "sfx": "tick"},
-  {"text": "He said he wished he had torn up that ticket.", "img": 7, "sfx": "impact"},
-  {"text": "Winning cost him everything. All because of this man.", "img": 0, "sfx": "none"}
+  {"text": "He said he wished he had torn up the ticket.", "img": 7, "sfx": "impact"},
+  {"text": "Everything he lost came from one ticket.", "img": 0, "sfx": "none"}
  ]
 }

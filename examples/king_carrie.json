@@ -1,11 +1,11 @@
 {
  "slug": "king_carrie",
- "title": "She Saved His Trashed Book. It Made $400,000 #shorts",
- "description": "Stephen King threw his first novel in the trash. His wife pulled it out, and the paperback rights sold for $400,000.\nFollow for more stories of fortunes made overnight.",
+ "title": "Stephen King Trashed a Book That Made $400,000 #shorts",
+ "description": "Stephen King threw his first novel in the trash. His wife pulled it out, and the paperback rights sold for $400,000.\nTrue stories of fortunes made and lost.",
  "hashtags": ["finance", "money", "stephenking", "carrie", "success", "history"],
- "hook_text": "TRASHED,\nTHEN $400,000",
- "highlight_words": ["FOUR HUNDRED THOUSAND", "THOUSAND", "THIRTY", "TWENTY-SIX", "TWENTY-FIVE HUNDRED", "HUNDREDS OF MILLIONS", "DOLLARS"],
- "first_comment": "Would you have kept writing after thirty rejections, or quit like he almost did? 👇",
+ "hook_text": "STEPHEN KING\nTRASHED HIS NOVEL",
+ "highlight_words": ["TWENTY-SIX", "TWENTY-FIVE HUNDRED", "FOUR HUNDRED THOUSAND", "HUNDREDS OF MILLIONS", "DOLLARS"],
+ "first_comment": "Would you have kept writing after all those rejections, or quit like he almost did? 👇",
  "images": [
   {"prompt": "Cinematic photo-realistic stack of typed manuscript pages crumpled in a metal wastebasket, warm lamp light in a small cluttered room, film grain, vertical composition, no readable text, no logos"},
   {"prompt": "Cinematic photo-realistic small old trailer home in snowy Maine at dusk, warm light in the window, pine trees, film grain, vertical composition, no text, no logos"},
@@ -17,15 +17,14 @@
   {"prompt": "Cinematic photo-realistic empty classroom with a chalkboard and wooden desks, a briefcase left on the teacher's desk, soft morning light, film grain, vertical composition, no readable text"}
  ],
  "lines": [
-  {"text": "A trashed manuscript sold for four hundred thousand dollars.", "img": 0, "sfx": "impact"},
-  {"text": "Stephen King, twenty-six, teacher, living in a Maine trailer.", "img": 1, "sfx": "none"},
-  {"text": "His first novel got thirty rejections.", "img": 3, "sfx": "tick"},
-  {"text": "So he threw the pages in the trash.", "img": 0, "sfx": "none"},
-  {"text": "His wife pulled them out and told him to finish.", "img": 4, "sfx": "riser"},
+  {"text": "Stephen King threw his first novel in the trash.", "img": 0, "sfx": "impact"},
+  {"text": "He was twenty-six, a teacher, living in a trailer.", "img": 1, "sfx": "none"},
+  {"text": "Publishers had rejected him again and again.", "img": 3, "sfx": "tick"},
+  {"text": "His wife Tabitha pulled the pages out and told him to finish.", "img": 4, "sfx": "riser"},
   {"text": "A publisher paid him just twenty-five hundred dollars.", "img": 5, "sfx": "none"},
   {"text": "Then the paperback rights sold for four hundred thousand.", "img": 6, "sfx": "impact"},
   {"text": "He quit teaching and never looked back.", "img": 7, "sfx": "none"},
-  {"text": "Today, his books have sold hundreds of millions of copies.", "img": 6, "sfx": "tick"},
-  {"text": "A fortune, saved from the trash. All because of one manuscript.", "img": 0, "sfx": "none"}
+  {"text": "His books have since sold hundreds of millions of copies.", "img": 2, "sfx": "tick"},
+  {"text": "And it all began in a trash can.", "img": 0, "sfx": "none"}
  ]
 }
