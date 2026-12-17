@@ -61,3 +61,4 @@
 - 2026-12-16 | stallone_rocky | He Refused $360,000 With $106 in the Bank (Sylvester Stallone, Rocky script, $35,000 + lead role)
 - 2026-12-16 | whittaker_powerball | He Won $315 Million. It Destroyed His Family (Jack Whittaker, Powerball 2002, $314.9M, granddaughter died 2004, daughter 2009)
 - 2026-12-16 | livermore | He Made $100 Million in One Crash, Then Lost It All (LONG) (Jesse Livermore, 8.8 min)
+- 2026-12-17 | king_carrie | She Saved His Trashed Book. It Made $400,000 (Stephen King, Carrie, 30 rejections, $2,500 advance, paperback rights $400,000)
