@@ -1,0 +1,30 @@
+{
+ "slug": "kroc_mcdonalds",
+ "title": "Ray Kroc Paid $2.7 Million and Got an Empire #shorts",
+ "description": "A sick 52-year-old milkshake machine salesman bought a California burger stand and turned it into McDonald's.\nFollow for more stories of fortunes made overnight.",
+ "hashtags": ["finance", "money", "mcdonalds", "raykroc", "business", "history"],
+ "hook_text": "HE PAID\n$2.7 MILLION",
+ "highlight_words": ["TWO POINT SEVEN MILLION", "FIFTY-TWO", "EIGHT", "FORTY THOUSAND", "MILLION", "DOLLARS"],
+ "first_comment": "Genius or thief? Kroc built the empire, but the McDonald brothers walked away from it. Who deserves the credit? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic 1950s American roadside hamburger stand at dusk with glowing golden arches-free neon, long line of customers, vintage cars, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic middle-aged 1950s salesman seen from behind, back to the camera, face not visible, carrying a suitcase beside an old station wagon on a highway, warm sunset, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic row of eight vintage chrome milkshake mixers on a steel counter, dramatic light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowd of families lining up outside a 1950s hamburger restaurant, kids with paper bags, motion, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic two men in 1950s clothes shaking hands over a desk covered with contracts, faces hidden in shadow, noir lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of cash bundles and a pen on a lawyer's desk, desk lamp, tense mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic aerial view of a huge glowing city at night with thousands of tiny lit red and yellow signs spreading to the horizon, vertical composition, no readable text, no logos"}
+ ],
+ "lines": [
+  {"text": "Ray Kroc paid two point seven million for McDonald's.", "img": 0, "sfx": "none"},
+  {"text": "He was fifty-two, sick, and sold milkshake machines.", "img": 1, "sfx": "impact"},
+  {"text": "One day, a single restaurant ordered eight machines.", "img": 2, "sfx": "tick"},
+  {"text": "He drove to California to see why.", "img": 1, "sfx": "none"},
+  {"text": "Lines of customers stretched around the block.", "img": 3, "sfx": "riser"},
+  {"text": "The two brothers who owned it didn't want to grow. So he took over the franchising.", "img": 4, "sfx": "impact"},
+  {"text": "Six years later, they named their price: two point seven million.", "img": 5, "sfx": "tick"},
+  {"text": "Kroc borrowed almost every dollar to pay it.", "img": 5, "sfx": "none"},
+  {"text": "Today, there are over forty thousand McDonald's on Earth.", "img": 6, "sfx": "impact"},
+  {"text": "One curious salesman. His name? Ray Kroc.", "img": 1, "sfx": "none"}
+]
+}
