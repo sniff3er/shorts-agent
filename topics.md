@@ -64,3 +64,4 @@
 - 2026-12-17 | king_carrie | She Saved His Trashed Book. It Made $400,000 (Stephen King, Carrie, 30 rejections, $2,500 advance, paperback rights $400,000)
 - 2026-12-17 | nicolas_cage | Nicolas Cage Blew $150 Million on a Skull (Nicolas Cage, $150M lost, dinosaur skull $276,000, IRS $6M)
 - 2026-12-18 | kroc_mcdonalds | Ray Kroc Paid $2.7 Million and Got an Empire (Ray Kroc, McDonald's buyout 1961, $2.7M, 52-year-old milkshake salesman)
+- 2026-12-18 | musk_200b | Elon Musk Lost $200 Billion, the Most Ever (Elon Musk, Twitter $44B, Tesla -65%, Guinness record loss)

@@ -1,0 +1,31 @@
+{
+ "slug": "musk_200b",
+ "title": "Elon Musk Lost $200 Billion, the Most Ever #shorts",
+ "description": "In 2022 Elon Musk lost more personal wealth than anyone in history: Tesla shares collapsed and he paid $44 billion for Twitter.\nFollow for more stories of money made and lost overnight.",
+ "hashtags": ["finance", "money", "elonmusk", "tesla", "twitter", "billionaire"],
+ "hook_text": "ELON MUSK LOST\n$200 BILLION",
+ "highlight_words": ["TWO HUNDRED BILLION", "FORTY-FOUR BILLION", "SIXTY PERCENT", "RICHEST MAN", "BILLION", "BILLIONS", "DOLLARS"],
+ "first_comment": "Was buying Twitter for $44 billion the worst money decision ever, or a long game? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic lone man in a suit seen from behind, face not visible, standing on a glass skyscraper rooftop at dusk looking over a glowing city, dramatic backlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic huge stock chart on a dark screen falling steeply in red, reflections on glass, moody lighting, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic golden crown lying alone on a dark marble floor, cold spotlight, long shadows, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic glowing blue bird-shaped neon sign on a dark office wall, silhouette of a person below, moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stacks of cash burning on a dark table, embers rising, dramatic orange light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic row of electric cars parked in a vast empty lot at night under floodlights, fog, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic signing a contract with a pen under a desk lamp, only hands visible, tense noir mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty trophy podium in a dark arena, single beam of light from above, confetti on the floor, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "Elon Musk lost two hundred billion dollars.", "img": 0, "sfx": "none"},
+  {"text": "No one in history had ever lost that much.", "img": 4, "sfx": "impact"},
+  {"text": "In late twenty twenty-one, he was the richest man alive.", "img": 2, "sfx": "cash"},
+  {"text": "Then he bought Twitter for forty-four billion dollars.", "img": 3, "sfx": "register"},
+  {"text": "To pay for it, he sold billions in Tesla stock.", "img": 6, "sfx": "riser"},
+  {"text": "And Tesla's shares collapsed by more than sixty percent.", "img": 1, "sfx": "glitch"},
+  {"text": "In one year, the richest man alive lost his crown.", "img": 7, "sfx": "impact"},
+  {"text": "Guinness called it the biggest fortune loss ever.", "img": 5, "sfx": "none"},
+  {"text": "And he was still worth over one hundred billion.", "img": 0, "sfx": "tick"},
+  {"text": "The biggest loss ever recorded. By Elon Musk.", "img": 4, "sfx": "none"}
+ ]
+}
