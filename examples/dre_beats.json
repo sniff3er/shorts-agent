@@ -1,0 +1,31 @@
+{
+ "slug": "dre_beats",
+ "title": "Dr. Dre Sold Headphones for $3 Billion #shorts",
+ "description": "A rapper from Compton launched a headphone brand in 2008. Six years later Apple paid three billion dollars for it, its biggest deal ever.\nFollow for more stories of fortunes made overnight.",
+ "hashtags": ["finance", "money", "drdre", "beats", "apple", "business"],
+ "hook_text": "DR. DRE SOLD\nHEADPHONES FOR $3B",
+ "highlight_words": ["THREE BILLION", "DOLLARS", "TWO THOUSAND EIGHT", "SIX YEARS", "BEATS", "APPLE", "BIGGEST", "HIGHEST-PAID"],
+ "first_comment": "Would you have bought Beats for $3 billion if you were Apple, or was it a huge overpay? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic pair of glossy red over-ear headphones on a dark studio mixing desk, dramatic rim light, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic silhouette of a man from behind in a dark recording studio facing a glowing mixing console, face not visible, moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic two men in silhouette shaking hands in a dim music studio, backlit, faces not visible, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowd of athletes in silhouette walking down a stadium tunnel wearing headphones, dramatic backlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of shiny headphone boxes on a store shelf, warm spotlight, shallow depth of field, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic modern glass headquarters building at dusk, glowing windows, tech campus, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic piles of cash stacked on a dark table under a single spotlight, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic lone pair of headphones resting on a black piano in an empty studio, soft cold light, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "Dr. Dre sold headphones for three billion dollars.", "img": 0, "sfx": "impact"},
+  {"text": "He was a rapper from Compton, not an engineer.", "img": 1, "sfx": "none"},
+  {"text": "In two thousand eight, he and Jimmy Iovine launched Beats.", "img": 2, "sfx": "none"},
+  {"text": "Their bet: people would pay extra for headphones with deep bass.", "img": 4, "sfx": "riser"},
+  {"text": "Athletes wore them in every tunnel. Pop stars wore them in every video.", "img": 3, "sfx": "shutter"},
+  {"text": "Within six years, Beats ruled the premium headphone market.", "img": 4, "sfx": "cash"},
+  {"text": "Then Apple came knocking.", "img": 5, "sfx": "impact"},
+  {"text": "Three billion dollars, the biggest deal in Apple's history.", "img": 5, "sfx": "register"},
+  {"text": "That year, Forbes named Dre the highest-paid musician alive.", "img": 6, "sfx": "none"},
+  {"text": "All because a rapper sold headphones.", "img": 7, "sfx": "none"}
+ ]
+}
