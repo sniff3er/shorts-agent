@@ -1,0 +1,30 @@
+{
+ "slug": "mc_hammer",
+ "title": "MC Hammer Made $33 Million, Then Went Broke #shorts",
+ "description": "At the peak of his fame MC Hammer was worth tens of millions. Six years later he filed for bankruptcy with over $13 million in debt.\nFollow for more stories of money made and lost overnight.",
+ "hashtags": ["finance", "money", "mchammer", "bankruptcy", "music", "history"],
+ "hook_text": "MC HAMMER MADE\n$33 MILLION",
+ "highlight_words": ["THIRTY-THREE MILLION", "TEN MILLION", "TWO HUNDRED", "THIRTEEN MILLION", "BANKRUPTCY", "BROKE", "DOLLARS"],
+ "first_comment": "Would you have spent it all too, or saved every dollar? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic silhouette of a dancer in baggy gold parachute pants under spotlights on a dark stage, face not visible, haze, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic stack of vinyl records and cassette tapes glowing under a warm lamp in a dark studio, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic huge luxury mansion at dusk with lit windows and a long driveway, dark moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowd of silhouetted staff members walking into a grand hall, backlit, moody lighting, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic bills of cash flying away in the wind over a dark street at night, motion blur, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty concert stage with a single spotlight and abandoned microphone stand, dusty haze, somber mood, film grain, vertical composition, no text, no logos"},
+  {"prompt": "Cinematic photo-realistic court document and a pen on a dark wooden desk under a cold lamp, tense mood, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic lonely man silhouette seen from behind, in an empty luxury living room with covered furniture, cold window light, film grain, vertical composition, no text, no logos"}
+ ],
+ "lines": [
+  {"text": "MC Hammer made thirty-three million dollars. Then went bankrupt.", "img": 0, "sfx": "none"},
+  {"text": "In nineteen ninety, his album sold over ten million copies.", "img": 1, "sfx": "cash"},
+  {"text": "He bought a giant mansion in California.", "img": 2, "sfx": "register"},
+  {"text": "And he put about two hundred people on his payroll.", "img": 3, "sfx": "impact"},
+  {"text": "Every month, the money flew out faster than it came in.", "img": 4, "sfx": "riser"},
+  {"text": "Then the hits stopped.", "img": 5, "sfx": "impact"},
+  {"text": "In nineteen ninety-six, he filed for bankruptcy.", "img": 6, "sfx": "shutter"},
+  {"text": "His debts: over thirteen million dollars.", "img": 6, "sfx": "tick"},
+  {"text": "The biggest star in America, broke. That was MC Hammer.", "img": 7, "sfx": "none"}
+ ]
+}

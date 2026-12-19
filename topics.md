@@ -66,3 +66,4 @@
 - 2026-12-18 | kroc_mcdonalds | Ray Kroc Paid $2.7 Million and Got an Empire (Ray Kroc, McDonald's buyout 1961, $2.7M, 52-year-old milkshake salesman)
 - 2026-12-18 | musk_200b | Elon Musk Lost $200 Billion, the Most Ever (Elon Musk, Twitter $44B, Tesla -65%, Guinness record loss)
 - 2026-12-19 | dre_beats | Dr. Dre Sold Headphones for $3 Billion (Dr. Dre, Beats, Apple 2014, $3B)
+- 2026-12-19 | mc_hammer | MC Hammer Made $33 Million, Then Went Broke (MC Hammer, $33M, 10M copies, 200 staff, 1996 bankruptcy, $13M debt)
