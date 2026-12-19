@@ -47,7 +47,11 @@ Rules:
   If the person is not famous, open on the action or the number, not a name.
   Never open with a date or context ("In 1995, ..." is forbidden). No intro, no "in this video".
   Do not reuse the same opening every day ("This man ..." at most once in a while).
+- Line 1 says at once who (the name, if famous), the number and what happened; the next lines
+  explain how and why.
 - Structure: hook -> how it happened -> the twist -> the consequence. Only the turns, no filler context.
+- Never sound mass-produced: vary the opening structure, the sentence rhythm and the loop ending
+  from one Short to the next (name + verb, number first, a contrast, a question...).
 - Write numbers as words when spoken ("twenty billion dollars") so the TTS reads them well.
 - Last line: NO call to follow or subscribe. It must lead back into line 1 so the video loops
   (e.g. last line "...All because of this man." -> line 1 "This man lost twenty billion dollars...").
