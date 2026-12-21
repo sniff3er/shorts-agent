@@ -73,6 +73,7 @@ def pot_mesh(r=1.35, h=1.6, n=12):
 BOWL = bowl_mesh()
 SMALL_BOWL = bowl_mesh(1.0, 0.7)
 POT = pot_mesh()
+RING = lathe([(1, 0), (0.82, 0)], 14)
 TABLE_M = lathe([(5.5, -0.35), (5.5, 0), (0, 0)], 14)
 DISC = lathe([(1, 0), (0, 0)], 12)          # flat, facing up
 MOUND = lathe([(1, 0), (0.7, 0.35), (0.25, 0.55), (0, 0.6)], 10)
@@ -92,8 +93,52 @@ def table(sc):
     sc.add(TABLE_M, TABLE, layer=0)
 
 
-def ball(sc, pos, s=0.34, col=DOUGH, spin=0.0, squash=0.0, layer=2):
+def ball(sc, pos, s=0.34, col=DOUGH, spin=0.0, squash=0.0, layer=2, face=True):
     sc.add(SPHERE, col, pos, (s * (1 + squash), s * (1 - squash), s * (1 + squash)), (0.3, spin, 0.2), layer=layer)
+    if face and s > 0.12:
+        FACES.append((np.array(pos, float), s, squash, layer))
+
+
+FACES = []
+SKIN, SLEEVE = "#ffd6c2", "#9fdcc4"
+
+
+def faces(sc, eye, t):
+    """Kawaii faces on the dough balls, always turned toward the camera; they blink."""
+    for k, (pos, s, sq, layer) in enumerate(FACES):
+        f = np.asarray(eye, float) - pos
+        f[1] *= 0.5
+        f /= np.linalg.norm(f)
+        rt = np.cross([0, 1, 0], f)
+        rt /= np.linalg.norm(rt)
+        up = np.cross(f, rt)
+        blink = 0.15 if ((t + k * 0.37) % 3.1) < 0.12 else 1.0
+        for sgn in (-1, 1):
+            d = f + sgn * 0.42 * rt + 0.12 * up
+            d /= np.linalg.norm(d)
+            sc.add(SPHERE, "#4a3f5c", pos + d * s * 1.0, (0.085 * s, 0.11 * s * blink, 0.085 * s), layer=layer, bias=0.05)
+            d = f + sgn * 0.62 * rt - 0.12 * up
+            d /= np.linalg.norm(d)
+            sc.add(SPHERE, "#ff9fb4", pos + d * s * 0.97, (0.12 * s, 0.07 * s, 0.12 * s), layer=layer, bias=0.04)
+        d = f - 0.05 * up
+        d /= np.linalg.norm(d)
+        sc.add(SPHERE, "#4a3f5c", pos + d * s * 1.0, (0.05 * s, 0.035 * s, 0.05 * s), layer=layer, bias=0.05)
+
+
+def hand(sc, pos, s=0.42, yaw=0.0, tilt=0.0, layer=4, grip=0.0):
+    """Cartoon mitten hand, palm down, arm coming from the camera side (+z)."""
+    Rm = lp.rot(tilt, yaw, 0)
+    pos = np.asarray(pos, float)
+
+    def at(o):
+        return pos + Rm @ (np.array(o) * s)
+    sc.add(SPHERE, SKIN, pos, (s * 0.95, s * 0.5, s * 1.05), (tilt, yaw, 0), layer=layer)
+    sc.add(SPHERE, SKIN, at((-0.85, -0.05 - 0.2 * grip, 0.25)), s * 0.36, layer=layer)
+    for i in range(3):  # finger bumps
+        sc.add(SPHERE, SKIN, at((-0.45 + 0.42 * i, -0.1 - 0.25 * grip, -0.9)), s * 0.3, layer=layer)
+    sc.add(SPHERE, SKIN, at((0, 0.05, 0.85)), (s * 0.45, s * 0.38, s * 0.45), layer=layer)
+    sc.add(CYL, SLEEVE, at((0, 0.05 + 0.75 * 0.54 + 0.1, 0.9 + 0.75 * 0.84)), (s * 0.42, s * 0.75, s * 0.42),
+           (1.0 + tilt, yaw, 0), layer=layer)
 
 
 def steam(sc, t, base, n=5, spread=0.7, seed=1):
@@ -102,13 +147,16 @@ def steam(sc, t, base, n=5, spread=0.7, seed=1):
         ph = (t * 0.45 + i / n) % 1
         x = base[0] + rnd.uniform(-spread, spread) + 0.15 * math.sin(t * 2 + i)
         z = base[2] + rnd.uniform(-spread * 0.5, spread * 0.5)
-        sc.add(SPHERE, "#ffffff", (x, base[1] + ph * 1.6, z), 0.16 * math.sin(math.pi * ph) + 0.01,
+        sc.add(SPHERE, "#ffffff", (x, base[1] + ph * 1.1, z), 0.16 * math.sin(math.pi * ph) + 0.01,
                (0, i, 0), layer=3)
 
 
 # ---------- scenes: each returns (eye, target) ----------
+WHIP = [0.0]
+
+
 def cam(p, dist=7.2, height=4.4, orbit=0.25, ty=0.5, push=1.0):
-    a = -0.15 + orbit * (p - 0.5)
+    a = -0.15 + orbit * (p - 0.5) + WHIP[0]
     k = 1.0 + 0.12 * (1 - eo(cl(p * 3))) * push
     return (dist * k * math.sin(a), height * k, dist * k * math.cos(a)), (0, ty, 0)
 
@@ -161,8 +209,15 @@ def s_dough(sc, p, t, d):
         if tilt > 0.6:
             sc.add(CYL, WATER, (0.65, 1.05, 0.2), (0.05, 0.55, 0.05), layer=3)
     if melt > 0:
-        sq = 0.12 * math.sin(seg(p, 0.6, 1.0) * 14) * (1 - seg(p, 0.6, 1.0))
-        ball(sc, (0, 0.38 + 0.45 * melt, 0), 0.62 * eo(melt), squash=sq, spin=p * 2)
+        kp = seg(p, 0.74, 1.0)
+        press = max(0.0, math.sin(kp * 3 * 2 * math.pi)) if 0 < kp < 1 else 0.0
+        sq = 0.22 * press
+        r0 = 0.62 * eo(melt)
+        ball(sc, (0, 0.38 + 0.45 * melt - r0 * sq * 0.9, 0), r0, squash=sq, spin=p * 2, face=kp > 0.95 or kp == 0)
+        hin = eo(seg(p, 0.7, 0.78)) * (1 - eo(seg(p, 0.94, 1.0)))
+        if hin > 0.01:
+            top = 0.38 + 0.45 * melt + r0 * (1 - sq) - r0 * sq * 0.9
+            hand(sc, (0.05, top + 0.22 + (1 - press) * 0.35, 0.1 + (1 - hin) * 3), 0.5, yaw=0.2)
     return cam(p, dist=6.6, height=4.6, ty=0.6)
 
 
@@ -190,6 +245,7 @@ def s_cut(sc, p, t, d):
         x += (1 - kin) * 3
         sc.add(BOX, STEEL, (x, y + 0.45, 0.15), (0.03, 0.45, 0.6), layer=3)
         sc.add(BOX, RED, (x, y + 0.6, 1.05), (0.07, 0.12, 0.35), layer=3)
+        hand(sc, (x, y + 0.8, 1.15), 0.32, yaw=math.pi / 2, layer=3, grip=1.0)
     return cam(p, dist=6.3, height=4.2, orbit=0.3, ty=0.5)
 
 
@@ -232,28 +288,48 @@ def s_fill(sc, p, t, d):
 def s_shape(sc, p, t, d):
     table(sc)
     sc.add(lathe([(1.7, 0), (1.85, 0.12), (1.7, 0.12), (0, 0.06)], 12), MINT, layer=1)
-    flat = eo(seg(p, 0.0, 0.18))
-    wrap = eio(seg(p, 0.42, 0.62))
-    y0 = 0.08
-    if wrap < 1:
-        sc.add(CYL, DOUGH, (0, y0 + 0.2 - 0.14 * flat, 0),
-               ((0.32 + 0.38 * flat) * (1 - wrap * 0.6), 0.2 - 0.14 * flat + wrap * 0.2, (0.32 + 0.38 * flat) * (1 - wrap * 0.6)),
-               layer=2)
-    drop = seg(p, 0.2, 0.36)
-    if drop > 0 and wrap < 0.8:
-        sc.add(SPHERE, SESAME, (0, y0 + 0.3 + (1 - eo(drop)) * 2.5, 0), 0.22 * (1 - wrap * 0.5), layer=2, bias=0.3)
-    if drop > 0.6 and drop < 1:
-        pass
-    if wrap > 0:
-        roll = seg(p, 0.6, 0.8)
-        ball(sc, (0, y0 + 0.36 * wrap, 0), 0.38 * eo(wrap), spin=roll * 8,
-             squash=0.1 * math.sin(roll * 20) * (1 - roll))
+    y0 = 0.12
+    flat = eo(seg(p, 0.04, 0.18))
+    # palm presses the piece flat
+    hin = eo(seg(p, 0.0, 0.06)) * (1 - eo(seg(p, 0.18, 0.24)))
+    if hin > 0.01:
+        hand(sc, (0, y0 + 0.62 - 0.32 * flat + (1 - hin) * 1.5, 0.15 + (1 - hin) * 2), 0.5, yaw=0.3)
+    fold = eio(seg(p, 0.38, 0.54))
+    morph = eio(seg(p, 0.54, 0.62))
+    drop = seg(p, 0.22, 0.34)
+    if morph < 1:
+        k = 1 - morph
+        if fold <= 0:
+            sc.add(CYL, DOUGH, (0, y0 + 0.2 - 0.14 * flat, 0),
+                   (0.32 + 0.4 * flat, 0.2 - 0.14 * flat, 0.32 + 0.4 * flat), layer=2)
+        else:  # eight flaps fold up around the filling like petals
+            sc.add(CYL, DOUGH, (0, y0 + 0.06, 0), (0.3 * k, 0.06, 0.3 * k), layer=2)
+            L, th = 0.42, fold * 1.45
+            for j in range(8):
+                ang = j * math.pi / 4
+                rr = 0.28 + math.cos(th) * L / 2
+                c = (rr * math.cos(ang), y0 + 0.06 + math.sin(th) * L / 2, rr * math.sin(ang))
+                sc.add(BOX, DOUGH, c, (L / 2 * k, 0.05 * k, 0.15 * k), (0, -ang, th), layer=2)
+    if drop > 0 and fold < 0.85:  # filling lands with a squash
+        land = seg(p, 0.34, 0.4)
+        sq = 0.3 * math.sin(math.pi * land) if drop >= 1 else -0.15
+        sc.add(SPHERE, SESAME, (0, y0 + 0.31 + (1 - drop ** 2) * 2.5, 0),
+               (0.22 * (1 + sq), 0.22 * (1 - sq), 0.22 * (1 + sq)), layer=2, bias=0.3)
+    roll = seg(p, 0.62, 0.8)
+    if morph > 0:
+        r0 = 0.4 * (0.6 + 0.4 * morph)
+        ball(sc, (0, y0 + r0, 0), r0, spin=roll * 10, squash=0.08 * math.sin(roll * 18) * (1 - roll), face=roll >= 1)
+        hin = eo(seg(p, 0.6, 0.65)) * (1 - eo(seg(p, 0.78, 0.84)))
+        if hin > 0.01:  # palm rolls it in circles
+            a = roll * 4 * 2 * math.pi
+            hand(sc, (0.12 * math.cos(a), y0 + 2 * r0 + 0.2 + (1 - hin) * 1.5, 0.12 * math.sin(a) + (1 - hin) * 2),
+                 0.48, yaw=0.3 + 0.2 * math.sin(a))
     for i in range(4):  # more balls pop in around
-        g = pop(seg(p, 0.75 + i * 0.05, 0.85 + i * 0.05))
+        g = pop(seg(p, 0.8 + i * 0.04, 0.9 + i * 0.04))
         if g > 0:
             a = i * math.pi / 2 + 0.78
             ball(sc, (1.05 * math.cos(a), y0 + 0.3, 1.05 * math.sin(a)), 0.3 * g, spin=i)
-    return cam(p, dist=5.2, height=3.9, orbit=0.4, ty=0.25)
+    return cam(p, dist=5.2, height=3.9, orbit=0.4, ty=0.3)
 
 
 def s_boil(sc, p, t, d):
@@ -280,11 +356,15 @@ def s_boil(sc, p, t, d):
         elif fall >= 1 and up <= 0:
             sp = seg(p, 0.14 + i * 0.05, 0.24 + i * 0.05)  # splash
             if sp < 1:
+                sc.add(RING, "#ffffff", (x, wy + 0.01, z), (0.2 + 0.6 * sp, 1, 0.2 + 0.6 * sp), layer=2, bias=0.3)
                 for k in range(5):
                     b = k * 1.26
                     sc.add(SPHERE, "#e9f8fd", (x + 0.3 * sp * math.cos(b), wy + 0.4 * math.sin(math.pi * sp),
                                                z + 0.3 * sp * math.sin(b)), 0.07 * (1 - sp) + 0.005, layer=3)
         elif up > 0:
+            rp = seg(p, 0.55 + i * 0.03, 0.75 + i * 0.03)
+            if rp < 1:
+                sc.add(RING, "#ffffff", (x, wy + 0.01, z), (0.3 + 0.5 * rp, 1, 0.3 + 0.5 * rp), layer=2, bias=0.3)
             ball(sc, (x, wy + 0.08 + 0.05 * math.sin(t * 4 + i), z), 0.28 * up, spin=t + i, layer=3)
     steam(sc, t, (0, wy + 0.2, 0), n=6, spread=0.8, seed=3)
     return cam(p, dist=6.2, height=5.4, ty=0.9)
@@ -306,6 +386,8 @@ def s_bite(sc, p, t, d):
     op = eio(seg(p, 0.1, 0.4))
     c = (0, 0.85, 0)
     R = 0.8
+    if op < 0.02:
+        FACES.append((np.array(c), R, 0.0, 2))
     for sgn in (-1, 1):
         rz = -sgn * math.pi / 2
         ry = sgn * op * 0.95
@@ -471,13 +553,15 @@ def frame(n):
     background(ctx, i, t)
     sc = Scene()
     p = cl(lt / span)
+    FACES.clear()
+    w_in = (1 - eo(seg(lt, 0, 0.3))) if i > 0 else 0.0
+    w_out = (seg(lt, span - 0.25, span) ** 3) if i < len(SCENES) - 1 else 0.0
+    WHIP[0] = -1.2 * w_in + 1.2 * w_out
     eye, tgt = SCENES[i](sc, p, t, span)
+    faces(sc, eye, t)
     lp.render(ctx, sc, eye, tgt, fov=29, cy=H * 0.49)
     line = STATE["lines"][i]
     overlay(ctx, i, lt, line, t)
-    if lt < 0.12 and i > 0:  # quick white flash on cuts
-        ctx.set_source_rgba(1, 1, 1, 0.8 * (1 - lt / 0.12))
-        ctx.paint()
     surf.flush()
     return bytes(surf.get_data())
 
