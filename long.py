@@ -37,10 +37,10 @@ from agent import DATE_START  # noqa: E402
 
 SPEED = 1.05  # a bit calmer than Shorts (1.12)
 MAX_IMAGES_PER_DAY = 22
-# --max-images auto: what the day's Shorts leave of the free quota (10,000 neurons/day, ~160 per
-# image). The scheduled task makes two Shorts a day on the same Cloudflare account: images for the
-# long video start only once both are made, then go on until the quota runs out.
-AUTO_BUDGET = {0: 0, 1: 0, 2: 999}  # Shorts made today -> max new images
+# --max-images auto: the free quota (10,000 neurons/day, ~160 per image). Shorts are drawn in
+# Python (toon/) and use no images, so once today's Short is made the long video can use the
+# whole quota until it runs out (a second run the same day just hits the quota error).
+AUTO_BUDGET = {0: 0, 1: 999, 2: 999}  # Shorts made today -> max new images
 
 
 def shorts_today():
@@ -60,7 +60,7 @@ def image_budget(arg):
     n = shorts_today()
     budget = AUTO_BUDGET[min(n, 2)]
     log(f"{n} Short(s) made today: " + ("using the rest of the quota" if budget else
-        "no images until both of today's Shorts are made"))
+        "no images until today's Short is made"))
     return budget
 
 # Script schema (examples/long/<slug>.json), written by Claude like the Shorts:

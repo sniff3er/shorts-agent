@@ -20,8 +20,9 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
    Also run `python engager.py pending` (first comment on Shorts that went public since).
    Shorts are drawn in Python by `toon/` (Prof. Ledger) and use no image quota; Cloudflare images
    (through the proxy, no key needed) are only for the long videos.
-2. Run `git pull origin main` first. The channel has one owner; the scheduled task "Short giornaliero"
-   runs this routine twice a day (12:12 and 16:12 Rome), so there are two Shorts a day.
+2. Run `git pull origin main` first. The channel has one owner. Two Shorts one day, one the next:
+   the scheduled task "Short giornaliero" runs this routine every day at 12:12 Rome, and
+   "Short giornaliero (2°)" also at 16:12 Rome every other day (odd days of the month).
    Pick ONE new topic not already in `topics.md`, alternating with the last entry: after a
    loss story (collapse, scam, heist, bubble) pick a WIN story (a fortune made: legendary trade,
    startup that exploded, lottery-like bet, comeback, self-made fortune), and vice versa.
@@ -72,9 +73,9 @@ Channel: faceless English true stories of fortunes made and lost, told like a th
    say so. Do the same after any other change to the queue (video deleted, re-uploaded, moved).
 8. Append a line to `topics.md` (date, slug, title), run `git pull --rebase origin main`, commit `topics.md`,
    `examples/<slug>.json` and `toon/stories/<slug>.py` on `main` and push. Never commit `output/` or `models/`.
-9. Long video with the leftover quota: only in the run that made the SECOND Short of the day
-   (two lines with today's UTC date in `topics.md`), after it is committed; skip it in the first run
-   and if a Short was skipped for the quota. Follow "Long videos" below with `--max-images auto`.
+9. Long video with the image quota (Shorts use none): in every run, after the Short is committed.
+   Follow "Long videos" below with `--max-images auto` (a second run the same day may just hit the
+   quota error 4006: expected, stop there).
    In progress = an `examples/long/<slug>.json` with no "(LONG)" line for it in
    `topics.md`: resume it. None in progress: start a new one, unless the last "(LONG)" line in
    `topics.md` is less than 3 days old.
@@ -95,7 +96,7 @@ free quota (step 9 of the daily routine), so a video usually takes 1-2 days of i
 3. Commit `examples/long/<slug>.json` on `main` and push right away (so the next run sees
    it is in progress), then run `python long.py --script examples/long/<slug>.json --max-images auto`
    (next days: `python long.py --resume output/long_<slug> --max-images auto`). `auto` makes
-   images only when both of today's Shorts are in `topics.md`, then until the quota runs out. It stops with "still missing"
+   images once today's Short is in `topics.md`, then until the quota runs out. It stops with "still missing"
    when the rest must wait for tomorrow; the quota error 4006 here is expected, not a problem.
    New images and `script.json` are pushed to the `long-images` branch (never merge it into main),
    so `--resume` works in a new container too: it restores them first. After editing a prompt
