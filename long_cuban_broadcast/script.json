@@ -1,0 +1,1000 @@
+{
+ "kind": "long",
+ "slug": "cuban_broadcast",
+ "short_slug": "broadcast_cuban",
+ "title": "He Sold a Money-Losing Website for $5.7 Billion, Then Beat the Crash",
+ "description": "Mark Cuban sold garbage bags at twelve, got fired from his first job in Dallas, and sold Broadcast.com to Yahoo for $5.7 billion in stock in 1999. Then he protected his shares right before the dot-com crash. The full story of how he got rich, and how he stayed rich.",
+ "hashtags": [
+  "finance",
+  "money",
+  "markcuban",
+  "dotcom",
+  "business",
+  "history"
+ ],
+ "first_comment": "Smart or lucky: what really made Mark Cuban a billionaire? \ud83d\udc47",
+ "thumbnail_text": "$5.7 BILLION\nFOR A WEBSITE",
+ "thumbnail_prompt": "Cinematic photo-realistic glowing 1990s CRT computer monitor on a desk on the right side of the frame, light spilling out with a basketball resting beside it, the left half of the image dark and empty, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos",
+ "highlight_words": [
+  "FIVE POINT SEVEN BILLION",
+  "FIFTEEN THOUSAND",
+  "SIX MILLION",
+  "TWO MILLION",
+  "EIGHTEEN",
+  "SIXTY-TWO",
+  "FORTY MILLION",
+  "NINETY PERCENT",
+  "TWO HUNDRED EIGHTY-FIVE MILLION",
+  "THREE AND A HALF BILLION"
+ ],
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a man seen from behind at a tall window overlooking the Dallas skyline at night, the glow of an old CRT monitor beside him, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1970s suburban street of brick houses in Pittsburgh at autumn dusk, warm porch lights, fallen leaves, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of a boy's hands holding a roll of black garbage bags on a front doorstep, evening light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic pair of worn 1970s basketball sneakers on an old wooden gym floor, single shaft of light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stamp collection album and old coins with a magnifying glass on a wooden desk under a lamp, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old limestone university buildings on a Midwest campus in autumn at dusk, students in silhouette, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic small crowded college bar interior at night with colored neon glow and empty wooden stools in the foreground, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic small old two-seat sports car driving alone on a Texas highway at sunset, long empty road, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic cramped 1980s apartment living room with a sleeping bag on the carpet, moving boxes and a small TV, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1980s computer store interior with shelves of boxed software and beige personal computers, fluorescent light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of two hands exchanging a business check across a 1980s office desk, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic small 1980s office full of beige PCs and tangled network cables, a man in silhouette kneeling behind a desk wiring them, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic boardroom table in 1990 with a contract, a fountain pen and coffee cups, cold window light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a man on a Los Angeles balcony at sunset with palm trees, relaxed mood, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1990s home office at night with several CRT monitors showing stock charts, a man in silhouette on a couch, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic packed college basketball arena seen from high in the stands, bright court below, crowd in silhouette, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old portable radio on a kitchen table at night, dim yellow light, antenna extended, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1990s server room with racks of computers, blinking green lights and cables, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1990s CRT computer screen glowing in a dark room with a dial-up modem and headphones on the desk, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic cramped startup office at night in the 1990s, pizza boxes, people in silhouette working at glowing monitors, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic radio station studio with a microphone, headphones and a lit on-air lamp, dark room, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic grand stock exchange building facade with columns on a cold morning, flags, people in silhouette, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic trading screens glowing bright green with soaring charts in a dark trading room, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic office party in the 1990s, champagne spraying, people in silhouette cheering, confetti, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic glass office building in Silicon Valley at dusk, golden light, palm trees, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hands signing a thick contract under a single desk lamp, tense noir mood, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic pile of stock certificates on a dark desk next to a fountain pen, gold light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic sleek private jet on a tarmac at night under floodlights, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1999 laptop on a desk with a hand on the mouse, glow on the hand, dark room, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a man alone in a dark office staring at a wall of screens with a red falling chart, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic trading screens glowing deep red with plunging charts, traders in silhouette holding their heads, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty dot-com office after a bust, chairs stacked on desks, dead monitors, dust in the light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic packed professional basketball arena at night, bright lights over the court, crowd in silhouette, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic basketball resting on the hardwood of an empty arena under a spotlight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic confetti falling in a basketball arena after a championship win, players in silhouette celebrating, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty television studio set with bright lights, five empty chairs facing a stage, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic pharmacy shelves with rows of plain medicine bottles, cool light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a man walking out of an arena tunnel toward bright light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "Mark Cuban sold a website for five point seven billion dollars.",
+   "img": 0,
+   "sfx": "impact",
+   "chapter": "A Website for Billions"
+  },
+  {
+   "text": "A website that was losing money.",
+   "img": 0,
+   "sfx": "coin"
+  },
+  {
+   "text": "A website he started because he couldn't hear a basketball game.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "Months after the deal, the dot-com bubble burst.",
+   "img": 30,
+   "sfx": "glitch"
+  },
+  {
+   "text": "Paper fortunes all over America melted in a few months.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "Cuban's didn't.",
+   "img": 29,
+   "sfx": "impact"
+  },
+  {
+   "text": "So how did a guy who once slept on a floor in Dallas pull this off?",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "And what did he see coming, when everyone else was celebrating?",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "To understand it, you have to go back to a twelve-year-old with a roll of garbage bags.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "Pittsburgh, the early nineteen seventies.",
+   "img": 1,
+   "sfx": "none",
+   "chapter": "The Garbage Bag Kid"
+  },
+  {
+   "text": "Mark Cuban is twelve, and he wants a pair of expensive basketball shoes.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "His father tells him the shoes are his. If he earns them.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "A friend of his dad's suggests something boring.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Garbage bags.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "Young Mark buys boxes of them and sells them door to door.",
+   "img": 2,
+   "sfx": "coin"
+  },
+  {
+   "text": "Every family needs them. Nobody wants to drive to the store.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "It's the first real deal of his life.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "He gets his shoes.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "But he also gets something more important: the rush of closing a sale.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "Soon he's selling stamps.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Then coins. Then anything he can buy low and sell higher.",
+   "img": 4,
+   "sfx": "coin"
+  },
+  {
+   "text": "He's in such a hurry that he skips his last year of high school.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "He goes straight to college, at the University of Pittsburgh.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "Then he transfers to Indiana University.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "Not because of the football team. Because of the price.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "He looks for the cheapest of the top business schools, and Indiana wins.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "To pay his way, he takes odd jobs.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "He even teaches disco dancing lessons.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "Then he buys into a bar near campus.",
+   "img": 6,
+   "sfx": "register"
+  },
+  {
+   "text": "It's packed every night.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "Until the police find underage drinkers inside, and it's shut down.",
+   "img": 6,
+   "sfx": "glitch"
+  },
+  {
+   "text": "In nineteen eighty-one, he graduates.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "A business degree, big plans, and almost nothing in the bank.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "He has no idea that his first real job will end with him getting fired.",
+   "img": 8,
+   "sfx": "riser"
+  },
+  {
+   "text": "Back in Pittsburgh, he takes a job at a bank.",
+   "img": 1,
+   "sfx": "none",
+   "chapter": "Fired in Dallas"
+  },
+  {
+   "text": "It bores him to death.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "A college friend tells him the place to be is Dallas.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "So in nineteen eighty-two, he loads an old car and drives south.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "In Dallas, he shares an apartment with five other guys.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "No bedroom of his own. Often no bed at all. He sleeps on the floor.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "He finds a job at a computer store, selling software.",
+   "img": 9,
+   "sfx": "typing"
+  },
+  {
+   "text": "There's one problem. He barely knows how computers work.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "So he takes the manuals home and reads them at night.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "Program after program, until he knows more than the customers.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "And then more than his colleagues.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "Soon he's the guy small businesses ask for by name.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "One morning, he's supposed to open the store.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "Instead, he goes to pick up a check from a client.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "A sale worth fifteen thousand dollars.",
+   "img": 10,
+   "sfx": "tick"
+  },
+  {
+   "text": "For a young salesman, that's a huge deal.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "His boss doesn't care.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "Cuban is fired.",
+   "img": 10,
+   "sfx": "impact"
+  },
+  {
+   "text": "He's twenty-four, sleeping on a floor, and out of a job.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "But some of his customers have noticed something about him.",
+   "img": 11,
+   "sfx": "riser"
+  },
+  {
+   "text": "They don't want to lose the guy who actually knows the software.",
+   "img": 11,
+   "sfx": "none",
+   "chapter": "The First Fortune"
+  },
+  {
+   "text": "So a few of them make him an offer.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "Start your own company, and we'll be your customers.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "He calls it MicroSolutions.",
+   "img": 11,
+   "sfx": "typing"
+  },
+  {
+   "text": "At first, it's just him, a phone and a lot of cold calls.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "He sells computers. Then he learns to connect them in networks.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "In the eighties, that's close to magic for a small office.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "He sells all day, and learns all night.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "For seven years, he says, he doesn't take a single vacation.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "By the end of the decade, MicroSolutions is selling millions of dollars a year.",
+   "img": 11,
+   "sfx": "cash"
+  },
+  {
+   "text": "And bigger companies start to look at it.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "In nineteen ninety, CompuServe buys MicroSolutions.",
+   "img": 12,
+   "sfx": "register"
+  },
+  {
+   "text": "The price: about six million dollars.",
+   "img": 12,
+   "sfx": "tick"
+  },
+  {
+   "text": "After taxes, Cuban walks away with around two million.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "Eight years after he got fired, he's a millionaire.",
+   "img": 13,
+   "sfx": "cash"
+  },
+  {
+   "text": "He's barely past thirty, and he decides he's done working.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "He moves to Los Angeles.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "He takes acting classes. He travels. He has fun.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "And from his couch, he trades stocks.",
+   "img": 14,
+   "sfx": "typing"
+  },
+  {
+   "text": "Most people would have stopped right there.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "But a friend from college is about to ask him a strange question.",
+   "img": 16,
+   "sfx": "riser"
+  },
+  {
+   "text": "It's nineteen ninety-five.",
+   "img": 18,
+   "sfx": "none",
+   "chapter": "Basketball on the Internet"
+  },
+  {
+   "text": "The internet is slow, noisy and new. You connect through a screeching modem.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "Cuban is back in Dallas, and so is his friend Todd Wagner, a lawyer.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "They both went to Indiana University.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "And they both love Indiana Hoosiers basketball.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "There's just one problem: in Texas, they can't hear the games.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "The radio stations that carry them are a thousand miles away.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "So they ask a crazy question.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "What if you could listen to the radio through a computer?",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "It sounds obvious today. In nineteen ninety-five, it sounds ridiculous.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "They join a tiny company trying to do exactly that, and call it AudioNet.",
+   "img": 19,
+   "sfx": "typing"
+  },
+  {
+   "text": "A few computers, a lot of cables, and very little money.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "Cuban goes back to what he does best. Selling.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "He talks radio stations into letting AudioNet stream their shows online.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "Then TV stations. Then sports teams. Then concerts and company calls.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "And they find the perfect audience.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "Office workers.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "They can't watch TV at their desks.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "But they can open a browser, and listen to the game while they work.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "Traffic explodes.",
+   "img": 17,
+   "sfx": "impact"
+  },
+  {
+   "text": "The servers keep filling up, and the company keeps buying more.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "In nineteen ninety-eight, AudioNet becomes Broadcast dot com.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "And then it does the thing every company dreamed of in the nineties.",
+   "img": 21,
+   "sfx": "riser"
+  },
+  {
+   "text": "It goes public.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "July nineteen ninety-eight. The shares are priced at eighteen dollars.",
+   "img": 21,
+   "sfx": "tick",
+   "chapter": "Five Point Seven Billion"
+  },
+  {
+   "text": "By the end of the first day, they close above sixty-two.",
+   "img": 22,
+   "sfx": "impact"
+  },
+  {
+   "text": "One of the biggest first-day jumps Wall Street had ever seen.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "On paper, Cuban and Wagner are suddenly worth hundreds of millions.",
+   "img": 26,
+   "sfx": "cash"
+  },
+  {
+   "text": "The office celebrates.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "But look closely at the numbers.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "Broadcast dot com is still losing money.",
+   "img": 19,
+   "sfx": "coin"
+  },
+  {
+   "text": "And nobody cares.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "This is the dot-com boom.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "Investors aren't buying profits. They're buying the future.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "And the biggest buyer of all is about to call.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "Yahoo.",
+   "img": 24,
+   "sfx": "impact"
+  },
+  {
+   "text": "At the time, Yahoo is the king of the internet.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "And in April nineteen ninety-nine, it agrees to buy Broadcast dot com.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "The price: five point seven billion dollars.",
+   "img": 25,
+   "sfx": "cash"
+  },
+  {
+   "text": "Not in cash. In Yahoo stock.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "Mark Cuban is a billionaire.",
+   "img": 26,
+   "sfx": "register"
+  },
+  {
+   "text": "The guy who slept on a floor in Dallas.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "The guy who got fired for chasing a fifteen thousand dollar check.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "He doesn't hide it.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "He buys a private jet, a Gulfstream.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "And he buys it over the internet.",
+   "img": 28,
+   "sfx": "typing"
+  },
+  {
+   "text": "Forty million dollars.",
+   "img": 28,
+   "sfx": "tick"
+  },
+  {
+   "text": "It goes into the record books as the biggest single online purchase of its time.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "But behind the party, Cuban has a problem.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "Almost his whole fortune is now one thing: Yahoo stock.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "If Yahoo falls, he falls with it.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "And he's starting to think it will.",
+   "img": 29,
+   "sfx": "riser"
+  },
+  {
+   "text": "Cuban looks at the market, and he doesn't like what he sees.",
+   "img": 29,
+   "sfx": "none",
+   "chapter": "The Crash He Saw Coming"
+  },
+  {
+   "text": "Companies with no profits, worth billions.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "New millionaires every week.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "Everyone feels like a genius.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "He's seen this movie before. He trades stocks for fun, remember.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "So he does something most of the new dot-com rich never did.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "He buys protection.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "On his Yahoo shares, he sets up a deal called a collar.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "The idea is simple.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "He gives up most of the gains if Yahoo keeps flying.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "In exchange, his shares can't lose more than a set amount.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "A floor under his fortune.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "And Yahoo does keep flying, for a while.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "Then, in March two thousand, the bubble bursts.",
+   "img": 30,
+   "sfx": "glitch"
+  },
+  {
+   "text": "Tech stocks crash, and keep crashing.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "Yahoo loses more than ninety percent of its value.",
+   "img": 30,
+   "sfx": "impact"
+  },
+  {
+   "text": "Hundreds of dot-com companies vanish.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "Offices empty out. Paper fortunes evaporate.",
+   "img": 31,
+   "sfx": "coin"
+  },
+  {
+   "text": "Founders who were paid in stock watch billions turn into millions, or less.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "Mark Cuban's floor holds.",
+   "img": 26,
+   "sfx": "impact"
+  },
+  {
+   "text": "He keeps his fortune.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "And he goes straight back to his first love. Basketball.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "In January two thousand, he agrees to buy the Dallas Mavericks.",
+   "img": 32,
+   "sfx": "register"
+  },
+  {
+   "text": "Two hundred eighty-five million dollars.",
+   "img": 32,
+   "sfx": "tick"
+  },
+  {
+   "text": "He sits courtside in jeans and yells at the referees.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "The league fines him again and again. Millions of dollars over the years.",
+   "img": 32,
+   "sfx": "coin"
+  },
+  {
+   "text": "But the team starts to win.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "And in twenty eleven, the Dallas Mavericks win the NBA championship.",
+   "img": 34,
+   "sfx": "impact"
+  },
+  {
+   "text": "Then television calls. He joins Shark Tank, and becomes the most famous investor on TV.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "Later, he starts an online pharmacy that sells generic drugs close to cost.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "In twenty twenty-three, he sells most of the Mavericks.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "At a value of about three and a half billion dollars.",
+   "img": 32,
+   "sfx": "cash"
+  },
+  {
+   "text": "More than ten times what he paid.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "People like to call Mark Cuban lucky.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "And timing did matter. A lot.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "But look at the pattern.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "The garbage bags. The fifteen thousand dollar check. The radio through a computer.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "And the one move almost nobody made at the top of the bubble.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "He protected what he had.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "Five point seven billion dollars is how he got rich.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "Knowing when to be scared is how he stayed rich.",
+   "img": 37,
+   "sfx": "impact"
+  },
+  {
+   "text": "Subscribe for more true stories of fortunes made and lost.",
+   "img": 0,
+   "sfx": "none"
+  }
+ ]
+}
