@@ -69,3 +69,4 @@
 - 2026-12-19 | mc_hammer | MC Hammer Made $33 Million, Then Went Broke (MC Hammer, $33M, 10M copies, 200 staff, 1996 bankruptcy, $13M debt)
 - 2026-12-22 | gates_dos | Bill Gates Paid $75,000 for His Whole Empire (Bill Gates, QDOS/MS-DOS ~$75,000, IBM licence, billionaire at 31)
 - 2026-12-23 | wayne_apple | He Co-Founded Apple, Then Sold Out for $800 (Ronald Wayne, 10% sold back for $800 after 12 days in 1976, later $1,500 release, Jobs' $15,000 loan)
+- 2026-12-23 | cuban_broadcast | He Sold a Money-Losing Website for $5.7 Billion, Then Beat the Crash (LONG) (Mark Cuban, 8.8 min)
