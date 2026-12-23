@@ -68,3 +68,4 @@
 - 2026-12-19 | dre_beats | Dr. Dre Sold Headphones for $3 Billion (Dr. Dre, Beats, Apple 2014, $3B)
 - 2026-12-19 | mc_hammer | MC Hammer Made $33 Million, Then Went Broke (MC Hammer, $33M, 10M copies, 200 staff, 1996 bankruptcy, $13M debt)
 - 2026-12-22 | gates_dos | Bill Gates Paid $75,000 for His Whole Empire (Bill Gates, QDOS/MS-DOS ~$75,000, IBM licence, billionaire at 31)
+- 2026-12-23 | wayne_apple | He Co-Founded Apple, Then Sold Out for $800 (Ronald Wayne, 10% sold back for $800 after 12 days in 1976, later $1,500 release, Jobs' $15,000 loan)
