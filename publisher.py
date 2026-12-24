@@ -43,8 +43,9 @@ MIN_LEAD = dt.timedelta(minutes=20)  # YouTube needs publishAt a bit in the futu
 # Channel-wide hashtags: always present, after the story-specific ones.
 BASE_TAGS = ["shorts", "finance", "money", "business", "truestory", "investing"]
 CTA = "Follow for more true stories of fortunes made and lost."
-DISCLAIMER = ("Images are AI-generated illustrations, not real photos. "
-              "Story based on public reporting; not financial advice.")
+DISCLAIMER = "True story based on public reporting; not financial advice."  # Shorts: drawn cartoons
+LONG_DISCLAIMER = ("Images are AI-generated illustrations, not real photos. "  # long videos: realistic AI images
+                   "Story based on public reporting; not financial advice.")
 
 
 def log(msg):
@@ -109,7 +110,7 @@ def build_long_metadata(script, chapters):
     desc = script["description"].strip()
     description = (f"{desc}\n\n" + (f"Chapters:\n{chap}\n\n" if chap else "")
                    + "Subscribe for more true stories of fortunes made and lost.\n\n"
-                   + f"{DISCLAIMER}\n\n" + " ".join("#" + t for t in tags))
+                   + f"{LONG_DISCLAIMER}\n\n" + " ".join("#" + t for t in tags))
     keywords = tags + [w for w in script["slug"].split("_") if len(w) > 2]
     kept, total = [], 0
     for k in dict.fromkeys(keywords):
@@ -262,9 +263,9 @@ def next_slot(taken, now=None, long=False):
 
 # ---------- upload ----------
 
-def upload(video, meta, privacy, publish_at, token):
+def upload(video, meta, privacy, publish_at, token, synthetic=False):
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
-              "containsSyntheticMedia": True}  # realistic AI images -> must be disclosed
+              "containsSyntheticMedia": synthetic}  # long videos: realistic AI images -> disclosed
     if publish_at:
         status["privacyStatus"] = "private"  # required by the API for scheduled videos
         status["publishAt"] = publish_at
@@ -327,7 +328,7 @@ def publish(d, a, token=None):
         log(f"slot: {a.at}")
     log(f"uploading {slug} ({os.path.getsize(video) / 1e6:.1f} MB, "
         f"{'scheduled ' + a.at if a.at else a.privacy})")
-    vid = upload(video, meta, a.privacy, a.at, token)
+    vid = upload(video, meta, a.privacy, a.at, token, synthetic=long)
     url = f"https://youtube.com/{'watch?v=' if long else 'shorts/'}{vid}"
     thumb = os.path.join(d, "thumbnail.jpg")
     if long and os.path.exists(thumb):
