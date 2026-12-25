@@ -7,26 +7,39 @@ lessons that later data contradicts.
 
 ## Current guidance
 
-- 2026-12-17 (45 public Shorts, median 25 views; v2 format since 12-09): no rule from the data is
-  solid yet. v2 Shorts (<= 35 s) median 19 (n=16, the 4 newest still at 0) vs older 44-52 s
-  median 36 (n=29): not significant, keep testing 25 s vs 35 s as planned.
-- 2026-12-17: almost every v2 hook is "This man ..." and almost every ending is "... All because
-  of this man." Vary them: open on the action or the number ("One crash made him one hundred
-  million."), use the person's role ("A broke boxer...", "A 65-year-old..."), and write a
-  different loop ending each time. Same template every day risks looking mass-produced.
-- 2026-12-17: the best v2 Short (366 v, Livermore) has a rise AND a fall in the title ("Made
-  $100 Million in One Crash, Then Lost It All"). Prefer titles with a reversal or a contrast.
+- 2026-12-25 RULE (56 public Shorts at least 3 days old, median 34 views): one PERSON at the centre
+  beats a company, product or market: median 54.5 (n=38) vs 13.5 (n=18), p about 0.04, sorted by
+  hand from the titles. Even a company story must be told through one person, in title and line 1.
+- 2026-12-17: vary hooks and loop endings (not "This man ..." / "... All because of this man."
+  every day). Same template every day risks looking mass-produced.
 - 2026-12-17 (owner's request): if the protagonist is famous, put the NAME first in line 1 and in
-  the title ("Mike Tyson Earned $300 Million and Went Broke"); a known name hooks more than "This
-  man". Track in reviews: famous-name hooks vs "This man" hooks.
+  the title ("Mike Tyson Earned $300 Million and Went Broke").
 
-## Open questions / experiments
+## Hypotheses / experiments (not rules)
 
-- 25 s vs 35 s (10 + 10 Shorts from 12-09).
-- Slot 14:00 vs 18:00 New York: so far equal (median 25.5 vs 25).
-- Shorts from 12-14 on are stuck at 0-1 views: check again in the next review; if they stay at 0,
-  tell the user to look in YouTube Studio (reach / any notice on the channel).
+- Secrecy or reversal in the title: the two best Shorts are "He Lost $7 Billion and Nobody Noticed
+  for a Year" (1096) and "He Made $100 Million in One Crash, Then Lost It All" (366); "Mr. Copper
+  Secretly Controlled..." has 198. But "He Won $315 Million, Then Wished He Hadn't" has 3. Keep trying.
+- Famous name first: Musk 71, Cage 57, King 10 (n=3) vs "This ..." hooks median 49 (n=10). Too few.
+- Slot, only Shorts <= 35 s: 14:00 NY median 69 (n=9) vs 18:00 NY 19 (n=6), p about 0.3. Over all
+  Shorts the slots are equal (34 vs 32.5), so no change.
+- Drawn Shorts (Prof. Ledger, public from 12-22): 0-4 views each (n=6) after 0.5-3 days. Too young to
+  judge; compare them with the photo-style v2 Shorts in the next review.
+
+## No difference so far
+
+- Length: <= 35 s median 32 (n=15) vs longer 36 (n=41). Loss vs win stories: 37 vs 30.
+- Opening on a date: median 36 (n=23), same as the rest. The ban in `writer.py` is a style choice.
+
+## Notes for the next review
+
+- `analyst.py` reads only the last 50 uploads (`fetch(n=50)`), so its table misses the oldest Shorts,
+  including the best one. For all of them:
+  `python -c "import analyst as A, publisher as P; print(A.report(A.rows(A.fetch(P.access_token(), 500), 3)))"`
+- Michael Jordan / Nike is already on the channel (12-24) but not in `topics.md`: do not reuse it.
 
 ## Review log
 
 - 2026-12-17: first review, analyst.py created.
+- 2026-12-25: second review. Shorts that sat at 0-1 views on 12-17 did move later (Ambani 32), so
+  0 views in the first days is not a verdict. Still at 0 after 3 weeks: Dyson, Wirecard.
