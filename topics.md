@@ -72,3 +72,4 @@
 - 2026-12-23 | cuban_broadcast | He Sold a Money-Losing Website for $5.7 Billion, Then Beat the Crash (LONG) (Mark Cuban, 8.8 min)
 - 2026-12-24 | foreman_grill | George Foreman Got $137 Million for a Grill (George Foreman, Salton buyout 1999 $137.5M, 40% of profits, 100M+ grills, champion again at 45)
 - 2026-12-25 | kanye_adidas | Kanye West Lost $1.5 Billion in One Day (Kanye West/Ye, Adidas Yeezy deal ended 25 Oct 2022 after antisemitic posts, Forbes: $1.5B of fortune, $400M left)
+- 2026-12-26 | clooney_tequila | George Clooney's Party Tequila Sold for $1 Billion (George Clooney, Casamigos with Gerber/Meldman, Diageo 2017 $700M + up to $300M, 14 friends $1M each in cash 2013)
