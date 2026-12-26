@@ -1,0 +1,804 @@
+{
+ "kind": "long",
+ "slug": "hamanaka_copper",
+ "short_slug": "hamanaka_copper",
+ "title": "Mr. Copper: How One Trader Hid $2.6 Billion for Ten Years",
+ "description": "Yasuo Hamanaka, Sumitomo's chief copper trader, was known as Mr. Five Percent: people said he controlled about five percent of the world's copper. For about ten years he hid losses from unauthorised trades with forged documents, and his huge positions kept copper prices high. In June 1996 Sumitomo announced the losses, later put at $2.6 billion. He was sentenced to eight years in prison in 1997. The full story.",
+ "hashtags": [
+  "finance",
+  "money",
+  "copper",
+  "sumitomo",
+  "trading",
+  "history"
+ ],
+ "first_comment": "Lone rogue trader, or a company that chose not to look? \ud83d\udc47",
+ "thumbnail_text": "$2.6 BILLION\nHIDDEN IN COPPER",
+ "thumbnail_prompt": "Cinematic photo-realistic towering stack of glowing copper ingots on the right side of the frame with a single hand reaching for the top one, the left half of the image dark and empty, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos",
+ "highlight_words": [
+  "TWO POINT SIX BILLION",
+  "FIVE PERCENT",
+  "TEN YEARS",
+  "FOUR HUNDRED YEARS",
+  "ONE POINT EIGHT BILLION",
+  "EIGHT YEARS",
+  "ONE HUNDRED FIFTY MILLION",
+  "FORGED",
+  "COPPER",
+  "ONE POINT THREE BILLION"
+ ],
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic stacks of raw copper cathode plates in a vast dark warehouse, warm orange glow on the metal, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a lone trader in a suit seen from behind at a desk in a Tokyo office at night, city lights through the window, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic aerial view of Tokyo skyscrapers at night in the rain, glowing windows, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic molten copper being poured from a crucible in an old foundry, sparks flying, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old Japanese merchant house in Kyoto at dusk, wooden lattice windows, lanterns, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic dark mountain copper mine entrance with old wooden supports and a rail track, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1970s Japanese corporate office with rows of desks, telephones and paper files, cigarette smoke in the light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of a man's hands writing figures in a ledger under a desk lamp, face not visible, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic busy London street in the City financial district at dusk, old stone buildings, red bus blurred, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic traders in a circular open-outcry trading ring seen from above, red leather benches, hands raised, faces blurred, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic copper price chart glowing on an old CRT monitor in a dark room, green line climbing, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic copper price chart on a monitor plunging in red, dark trading room, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of a fountain pen signing a document, a second signature being copied beside it, desk lamp, noir mood, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic dark filing room with metal cabinets, one drawer open with hidden folders, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic fax machine printing a document in a dark office at night, green standby lights, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic telephone on a desk ringing in a dark office, cord tangled, city lights outside, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic rows of thick copper wire coils in a factory, warm light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic huge metal warehouse with copper bars stacked to the ceiling, forklift silhouette, cold blue light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic cargo ship loaded with containers in a foggy harbour at dawn, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic chess board with copper-coloured pieces, one king cornering the others, dramatic side light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic man in a suit seen from behind standing in a dark empty boardroom looking at a wall of charts, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic banker's hand sliding a thick loan contract across a polished table, shadows, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stacks of US hundred dollar bills on a dark desk next to a copper ingot, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic envelope with an airmail stripe lying on a desk under a lamp, a letter half out, unreadable writing, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Washington DC government building at night, columns lit from below, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic magnifying glass over blurred trading documents on a desk, investigator mood, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic tall glass office tower in Tokyo at dawn, grey clouds, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty executive desk with a nameplate face down and a box of personal items, morning light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic chaotic trading floor with screens flashing red, papers on the floor, motion blur, faces blurred, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic press conference room with microphones on a long table and camera flashes, empty chairs, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic newspapers stacked on a newsstand at dawn in the rain, headlines unreadable, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic giant copper ingot cracked in half on a dark floor, dust in a beam of light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic police cars outside a Tokyo apartment building at night, red lights reflected on wet asphalt, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Japanese courtroom interior, wooden benches, empty judge seats, cold light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic prison corridor with heavy steel doors, cold fluorescent light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic gavel resting on a stack of legal papers, side light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic quiet Japanese street in the early morning, a single figure seen from far behind walking away, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old copper coins and a modern copper cable lying together on dark velvet, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "One man secretly controlled the world's copper, and hid two point six billion dollars of losses.",
+   "img": 0,
+   "sfx": "impact",
+   "chapter": "Mr. Five Percent"
+  },
+  {
+   "text": "For about ten years, nobody stopped him.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Not his bosses. Not the banks that lent him money. Not the exchange in London.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "Traders around the world called him Mr. Five Percent.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "Some called him Mr. Copper. Others just called him the Hammer.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "His name was Yasuo Hamanaka.",
+   "img": 1,
+   "sfx": "impact"
+  },
+  {
+   "text": "And when his secret came out, the price of copper collapsed across the planet.",
+   "img": 11,
+   "sfx": "glitch"
+  },
+  {
+   "text": "But the real question is not how much he lost.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "It is how one quiet employee could move a global metal market for a decade, while his giant company looked the other way.",
+   "img": 1,
+   "sfx": "riser"
+  },
+  {
+   "text": "To understand that, we have to go back four hundred years.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "The company Hamanaka worked for was Sumitomo Corporation, one of the great trading houses of Japan.",
+   "img": 2,
+   "sfx": "none",
+   "chapter": "A House Built on Copper"
+  },
+  {
+   "text": "And Sumitomo was not just any company.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Its roots go back to the seventeenth century, to a family business in Kyoto.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "A business that refined copper.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "Later, the family ran one of Japan's most famous copper mines, the Besshi mine, for almost three hundred years.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "Copper made Sumitomo. It was the family trade, the founding story, the pride of the house.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "So the copper desk at Sumitomo Corporation was not a side business. It was the heart of the company's history.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "Yasuo Hamanaka joined Sumitomo in the early nineteen seventies.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "He was not a flashy star. Colleagues described him as quiet, polite and hard working.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "He rose through the non-ferrous metals division, the part of the company that bought and sold copper, zinc and other metals.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "By the mid nineteen eighties, he was handling Sumitomo's copper trading.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "And copper is not a small market.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "It runs through every power cable, every motor, every pipe, every phone line on Earth.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "The global price is set in London, on the London Metal Exchange, the LME.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "Traders there shout in a ring of red leather benches, and the price they set is used for deals all over the world.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "Sumitomo was one of the biggest buyers of copper on the planet.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "And Hamanaka sat in the chair that decided how much it bought, when, and at what price.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "It was an enormous amount of power for one man.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "And in a culture of loyalty and long careers, nobody questioned a senior man who seemed to be doing well.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "His bosses saw a steady trader with a famous name for the company.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "Then, around the mid nineteen eighties, something went wrong.",
+   "img": 11,
+   "sfx": "riser"
+  },
+  {
+   "text": "Hamanaka's trades started to lose money.",
+   "img": 11,
+   "sfx": "coin",
+   "chapter": "The Hidden Losses"
+  },
+  {
+   "text": "At first, the losses were the kind any trader can have. Markets move against you. It happens.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "A normal trader would report the loss, take the blame, and move on.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Hamanaka did not.",
+   "img": 7,
+   "sfx": "impact"
+  },
+  {
+   "text": "He hid it.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "Admitting a big loss in a company like Sumitomo meant shame, and maybe the end of a career.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "Hiding it, he must have thought, was only for a little while.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "Instead of admitting the losses, he made new, bigger trades, hoping to win the money back before anyone looked.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "It is the oldest trap in finance. When you lose, you double the bet.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "And when the bigger bet also goes wrong, you are trapped even deeper.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "To keep it secret, he needed paperwork that said everything was fine.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "So, according to the court that later convicted him, he forged documents and signatures.",
+   "img": 12,
+   "sfx": "shutter"
+  },
+  {
+   "text": "He ran trades through accounts that his superiors did not really see.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "He borrowed huge sums from international banks, on Sumitomo's name, to keep his positions alive.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "To the banks, it looked safe. Who would doubt a loan to Sumitomo?",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "Inside the company, nobody seemed to check what one of its most respected traders was really doing.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "Year after year, the hole grew.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "And Hamanaka found a way to stop the bleeding that was far more dangerous than any single trade.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "If he could not beat the copper price, he would control it.",
+   "img": 19,
+   "sfx": "riser"
+  },
+  {
+   "text": "Hamanaka began building giant positions in copper.",
+   "img": 17,
+   "sfx": "none",
+   "chapter": "Cornering the World"
+  },
+  {
+   "text": "Not only bets on paper, but warehouses full of real metal.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "People in the market said he controlled about five percent of the world's copper. That is where the nickname came from.",
+   "img": 0,
+   "sfx": "tick"
+  },
+  {
+   "text": "With that much metal in his hands, he could squeeze the market.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "Here is how a squeeze works.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "Imagine a game of musical chairs, where one player owns most of the chairs.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "Some traders bet that the price will fall. To do that, they promise to deliver copper later.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "But if one player has bought up most of the copper they need, they have to buy it from him.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "At whatever price he decides.",
+   "img": 22,
+   "sfx": "register"
+  },
+  {
+   "text": "So the price goes up, and the traders betting against it lose money, again and again.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "For Hamanaka, a high copper price was everything.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "It made the value of his huge positions look strong, and it kept the hidden losses from exploding.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "And in the early nineteen nineties, copper prices on the LME did climb, even when the world economy was soft.",
+   "img": 10,
+   "sfx": "cash"
+  },
+  {
+   "text": "Other traders grew suspicious. The price was behaving in strange ways.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "Copper seemed expensive when it should have been cheap.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "Around nineteen ninety-one, warnings started to reach the London Metal Exchange about Sumitomo's copper dealings.",
+   "img": 23,
+   "sfx": "shutter"
+  },
+  {
+   "text": "The exchange asked questions. Sumitomo gave answers.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "And Hamanaka kept trading.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "He kept buying. He kept borrowing. And the price kept doing what he needed.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "Think about how strange that is. The warning signs were there, years before the crash.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "But Hamanaka was the biggest customer many brokers had. Nobody wanted to lose him.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "And Sumitomo was a name nobody wanted to accuse.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "By the mid nineteen nineties, his positions were worth billions of dollars.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "Then, in nineteen ninety-five, regulators in two countries began to look closer.",
+   "img": 24,
+   "sfx": "riser"
+  },
+  {
+   "text": "In Washington, the Commodity Futures Trading Commission. In London, the British financial regulator.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "They were investigating whether someone was manipulating the copper price.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "And all the trails led to one desk in Tokyo.",
+   "img": 2,
+   "sfx": "impact"
+  },
+  {
+   "text": "In the spring of nineteen ninety-six, Sumitomo moved Hamanaka out of his job as head of copper trading.",
+   "img": 27,
+   "sfx": "none",
+   "chapter": "The Fall"
+  },
+  {
+   "text": "The news spread through the metal market in hours.",
+   "img": 15,
+   "sfx": "typing"
+  },
+  {
+   "text": "Mr. Copper was out.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "For years, the market had wondered who was really holding the price up.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "Now everybody knew, and everybody knew he could no longer protect it.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "And the traders who had been squeezed for years understood what that meant.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "The man holding the price up was gone.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "Copper prices started to fall. Then they plunged.",
+   "img": 11,
+   "sfx": "glitch"
+  },
+  {
+   "text": "Every drop made Sumitomo's huge positions worth less.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "Every drop made the hole bigger.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "On the thirteenth of June, nineteen ninety-six, Sumitomo called a press conference in Tokyo.",
+   "img": 29,
+   "sfx": "shutter"
+  },
+  {
+   "text": "The company announced that one of its traders had run unauthorised deals for about ten years.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "The first figure was one point eight billion dollars of losses.",
+   "img": 29,
+   "sfx": "tick"
+  },
+  {
+   "text": "It shocked the world. It was one of the biggest trading losses ever made public.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "Sumitomo's shares fell, and the news ran on front pages from Tokyo to New York.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "But it was not the final number.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "As Sumitomo unwound the positions, the losses kept growing.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "A few months later, the company raised the total to two point six billion dollars.",
+   "img": 22,
+   "sfx": "impact"
+  },
+  {
+   "text": "For comparison, the year before, Nick Leeson had destroyed Barings Bank with losses of about one point three billion.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "Hamanaka's hole was about twice as deep.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "And unlike Barings, Sumitomo was big enough to survive it.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "The company paid. It absorbed the loss, and its name was dragged through headlines on every continent.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "But one question was everywhere. How could this happen for ten years?",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "Sumitomo's answer was simple. Hamanaka acted alone.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "He hid the trades. He forged the papers. The company, it said, was a victim.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "Many in the market were not so sure.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "How could the company miss years of enormous trades, huge bank loans and warehouses of copper?",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "Either nobody checked, or nobody wanted to know.",
+   "img": 13,
+   "sfx": "riser"
+  },
+  {
+   "text": "In October nineteen ninety-six, Yasuo Hamanaka was arrested in Tokyo.",
+   "img": 32,
+   "sfx": "impact",
+   "chapter": "Eight Years"
+  },
+  {
+   "text": "The charges were fraud and forgery.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "He pleaded guilty.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "The court heard how he had faked documents to hide the trades from his own company.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "In March nineteen ninety-seven, a Tokyo court sentenced him to eight years in prison.",
+   "img": 33,
+   "sfx": "impact"
+  },
+  {
+   "text": "Mr. Five Percent, the man who had moved the world's copper price, went to a prison cell.",
+   "img": 34,
+   "sfx": "none"
+  },
+  {
+   "text": "Regulators kept digging after he was gone.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "In nineteen ninety-eight, Sumitomo agreed to pay one hundred fifty million dollars to settle the American regulator's case, without admitting wrongdoing.",
+   "img": 35,
+   "sfx": "register"
+  },
+  {
+   "text": "Banks and brokers that had dealt with Hamanaka faced lawsuits and investigations of their own.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "And the London Metal Exchange changed its rules, to make it harder for one player to dominate the market again.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "Hamanaka was released in the mid two thousands, after serving most of his sentence.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "He disappeared from public life.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "By then, the copper market had moved on, and so had the world.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "There was no comeback, no book, no movie career.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "Just a name that metal traders still mention when someone looks too big in the market.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "So, how did one man hide two point six billion dollars for ten years?",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "He did not do it with genius.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "He did it with a lie he could not stop telling.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "Every loss needed a bigger bet. Every bet needed a bigger cover-up.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "And every year he got away with it, the people around him trusted him more.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "That is the real lesson of Mr. Copper.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "The most dangerous trader is not the one who loses money.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "It is the one who never seems to.",
+   "img": 0,
+   "sfx": "impact"
+  },
+  {
+   "text": "Because that is the one nobody checks.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "Subscribe for more true stories of fortunes made and lost.",
+   "img": 0,
+   "sfx": "none"
+  }
+ ]
+}
