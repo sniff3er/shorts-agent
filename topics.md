@@ -74,3 +74,4 @@
 - 2026-12-25 | kanye_adidas | Kanye West Lost $1.5 Billion in One Day (Kanye West/Ye, Adidas Yeezy deal ended 25 Oct 2022 after antisemitic posts, Forbes: $1.5B of fortune, $400M left)
 - 2026-12-26 | clooney_tequila | George Clooney's Party Tequila Sold for $1 Billion (George Clooney, Casamigos with Gerber/Meldman, Diageo 2017 $700M + up to $300M, 14 friends $1M each in cash 2013)
 - 2026-12-26 | hamanaka_copper | Mr. Copper: How One Trader Hid $2.6 Billion for Ten Years (LONG) (Yasuo Hamanaka, 9.7 min)
+- 2026-12-27 | depp_spending | Johnny Depp Earned $650 Million. Where Did It Go? (Johnny Depp vs TMG 2017: $650M earned per his suit, managers alleged $2M+/month, 14 homes $75M, $18M yacht, $30k/month wine, $3M Hunter S. Thompson ashes cannon; settled 2018)
