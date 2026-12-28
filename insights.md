@@ -35,8 +35,7 @@ lessons that later data contradicts.
 
 ## No difference so far
 
-- Length: <= 35 s median 32 (n=15) vs longer 36 (n=41). Loss vs win stories: 37 vs 30.
-- Opening on a date: median 36 (n=23), same as the rest. The ban in `writer.py` is a style choice.
+- Length (<= 35 s vs longer), loss vs win stories, opening on a date (the ban is a style choice).
 
 ## Notes for the next review
 
@@ -45,7 +44,7 @@ lessons that later data contradicts.
   `python -c "import analyst as A, publisher as P; print(A.report(A.rows(A.fetch(P.access_token(), 500), 3)))"`
 - If the 12-22..27 Shorts are still at 0-2: ask the owner to check Studio (reach, notices) and propose
   a test of a few photo-style Shorts among the drawn ones. The format is the owner's choice.
-- 9 Shorts (King, and all from 12-19 to 12-24) have embedding and public like counts off;
+- 8 Shorts (King, and all from 12-19 to 12-24) have embedding and public like counts off;
   `publisher.py` does not set these. Those from 12-25 are normal but also at 0: probably not the cause.
 
 ## Review log
