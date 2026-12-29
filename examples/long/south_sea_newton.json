@@ -1,0 +1,853 @@
+{
+ "kind": "long",
+ "slug": "south_sea_newton",
+ "short_slug": "south_sea_newton",
+ "title": "Isaac Newton Lost a Fortune in the South Sea Bubble",
+ "description": "Isaac Newton explained gravity and ran England's Royal Mint, yet in 1720 he lost a fortune, usually put at about £20,000, in the South Sea Bubble. He sold his shares at a profit in the spring, then bought back near the top. This is the full story of the South Sea Company, the summer London went mad, the crash, and the reckoning that followed.",
+ "hashtags": [
+  "finance",
+  "money",
+  "history",
+  "isaacnewton",
+  "southseabubble",
+  "stockmarket"
+ ],
+ "first_comment": "Newton sold early, then bought back at the top. Would you have held out, or jumped back in? 👇",
+ "thumbnail_text": "NEWTON LOST\n£20,000",
+ "thumbnail_prompt": "Cinematic photo-realistic silhouette of an old man in an 18th-century coat and long wig seen from behind on the right side of the frame, standing in a candlelit study before a falling chart drawn on parchment, the left half of the image dark and empty, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos",
+ "highlight_words": [
+  "TWENTY THOUSAND POUNDS",
+  "ONE THOUSAND POUNDS",
+  "THIRTY MILLION POUNDS",
+  "SOUTH SEA"
+ ],
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic silhouette of an old man in an 18th-century coat and long wig seen from behind at a tall window overlooking candlelit London at night, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic cluttered 18th-century scholar's study with a brass telescope, a glass prism splitting a beam of light into a rainbow, candles and papers with geometric diagrams, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old apple tree in an English country garden at dusk, a stone manor house in the background, fallen apples in the grass, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 18th-century mint workshop inside thick stone walls, workers in aprons striking coins with a heavy screw press, furnace glow, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of gold guineas and silver coins piled on a worn wooden table under candlelight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hands of a clerk weighing coins on antique brass scales, ledger in the background, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty 18th-century English parliament chamber with green wooden benches and candle chandeliers, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old wooden tall ship sailing on a stormy Atlantic ocean at dusk, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Spanish colonial port in South America at sunset, galleons at anchor, stone fortress, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic narrow London lane in 1720 crowded with men in tricorne hats and long coats, shop signs, wet cobblestones, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic interior of a smoky 18th-century London coffee house, men in wigs at wooden tables arguing over papers, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of a quill pen signing an old parchment document beside a red wax seal, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic grand Georgian office of a trading company, tall windows, clerks in wigs bent over huge ledgers, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old parchment on a desk with a hand-drawn line climbing steeply upward, candlelight, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic heavy cloth bags of coins stacked high in a stone vault lit by a lantern, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic elegant 18th-century ballroom with crystal chandeliers, aristocrats in silk dancing and celebrating, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic crowded Paris street in 1719, people pushing and waving paper banknotes outside a grand building, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic royal crown resting on a red velvet cushion in a dim palace room, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hands passing a heavy purse of coins under a wooden table by candlelight, secret deal, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic gilded horse-drawn carriage outside a grand London townhouse at night, lanterns glowing, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stacks of freshly printed 18th-century broadsheets on a wooden printing press, ink and shadows, no readable text, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic crowd of ordinary Londoners in 1720, maids, shopkeepers and servants pushing toward a doorway, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic silhouette of an elderly gentleman with a cane walking alone through London fog at night, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic desk with a sealed letter and a stack of papers, a candle burning low, quill in an inkwell, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic antique hourglass with sand running out on a dark wooden desk, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic storm clouds gathering over the 18th-century London skyline with a great domed cathedral, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty London lane at grey dawn littered with torn papers and dropped hats, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic panicked 18th-century crowd shouting outside heavy closed wooden doors, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic shattered glass sphere in pieces on a dark wooden floor, shards catching the light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic candle just snuffed out, a thin trail of smoke rising in the dark, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic dark 18th-century debtors' prison corridor with iron bars and a single lantern, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 18th-century parliamentary inquiry, rows of men in wigs seen from behind in a wood-panelled hall, dramatic light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic man in a cloak seen from behind stepping into a small boat at night on a misty shore, lantern, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Tower of London stone walls at night with a single lit barred window, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic worn green leather-bound ledger lying on an old table, candlelight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 18th-century stone hospital courtyard in London with arched colonnades, early morning light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic candles glowing in the stone nave of a vast gothic abbey, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic night sky full of stars over the English countryside, an old brass telescope on a tripod, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "Isaac Newton explained gravity, light and the motion of the planets.",
+   "img": 0,
+   "sfx": "impact",
+   "chapter": "The Smartest Man in England"
+  },
+  {
+   "text": "And in one summer, he lost about twenty thousand pounds on a single stock.",
+   "img": 0,
+   "sfx": "coin"
+  },
+  {
+   "text": "Millions in today's money.",
+   "img": 0,
+   "sfx": "tick"
+  },
+  {
+   "text": "He wasn't fooled by a stranger. He wasn't robbed.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "He watched the crowd go mad, he got out in time, and then he walked straight back in.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "So how does the greatest mind of his age make the oldest mistake in money?",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "To answer that, we have to go back to London, and to a company that promised the whole world.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "First, you need to know who Newton was by then.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "In sixteen eighty-seven, he published the Principia.",
+   "img": 1,
+   "sfx": "shutter"
+  },
+  {
+   "text": "Three laws of motion. A law of gravity that ruled the apple and the moon alike.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "He had split white light with a prism. He had invented a new kind of mathematics.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "By his fifties, he was the most famous scientist in Europe.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "But Newton didn't stay in his study.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "In sixteen ninety-six, he took a job at the Royal Mint, in the Tower of London.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "Warden first, then Master. The man in charge of England's coins.",
+   "img": 4,
+   "sfx": "register"
+  },
+  {
+   "text": "He hunted counterfeiters himself, in taverns and prisons.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "One of them, William Chaloner, went to the gallows after Newton built the case against him.",
+   "img": 5,
+   "sfx": "impact"
+  },
+  {
+   "text": "Newton understood money better than almost anyone alive.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "He was knighted. He ran the Royal Society. He was rich.",
+   "img": 4,
+   "sfx": "cash"
+  },
+  {
+   "text": "He was exactly the kind of man who should never lose a fortune in a bubble.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "And yet, the trap was already being built.",
+   "img": 6,
+   "sfx": "riser"
+  },
+  {
+   "text": "England had fought war after war, and it owed a fortune.",
+   "img": 6,
+   "sfx": "none",
+   "chapter": "A Company Built on Debt"
+  },
+  {
+   "text": "Millions of pounds of national debt, and no easy way to pay it.",
+   "img": 6,
+   "sfx": "tick"
+  },
+  {
+   "text": "In seventeen eleven, a minister named Robert Harley had an idea.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "Create a company. Let it take over part of the debt.",
+   "img": 11,
+   "sfx": "shutter"
+  },
+  {
+   "text": "In return, the government would pay it interest, and give it a gift.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "A monopoly on British trade with Spanish South America.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "The South Sea Company was born.",
+   "img": 12,
+   "sfx": "impact"
+  },
+  {
+   "text": "On paper, it sounded unbeatable. Silver mines, ports, endless markets.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "In reality, Spain controlled those ports, and it allowed almost nothing in.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "A trading licence in seventeen thirteen gave the company a limited right to sail there.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Much of it was the slave trade, and even that rarely made the profits people imagined.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Then Britain and Spain went to war again, and Spain seized the company's goods.",
+   "img": 7,
+   "sfx": "glitch"
+  },
+  {
+   "text": "So by seventeen nineteen, the South Sea Company had a grand name and very little trade.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "What it did have was something more valuable: friends in power.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "King George the First himself was its governor.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "And across the Channel, everyone was watching what was happening in Paris.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "There, a Scottish gambler named John Law was turning a French company into a frenzy.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "Its shares had jumped many times over in a few months.",
+   "img": 16,
+   "sfx": "cash"
+  },
+  {
+   "text": "London wanted its own miracle. The South Sea Company was about to offer one.",
+   "img": 12,
+   "sfx": "riser"
+  },
+  {
+   "text": "In early seventeen twenty, the company made Parliament an astonishing offer.",
+   "img": 6,
+   "sfx": "none",
+   "chapter": "The Summer London Went Mad"
+  },
+  {
+   "text": "It would take over most of the national debt, around thirty million pounds.",
+   "img": 6,
+   "sfx": "tick"
+  },
+  {
+   "text": "People holding government bonds could swap them for South Sea shares.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "The higher the share price went, the better the deal looked for the company.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "So the company had every reason to push that price up.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "The Bank of England tried to bid against them. The South Sea Company bid higher.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "And to make sure the vote went its way, it handed out shares.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "To ministers. To members of Parliament. To friends at court.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "Shares they didn't even pay for. They only had to wait for the price to rise.",
+   "img": 18,
+   "sfx": "coin"
+  },
+  {
+   "text": "Among them was the Chancellor of the Exchequer, John Aislabie.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "In April seventeen twenty, the scheme became law.",
+   "img": 11,
+   "sfx": "shutter"
+  },
+  {
+   "text": "And the price began to fly.",
+   "img": 13,
+   "sfx": "impact"
+  },
+  {
+   "text": "In January, a share cost about one hundred and twenty-eight pounds.",
+   "img": 13,
+   "sfx": "tick"
+  },
+  {
+   "text": "By spring, it had passed three hundred.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "The company sold new shares to the public, again and again, each time at a higher price.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "You didn't even need the full amount. A small first payment was enough.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "The company would even lend you money, so you could buy more of its own shares.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "Every rise brought in more buyers, and every buyer pushed the price higher.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "The centre of it all was Exchange Alley, a few narrow lanes near the Royal Exchange.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "Coffee houses like Garraway's and Jonathan's were packed from morning to night.",
+   "img": 10,
+   "sfx": "none"
+  },
+  {
+   "text": "Dukes stood next to shopkeepers. Servants bought shares with their savings.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "Some made more money in a week than in a lifetime of work.",
+   "img": 15,
+   "sfx": "cash"
+  },
+  {
+   "text": "New carriages appeared in the streets. New houses went up in the country.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "And dozens of other companies rushed to sell their own shares to the crowd.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "Some had serious plans. Others had little more than a name and a promise.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "All of London was asking the same question. Why not me?",
+   "img": 21,
+   "sfx": "riser"
+  },
+  {
+   "text": "Newton already owned South Sea shares when the mania began.",
+   "img": 23,
+   "sfx": "none",
+   "chapter": "Newton Jumps Back In"
+  },
+  {
+   "text": "And at first, he did exactly what a careful man should.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "As the price climbed in the spring, he sold.",
+   "img": 23,
+   "sfx": "register"
+  },
+  {
+   "text": "He took a large profit and stepped away from the madness.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "By any measure, it was a smart trade. The genius had won.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "But the price did not stop.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "Four hundred pounds. Five hundred. Seven hundred.",
+   "img": 13,
+   "sfx": "tick"
+  },
+  {
+   "text": "The men who had stayed in were getting richer every single day.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "The friends who had bought after him were laughing all the way to their new houses.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "Imagine being the cleverest man in England, and watching fools get rich.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "In June, the share price reached about one thousand pounds.",
+   "img": 13,
+   "sfx": "impact"
+  },
+  {
+   "text": "Almost eight times what it had been in January.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "And somewhere in that summer, Newton went back in.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "Not with a small amount. With a large part of his fortune.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "He bought near the top, at prices far above the ones he had sold at.",
+   "img": 13,
+   "sfx": "coin"
+  },
+  {
+   "text": "He was not alone. All over London, the late buyers were piling in.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "They had watched long enough. They could not stand to miss out any more.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "There is an old line about this moment, said to be Newton's own.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "I can calculate the motions of the heavenly bodies, but not the madness of people.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "Nobody can prove he said those exact words. They were reported long after.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "But that summer, the madness had swallowed him too.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "And the price was about to show the law that even Newton couldn't escape.",
+   "img": 25,
+   "sfx": "riser"
+  },
+  {
+   "text": "What goes up must come down.",
+   "img": 28,
+   "sfx": "impact"
+  },
+  {
+   "text": "The first crack came from the company itself.",
+   "img": 25,
+   "sfx": "none",
+   "chapter": "The Bubble Bursts"
+  },
+  {
+   "text": "In June, Parliament passed a law against unauthorised companies, later called the Bubble Act.",
+   "img": 6,
+   "sfx": "shutter"
+  },
+  {
+   "text": "The South Sea Company had pushed for it, to kill off its rivals.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "In August, it went after them in court.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "It worked. The rival companies collapsed.",
+   "img": 26,
+   "sfx": "glitch"
+  },
+  {
+   "text": "But the people who had bought those shares, often with borrowed money, now needed cash.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "So they sold what they had. And what they had was South Sea stock.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "Then news came from Paris. John Law's system was falling apart.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "Investors saw what happened when the music stopped.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "The South Sea price began to slide.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "At first, slowly. Then all at once.",
+   "img": 24,
+   "sfx": "impact"
+  },
+  {
+   "text": "In September, the panic swept Exchange Alley.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "Everyone wanted out, and almost no one wanted to buy.",
+   "img": 27,
+   "sfx": "none"
+  },
+  {
+   "text": "The company tried to prop the price up. It didn't work.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "Banks that had lent on South Sea shares were in trouble. Some failed.",
+   "img": 27,
+   "sfx": "glitch"
+  },
+  {
+   "text": "By October, the shares had fallen below two hundred pounds.",
+   "img": 13,
+   "sfx": "tick"
+  },
+  {
+   "text": "By the end of the year, they were back near where they had started.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "The gains of an entire summer were gone, in a few weeks.",
+   "img": 29,
+   "sfx": "coin"
+  },
+  {
+   "text": "Families who had sold land to buy shares were ruined.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "Men who had borrowed to buy faced their creditors, and some faced debtors' prison.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "And Newton, who had bought near the top, watched his fortune shrink day after day.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "The figure usually given for his loss is about twenty thousand pounds.",
+   "img": 4,
+   "sfx": "impact"
+  },
+  {
+   "text": "Enough to buy a grand estate. Lost on a single stock.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "People who knew him later said he never liked to hear the words South Sea again.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "But for the men who ran the company, the worst was still coming.",
+   "img": 33,
+   "sfx": "riser"
+  },
+  {
+   "text": "London was furious, and it wanted names.",
+   "img": 31,
+   "sfx": "none",
+   "chapter": "The Reckoning"
+  },
+  {
+   "text": "Parliament opened an inquiry into the company's books.",
+   "img": 31,
+   "sfx": "shutter"
+  },
+  {
+   "text": "But the man who knew the most was already gone.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "In January seventeen twenty-one, the company's cashier, Robert Knight, fled abroad.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "He took with him a green book, a secret record of who had received shares.",
+   "img": 34,
+   "sfx": "impact"
+  },
+  {
+   "text": "Even without it, the investigators found enough.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "Shares given to ministers. Prices pushed up on purpose. Money lent to lift the market.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "The Chancellor, John Aislabie, was expelled from Parliament and sent to the Tower of London.",
+   "img": 33,
+   "sfx": "impact"
+  },
+  {
+   "text": "The company's directors had their fortunes seized to repay the victims.",
+   "img": 14,
+   "sfx": "coin"
+  },
+  {
+   "text": "Sir John Blunt, one of the men who had planned the scheme, was left with a small part of his wealth.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "The man who cleaned up the mess was Robert Walpole.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "He soon rose to the top of government, and he is remembered as Britain's first prime minister.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "Not everyone lost, though.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "A bookseller named Thomas Guy had sold his South Sea shares in time.",
+   "img": 35,
+   "sfx": "register"
+  },
+  {
+   "text": "He used the fortune to found a hospital in London. It still carries his name today.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "Same stock, same summer. One man sold and built a hospital.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "The other, the greatest scientist alive, sold, then came back for more.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "Newton kept working at the Mint until the end of his life.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "He was still a wealthy man when he died in seventeen twenty-seven, at eighty-four.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "He was buried in Westminster Abbey, among kings.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "His laws still explain how the planets move.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "But in seventeen twenty, he learned a lesson no formula could teach him.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "Being right early is not enough, if you cannot bear to watch others get rich.",
+   "img": 0,
+   "sfx": "none"
+  },
+  {
+   "text": "Every bubble since has followed the same path. Tulips, railways, dot-coms, crypto.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "The price rises. The careful sell. The crowd laughs. And the careful come back, near the top.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "If even Isaac Newton couldn't resist it, the real question is: could you?",
+   "img": 0,
+   "sfx": "impact"
+  },
+  {
+   "text": "Subscribe for more true stories of fortunes made and lost.",
+   "img": 0,
+   "sfx": "none"
+  }
+ ]
+}
