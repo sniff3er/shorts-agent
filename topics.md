@@ -78,3 +78,4 @@
 - 2026-12-28 | schultz_starbucks | Howard Schultz Bought Starbucks for $3.8 Million (Howard Schultz, 1982 beans-only Starbucks, 1983 Milan, Il Giornale, 242 pitched/217 no per his book, 1987 bought 6 stores + name for $3.8M, 40,000+ stores today)
 - 2026-12-29 | basinger_town | Kim Basinger Bought a Whole Town for $20 Million (Kim Basinger, Braselton GA ~1,700 acres $20M 1989 with investors, studios/festival plan, Boxing Helena verbal deal, Main Line suit, jury ~$8.1M, Chapter 11 1993, overturned on appeal, settled $3.8M, town holdings sold at a loss)
 - 2026-12-29 | south_sea_newton | Isaac Newton Lost a Fortune in the South Sea Bubble (LONG) (Isaac Newton, 9.5 min)
+- 2026-12-30 | rihanna_fenty | Rihanna Made $1.4 Billion, and Not From Music (Rihanna, Fenty Beauty Sept 2017 with LVMH/Kendo 50/50, 40 foundation shades, darkest sold out first, Time best inventions 2017, 'Fenty effect', Forbes Aug 2021 $1.7B of which ~$1.4B Fenty)
