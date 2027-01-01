@@ -1,0 +1,821 @@
+{
+ "kind": "long",
+ "slug": "willie_nelson_irs",
+ "short_slug": "willie_nelson_irs",
+ "title": "Willie Nelson Owed the IRS $32 Million. He Paid It With a Guitar",
+ "description": "In November 1990 the IRS seized almost everything Willie Nelson owned over a tax bill it put at about $32 million, after tax shelters set up by his accountants were disallowed. This is the full story: the $150 song, the outlaw years, the shelters, the raid, the farmers who bought his land back, and the album he sold by phone to pay the government.",
+ "hashtags": [
+  "willienelson",
+  "irs",
+  "countrymusic",
+  "finance",
+  "money"
+ ],
+ "first_comment": "Willie sang his way out of a $32 million tax bill. Should his accountants have paid it instead? \ud83d\udc47",
+ "thumbnail_text": "WILLIE OWED\n$32 MILLION",
+ "thumbnail_prompt": "Cinematic photo-realistic silhouette of a long-haired man with a bandana seen from behind on the right side of the frame, holding a worn acoustic guitar, standing under a single stage spotlight, the left half of the image dark and empty, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos",
+ "highlight_words": [
+  "THIRTY-TWO MILLION DOLLARS",
+  "ONE HUNDRED FIFTY DOLLARS",
+  "FORTY-FIVE MILLION DOLLARS",
+  "TAX SHELTERS",
+  "PLATINUM",
+  "THE IRS TAPES",
+  "TRIGGER"
+ ],
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic official government envelope and a thick tax notice lying on a wooden kitchen table beside a worn acoustic guitar, lamp light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic silhouette of a long-haired man with a guitar seen from behind on an empty stage under a single spotlight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic rows of federal agents' cars parked at dawn on a dusty Texas ranch road, seen from far away, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic small Texas farm town in the 1930s with a dusty main street, a water tower and a cotton field, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic child-size hands holding an old cheap guitar on a wooden porch at dusk, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic smoky 1950s honky-tonk dance hall with a small band stage, neon glow and empty tables, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hand counting a few old dollar bills on a bar counter next to a handwritten song lyric sheet, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic 1960s Nashville street at night with music publishing offices and rain on the pavement, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old vinyl record spinning on a jukebox in a dim diner, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic country house on fire at night in the winter, flames against a dark sky, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic pickup truck driving on a long empty Texas highway at sunset, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic packed 1970s concert hall in Austin seen from the back, crowd silhouettes and haze, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic vintage recording studio with a mixing desk, reel-to-reel tape machine and a microphone, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic platinum record award on a dark wall lit by a single spotlight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic tour bus driving through the night on a highway with its lights on, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic huge outdoor stadium concert at dusk, crowd silhouettes, stage lights, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Texas hill country ranch at golden hour with a long gravel drive and live oak trees, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic small golf course in the Texas hills, empty flag on the green at sunset, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic accountant's desk in the 1980s with ledgers, a calculator and stacks of documents, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic thick legal contract with a fountain pen and signature lines, office lamp light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stacks of paper tax forms with red stamps in a government office, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic government office corridor with filing cabinets and harsh fluorescent light, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic interest charts rising on old green computer screen in a dark room, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic hand holding an official seizure notice nailed to a wooden gate, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic padlock and chain on the doors of a recording studio, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic gold records and framed photos being packed into cardboard boxes by gloved hands, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic auction hall with rows of folding chairs, a gavel and a lectern, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic weathered farmer's hands holding a straw hat in a field at dawn, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic worn nylon-string acoustic guitar with a big hole worn through the wood near the sound hole, on a stool in shadow, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old telephone with a long cord on a table beside a television glowing in a dark living room, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic cardboard boxes of cassette tapes and CDs stacked in a mail-order warehouse, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic man's hands mailing letters into a blue mailbox on a street corner at night, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic courthouse steps in the rain with an umbrella, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic lawyers' conference table with documents and two coffee cups at night, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic sunrise over the Texas hill country ranch, warm light breaking through clouds, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic old man's hands with braided hair tie holding an acoustic guitar on a porch at sunset, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty concert stage after a show with a single guitar on a stand and a spotlight, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic field of corn at Farm Aid style outdoor festival grounds at sunset with a big stage in the distance, dark moody lighting, film grain, horizontal 16:9 composition, no text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "Willie Nelson once owed the government about thirty-two million dollars.",
+   "img": 0,
+   "sfx": "impact",
+   "chapter": "The Bill"
+  },
+  {
+   "text": "That was the figure the IRS put on his taxes, penalties and interest.",
+   "img": 0,
+   "sfx": "tick"
+  },
+  {
+   "text": "One morning in November, agents came for almost everything he owned.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "His ranch. His recording studio. His golf course. His gold records.",
+   "img": 2,
+   "sfx": "impact"
+  },
+  {
+   "text": "He was one of the most famous singers in America, and on paper, he was broke.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "So how does a man who sold millions of records end up owing that much?",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "And how do you pay back a debt like that with nothing but a guitar?",
+   "img": 1,
+   "sfx": "riser"
+  },
+  {
+   "text": "To understand it, you have to go back to a tiny town in Texas.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "Willie Hugh Nelson was born in nineteen thirty-three in Abbott, Texas.",
+   "img": 3,
+   "sfx": "none",
+   "chapter": "A Song for One Hundred Fifty Dollars"
+  },
+  {
+   "text": "It was the Great Depression, and his parents left when he was small.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "He and his sister Bobbie were raised by their grandparents.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "His grandfather gave him a guitar when he was about six.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "By the time he was a teenager, he was playing in dance halls for a few dollars a night.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "He sold encyclopedias. He sold vacuum cleaners. He worked as a radio disc jockey.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "And all the time, he was writing songs.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Around nineteen sixty, he needed money badly.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "So he sold one of his songs, outright, for one hundred fifty dollars.",
+   "img": 6,
+   "sfx": "coin"
+  },
+  {
+   "text": "The song was called Night Life.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "It went on to be recorded by singer after singer, and became a standard.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "For Willie, that first deal was a lesson about money he would learn more than once.",
+   "img": 6,
+   "sfx": "none"
+  },
+  {
+   "text": "He moved to Nashville, the capital of country music.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "There, he wrote hits for other people.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Crazy, for Patsy Cline. Hello Walls, for Faron Young.",
+   "img": 8,
+   "sfx": "register"
+  },
+  {
+   "text": "The royalties started to come in. The songwriter was doing well.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "But as a singer, Nashville didn't know what to do with him.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "His voice was odd. His phrasing was behind the beat. His records didn't sell.",
+   "img": 8,
+   "sfx": "none"
+  },
+  {
+   "text": "And then, in nineteen seventy, his house outside Nashville burned down.",
+   "img": 9,
+   "sfx": "impact"
+  },
+  {
+   "text": "He took it as a sign.",
+   "img": 9,
+   "sfx": "none"
+  },
+  {
+   "text": "He packed up and went home to Texas.",
+   "img": 10,
+   "sfx": "riser"
+  },
+  {
+   "text": "In Austin, something strange was happening.",
+   "img": 11,
+   "sfx": "none",
+   "chapter": "The Outlaw Gets Rich"
+  },
+  {
+   "text": "Hippies and cowboys were starting to go to the same shows.",
+   "img": 11,
+   "sfx": "none"
+  },
+  {
+   "text": "Willie grew his hair long, put on a bandana, and played to both.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "In nineteen seventy-five he made an album called Red Headed Stranger.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "It was spare, almost empty, just a few instruments and his voice.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "His record label thought it sounded unfinished.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "It became one of the biggest albums of his career.",
+   "img": 13,
+   "sfx": "register"
+  },
+  {
+   "text": "A year later came Wanted! The Outlaws, with Waylon Jennings and others.",
+   "img": 13,
+   "sfx": "none"
+  },
+  {
+   "text": "It was the first country album certified platinum: a million copies sold.",
+   "img": 13,
+   "sfx": "impact"
+  },
+  {
+   "text": "After that, the hits kept coming. On the Road Again. Always on My Mind.",
+   "img": 14,
+   "sfx": "cash"
+  },
+  {
+   "text": "He sold out arenas. He starred in movies.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "In nineteen eighty-five, he helped start Farm Aid, with Neil Young and John Mellencamp.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "A concert to raise money for American family farmers who were losing their land to debt.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "He was a star, and a man people trusted.",
+   "img": 15,
+   "sfx": "none"
+  },
+  {
+   "text": "He toured almost without stopping, with a band and crew on his payroll.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "And he spent the way a man spends when he grew up with nothing.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "He bought land in the hills outside Austin.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "He bought a country club with a golf course, and built a recording studio there.",
+   "img": 17,
+   "sfx": "none"
+  },
+  {
+   "text": "He was famous for being generous: to his band, his friends, anyone who asked.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "And he had people to handle the money for him.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "That was the problem.",
+   "img": 18,
+   "sfx": "riser"
+  },
+  {
+   "text": "In the early nineteen eighties, his income was huge, and so were his taxes.",
+   "img": 18,
+   "sfx": "tick",
+   "chapter": "The Shelters"
+  },
+  {
+   "text": "His accountants at Price Waterhouse, one of the biggest firms in the world, had a solution.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "Tax shelters.",
+   "img": 19,
+   "sfx": "shutter"
+  },
+  {
+   "text": "Investments built to create losses on paper, so the income on top of them would not be taxed.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "Millions of dollars of his money went into them.",
+   "img": 19,
+   "sfx": "coin"
+  },
+  {
+   "text": "For a while, nothing seemed wrong.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "The shows sold out. The checks cleared. The returns were filed.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "Willie played music. Other people did the math.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "At the time, shelters like these were everywhere among wealthy Americans.",
+   "img": 19,
+   "sfx": "none"
+  },
+  {
+   "text": "And the IRS had started to go after them, one by one.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "The government's argument was simple: these deals existed mainly to avoid tax.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "If the losses weren't real, the deductions weren't either.",
+   "img": 20,
+   "sfx": "none"
+  },
+  {
+   "text": "Willie's shelters were disallowed.",
+   "img": 21,
+   "sfx": "impact"
+  },
+  {
+   "text": "Suddenly the taxes he thought he had avoided were due, years of them.",
+   "img": 21,
+   "sfx": "none"
+  },
+  {
+   "text": "And on top of the tax came penalties. And on top of the penalties came interest.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "Every year the fight dragged on, the bill grew.",
+   "img": 22,
+   "sfx": "tick"
+  },
+  {
+   "text": "By nineteen ninety, the IRS put it at about thirty-two million dollars.",
+   "img": 22,
+   "sfx": "impact"
+  },
+  {
+   "text": "Willie didn't have thirty-two million dollars.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Like a lot of musicians, he had spent most of what he made.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "In August nineteen ninety, he sued Price Waterhouse, claiming they had put him in bad deals.",
+   "img": 32,
+   "sfx": "shutter"
+  },
+  {
+   "text": "He asked for forty-five million dollars.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "But the IRS was not going to wait for a lawsuit.",
+   "img": 21,
+   "sfx": "riser"
+  },
+  {
+   "text": "On November ninth, nineteen ninety, the agents moved.",
+   "img": 2,
+   "sfx": "impact",
+   "chapter": "The Raid"
+  },
+  {
+   "text": "They seized his properties in several states.",
+   "img": 23,
+   "sfx": "none"
+  },
+  {
+   "text": "The ranch in the hills. The golf course. The studio, with its equipment.",
+   "img": 24,
+   "sfx": "none"
+  },
+  {
+   "text": "They took his gold records off the walls.",
+   "img": 25,
+   "sfx": "shutter"
+  },
+  {
+   "text": "Furniture. Instruments. Memorabilia from a whole career.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "For a man who had spent decades building that land and that studio, it was his whole life with a price tag on it.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "All of it would be sold at auction to pay what he owed.",
+   "img": 26,
+   "sfx": "coin"
+  },
+  {
+   "text": "There was one thing they didn't get.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "Trigger, the battered old guitar he had played for twenty years.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "By his own account, his family got it away before the agents could find it.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "It was the one thing he said he could not afford to lose.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "The newspapers loved the story. An outlaw, hunted by the taxman.",
+   "img": 20,
+   "sfx": "shutter"
+  },
+  {
+   "text": "And a lot of people expected Willie Nelson to disappear.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Instead, something unusual happened at the auctions.",
+   "img": 26,
+   "sfx": "riser"
+  },
+  {
+   "text": "Many of his fans didn't want his things to go to strangers.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "Bids were low. Some buyers seemed to be bidding on his behalf.",
+   "img": 26,
+   "sfx": "none"
+  },
+  {
+   "text": "For years, Willie had put on Farm Aid, a concert to help struggling American farmers.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "Now, a group of farmers bought one of his properties at auction, to give it back to him.",
+   "img": 27,
+   "sfx": "impact"
+  },
+  {
+   "text": "Other belongings bought at the sales found their way back to him too.",
+   "img": 25,
+   "sfx": "none"
+  },
+  {
+   "text": "But a few kind gestures could not cover a debt in the tens of millions.",
+   "img": 22,
+   "sfx": "none"
+  },
+  {
+   "text": "He needed money. A lot of it. And he had only one thing left to sell.",
+   "img": 28,
+   "sfx": "riser"
+  },
+  {
+   "text": "His voice.",
+   "img": 1,
+   "sfx": "none",
+   "chapter": "Who'll Buy My Memories?"
+  },
+  {
+   "text": "Willie sat down with Trigger and recorded an album alone.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "No band. No big production. Just a man and his guitar.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "Old songs and new ones, many of them about loss, regret and starting over.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "He called it The IRS Tapes. The subtitle was a question: Who'll Buy My Memories?",
+   "img": 29,
+   "sfx": "shutter"
+  },
+  {
+   "text": "It was not sold in record stores, at least not at first.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "It was sold on television, through a toll-free number, for about twenty dollars.",
+   "img": 29,
+   "sfx": "register"
+  },
+  {
+   "text": "Viewers picked up the phone, gave their card number, and waited for the mail.",
+   "img": 31,
+   "sfx": "none"
+  },
+  {
+   "text": "The deal was that most of the money would go straight to the IRS.",
+   "img": 30,
+   "sfx": "none"
+  },
+  {
+   "text": "Think about that for a second.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "The government that had taken his studio now had a stake in his next album.",
+   "img": 30,
+   "sfx": "cash"
+  },
+  {
+   "text": "Willie made jokes about it on stage. He never stopped touring.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "For many fans, ordering it was a way to stand by him.",
+   "img": 29,
+   "sfx": "none"
+  },
+  {
+   "text": "Every show, every record, every check, a piece went to the debt.",
+   "img": 14,
+   "sfx": "coin"
+  },
+  {
+   "text": "Meanwhile, his lawyers fought the number itself.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "They argued the IRS had inflated the penalties and the interest.",
+   "img": 33,
+   "sfx": "none"
+  },
+  {
+   "text": "The bill that had been thirty-two million came down, a lot, in the negotiations.",
+   "img": 33,
+   "sfx": "tick"
+  },
+  {
+   "text": "And the lawsuit against Price Waterhouse ended in a settlement.",
+   "img": 32,
+   "sfx": "register"
+  },
+  {
+   "text": "Its terms were never made fully public.",
+   "img": 32,
+   "sfx": "none"
+  },
+  {
+   "text": "Slowly, the numbers started to move in his direction.",
+   "img": 22,
+   "sfx": "riser"
+  },
+  {
+   "text": "By nineteen ninety-three, about three years after the raid, the debt was settled.",
+   "img": 34,
+   "sfx": "impact",
+   "chapter": "Free Again"
+  },
+  {
+   "text": "Willie Nelson owed the IRS nothing.",
+   "img": 34,
+   "sfx": "none"
+  },
+  {
+   "text": "He got back his ranch in the hills, the place he called home.",
+   "img": 16,
+   "sfx": "none"
+  },
+  {
+   "text": "And he did it without going quiet, without hiding, without filing for bankruptcy.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "He just kept playing.",
+   "img": 36,
+   "sfx": "none"
+  },
+  {
+   "text": "In the decades that followed, he made dozens more albums.",
+   "img": 12,
+   "sfx": "none"
+  },
+  {
+   "text": "He kept Farm Aid going, year after year.",
+   "img": 37,
+   "sfx": "none"
+  },
+  {
+   "text": "He kept touring into his eighties and nineties, on the same old bus.",
+   "img": 14,
+   "sfx": "none"
+  },
+  {
+   "text": "Today, almost nobody remembers him as a man who owed the government money.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "They remember the songs.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "And Trigger, the guitar the agents never found, stayed with him.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "The hole in its wood grew wider with every show.",
+   "img": 28,
+   "sfx": "none"
+  },
+  {
+   "text": "His story became one of the strangest in American music.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "A songwriter who once sold a classic for one hundred fifty dollars.",
+   "img": 6,
+   "sfx": "coin"
+  },
+  {
+   "text": "Who made a fortune, lost it to the taxman, and sang his way out.",
+   "img": 35,
+   "sfx": "none"
+  },
+  {
+   "text": "It is also a warning, about what happens when you trust other people with your money and stop looking.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "Willie had been paid a fortune, and for years he didn't know where it was going.",
+   "img": 18,
+   "sfx": "none"
+  },
+  {
+   "text": "He found out all at once, one morning in November.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "His answer was the same one he'd had at six years old, on a porch in Abbott, Texas.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Pick up the guitar.",
+   "img": 35,
+   "sfx": "impact"
+  },
+  {
+   "text": "If you like stories like this, subscribe for the next one.",
+   "img": 36,
+   "sfx": "none"
+  }
+ ]
+}
